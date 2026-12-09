@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": "Reviewed camera corridors over district_osm_2026-10-31.osm; original origin49.8418,24.0315; road centerlines from current oldtown_world.json. Camera zones are game design, not surveyed street widths.",
+  "zones": [
+    {"id":"street.serbska","title":"Сербська","wayIds":["39764000","1203476157"],"halfWidth":3.8,"exitMargin":0.7,"minY":-0.5,"maxY":3,"pitch":60,"zoomMultiplier":0.94,"blendSeconds":0.45},
+    {"id":"street.virmenska","title":"Вірменська","wayIds":["39762772","39902999","39763692"],"halfWidth":3.8,"exitMargin":0.7,"minY":-0.5,"maxY":3,"pitch":60,"zoomMultiplier":0.94,"blendSeconds":0.45},
+    {"id":"street.staroievreiska","title":"Староєврейська","wayIds":["39675339","1203476158"],"halfWidth":3.8,"exitMargin":0.7,"minY":-0.5,"maxY":3,"pitch":60,"zoomMultiplier":0.94,"blendSeconds":0.45},
+    {"id":"street.krakivska","title":"Краківська","wayIds":["4775138","1203476154","121481091"],"halfWidth":3.8,"exitMargin":0.7,"minY":-0.5,"maxY":3,"pitch":60,"zoomMultiplier":0.94,"blendSeconds":0.45},
+    {"id":"street.andreolli","title":"Пасаж Андреоллі","wayIds":["291892674","617830097","291892676","291892675","568328873"],"halfWidth":1.9,"exitMargin":0.7,"minY":-0.5,"maxY":3,"pitch":60,"zoomMultiplier":0.94,"blendSeconds":0.45}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Mytna dry exercise/water keepsake and fictional BookForum author art",
+  "generator": "OpenAI built-in image_gen",
+  "generatedDate": "2026-11-02",
+  "defaultOriginal": "Private generation archive",
+  "workspaceOriginal": "Reference/ArtWorking/MytnaForumMissions/atlas-v1.png",
+  "plannedRuntimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/mytna-forum-atlas-v1.png",
+  "runtimeImported": true,
+  "sha256": "c37c86c45d17b123ce400f8c258c85f85dfec319dc4446a37be2a8ce77da22d4",
+  "exactPrompt": "atlas-prompt-v1.txt",
+  "thirdPartyInputs": [],
+  "rights": "Original fictional game artwork. No real author likenesses,publisher branding,book text,logos or photographs. Dry plaza composition is fictionalized,not surveyed. Native UI will supply all names/text.",
+  "layout": "3columns by2rows:dry plaza,original water badge,manuscript editions,Melania,Severyn,Klyment",
+  "runtimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/mytna-forum-atlas-v1.png"
+}

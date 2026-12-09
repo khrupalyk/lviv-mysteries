@@ -1,0 +1,10 @@
+{
+  "reviewedOn": "2026-11-01",
+  "architecture": [
+    {"url":"https://lia.lvivcenter.org/uk/objects/lyst-chynu-6/","use":"Architectural proportions: seven-axis street elevation, two side portals and supporting sculptures, five central loggia arches; carved timber and skylight character.","rights":"Reference and historical study only. No site photographs, measured drawings or historical paintings copied into the game."},
+    {"url":"https://lviv.travel/ua/places/attractions/miske-kazino-budinok-vchenikh","use":"Material and portal/stair character study.","rights":"Reference-only photos kept outside Assets. No venue logos or photographs shipped."}
+  ],
+  "geography": "OSM way/165709572, original UTM origin retained. Source edge 7; reviewed off-centre portal interpretation; no claim of a surveyed entrance or room layout.",
+  "originalArtwork": "ornament-atlas-v2.png, generated with built-in image_gen; exact generation and targeted alpha-cleanup prompts are retained alongside this file. Runtime uses four separately named crops, quantized to the game palette. Chandelier sprite, parquet and carpet are original code-painted pixel art.",
+  "fiction": "The 22 x 18 m room, quarter-turn stairs, gallery, freestanding mirror, character and inspection texts are fictional game staging. Exploration grants no mission completion."
+}

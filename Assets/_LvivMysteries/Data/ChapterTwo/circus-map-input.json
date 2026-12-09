@@ -1,0 +1,84 @@
+{
+  "location": {
+    "id": "LV_CIRCUS",
+    "title": "Площа біля Львівського цирку",
+    "address": "вул. Городоцька, 83, Львів",
+    "enabled": true,
+    "sourceDate": "2026-11-02",
+    "fiction": "The scenic park, driving loop and electric toy car are original game interpretations; no real park, rental operator or schedule is asserted.",
+    "osmId": "",
+    "x": -1318.0,
+    "z": -157.0,
+    "scene": "CircusPlaza",
+    "area": "CircusPlaza",
+    "spawnId": "ch2.entry",
+    "buildingId": "",
+    "edge": -1,
+    "wallX": -1318.0,
+    "wallZ": -157.0,
+    "width": 0,
+    "yaw": 0,
+    "coordinateMethod": "Approximate address coordinate from public city maps; the larger playable park is a visibly fictional inset, not a surveyed reconstruction",
+    "addressSource": "https://lviv.travel/ua/places/attractions/lvivskyi-derzhavnyi-tsyrk",
+    "activityContextSource": "https://tvoemisto.tv/uk/news/114309-mashynkyatraktsiony-pereihaly-pid-tsyrk"
+  },
+  "world": {
+    "schemaVersion": 3,
+    "source": "Original compact game plaza near the verified circus address; not a surveyed street plan",
+    "sourceDate": "2026-11-02",
+    "projection": "EPSG:32635",
+    "originLatitude": 49.8418,
+    "originLongitude": 24.0315,
+    "bounds": [
+      -1342,
+      -1294,
+      -182,
+      -127
+    ],
+    "roads": [
+      {
+        "id": "circus.authored.street-edge",
+        "name": "Ігровий край вулиці Городоцької",
+        "width": 6,
+        "points": [
+          -1342,
+          -179,
+          -1294,
+          -179
+        ]
+      }
+    ],
+    "buildings": [
+      {
+        "id": "circus.authored.silhouette",
+        "points": [
+          -1328,
+          -140,
+          -1325,
+          -133,
+          -1318,
+          -130,
+          -1311,
+          -133,
+          -1308,
+          -140,
+          -1311,
+          -147,
+          -1318,
+          -150,
+          -1325,
+          -147
+        ],
+        "roofVertices": [],
+        "roofTriangles": [],
+        "holes": [],
+        "height": 9,
+        "hero": true,
+        "styleIndex": -1
+      }
+    ],
+    "areas": [],
+    "passages": [],
+    "pois": []
+  }
+}

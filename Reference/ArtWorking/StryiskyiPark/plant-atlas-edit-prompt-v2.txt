@@ -1,0 +1,4 @@
+Edit target: the supplied original ten-plant sprite atlas.
+Change only the layout and transparent padding. Preserve the ten distinct plant designs, warm pixel-art palette, lighting and transparent alpha.
+Arrange exactly five equal columns and two equal rows. Each plant must fit entirely within its own equal rectangular cell, including reed tips, roots and all leaves. The first row must end above the exact horizontal midpoint; the second row begins below it. No plant crosses the central horizontal division or any vertical cell division.
+Reduce every plant enough to leave at least eight percent transparent padding on all four sides of every cell. Align bases within each row; never crop reed tips or bottom leaves. Preserve consistent apparent scale and crisp clustered pixel edges, no painted ground, pots, labels, grid lines, text, logos or cast shadows. Keep the background genuinely transparent.

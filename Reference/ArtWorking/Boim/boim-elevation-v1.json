@@ -1,0 +1,13 @@
+{
+  "status": "Original atlas prepared for the next exterior; not consumed by art-preview-03 APK",
+  "source": "Built-in image_gen, original generated artwork",
+  "sourceFile": "Private generation archive",
+  "sha256": "3ce33b66caac1dcbc296a984486db3240b7c67c91ab8b7d24b6e440b91306207",
+  "prompt": "Reference/ArtWorking/Boim/atlas-prompt.txt",
+  "references": [
+    "https://lia.lvivcenter.org/uk/objects/boim-chapel/",
+    "https://lviv.travel/ua/places/attractions/kaplytsia-boimiv"
+  ],
+  "referenceUse": "Architecture/photo study only; no reference photographs passed into generation or packaged.",
+  "next": "Sample as crisp world-resolution pixels; validate 3D facade proportions and shadows in engine before acceptance."
+}

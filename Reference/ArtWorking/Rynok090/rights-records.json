@@ -1,0 +1,71 @@
+{
+  "stage": "full-square",
+  "references": [
+    {
+      "url": "https://lia.lvivcenter.org/en/objects/rynok-10/",
+      "photo": "https://lia.lvivcenter.org/assets/images/ci_object/138/1200/800/fity/1/138.jpg",
+      "observed": "Three storeys, six upper window bays, giant pilasters, festoons, balcony brackets, ornamented attic and corner sculpture; plainer Ruska side.",
+      "rights": "Reference-only photograph viewed in browser; no photographic pixels shipped"
+    },
+    {
+      "url": "https://lia.lvivcenter.org/en/objects/rynok-9/",
+      "observed": "Six-window principal elevation, four storeys, central flat pilaster, white-stone portal with columns. Browser photo reviewed: peach plaster, pale stone trim, right-offset portal, lighter upper storey.",
+      "rights": "Reference only",
+      "photo": "https://lia.lvivcenter.org/assets/images/ci_object/137/1200/800/fity/1/137.jpg"
+    },
+    {
+      "url": "https://lviv.travel/en/places/attractions/ploshcha-rinok",
+      "rights": "Reference only"
+    },
+    {
+      "url": "https://lviv.travel/en/places/public-places/lviv-coffee-mining-manufacture",
+      "rights": "Venue/address reference only; no logo or photograph bundled"
+    },
+    {
+      "url": "https://lia.lvivcenter.org/en/objects/rynok-8/",
+      "photo": "https://lia.lvivcenter.org/assets/images/ci_object/136/1200/800/fity/1/136.jpg",
+      "observed": "Three bays, long wrought-iron balcony, heavy ground-storey piers, salmon middle storeys, pale upper storey, carved relief panels. Photo viewed in browser.",
+      "rights": "Reference only; no photographic pixels bundled"
+    },
+    {
+      "url": "https://lia.lvivcenter.org/en/objects/rynok-4/",
+      "observed": "Dark three-bay masonry, rustication, three ground arches, attic ornament; flat roof.",
+      "rights": "Reference only; no photograph pixels or logos bundled.",
+      "photo": "https://lia.lvivcenter.org/assets/images/ci_object/140/1200/800/fity/1/140.jpg"
+    },
+    {
+      "url": "https://lia.lvivcenter.org/en/objects/rynok-6/",
+      "observed": "Six bays, long balcony, pediments, sculptural attic, pale masonry.",
+      "rights": "Reference only; no photograph pixels or logos bundled.",
+      "photo": "https://lia.lvivcenter.org/assets/images/ci_object/135/1200/800/fity/1/135.jpg"
+    },
+    {
+      "url": "https://lia.lvivcenter.org/en/objects/rynok-14/",
+      "observed": "Four bays, offset portal, winged-lion relief and coursed masonry.",
+      "rights": "Reference only; no photograph pixels or logos bundled."
+    },
+    {
+      "url": "https://lia.lvivcenter.org/en/objects/rynok-28/",
+      "observed": "Three bays, offset passage and portal pediment.",
+      "rights": "Reference only; no photograph pixels or logos bundled."
+    },
+    {
+      "url": "https://heritage.lvivcenter.org/building/1856",
+      "observed": "Amphitrite: shell, dolphin, drapery and small trident. Simplified original sculpture.",
+      "rights": "Descriptive reference only; no photographic assets bundled."
+    }
+  ],
+  "originalArtwork": {
+    "master": "Reference/ArtWorking/Rynok090/materials-master-v1.png",
+    "prompt": "Reference/ArtWorking/Rynok090/materials-prompt.txt",
+    "method": "Built-in image generation, text prompt only; no reference photograph pixels used"
+  },
+  "geography": {
+    "unchanged": true,
+    "license": "ODbL 1.0",
+    "credit": "\u00a9 OpenStreetMap contributors"
+  },
+  "adaptations": [
+    "Existing geographic footprints, heights and gameplay entrance anchors retained. Original fictional coffee/mining sign. Simplified roof construction is an artistic interpretation."
+  ]
+}

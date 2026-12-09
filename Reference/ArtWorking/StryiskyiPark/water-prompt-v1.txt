@@ -1,0 +1,4 @@
+Use case: stylized-concept
+Asset type: original seamless square pixel-painted pond-water surface texture for a 3D isometric mobile game.
+Primary request: quiet old-park water, muted slate teal and sage blue-green, broad low-contrast patches suggesting reflected sky and soft tree canopy. Add sparse stepped horizontal ripple clusters, restrained pale grey-green glints and a little deeper violet-green depth. Water should look painterly and alive at128×128 sampled pixels, without dense noise.
+Style: detailed original pixel game material made of broad colour clusters, crisp restrained pixel steps, subtle value variation. Warm late-afternoon atmosphere. Mostly calm midtones, very few highlights. Tile seamlessly on all four edges; no visible border or framed vignette. Flat top-down material, no perspective, bank, stones, plants, animals, literal reflected buildings, text, logos or watermark. Opaque output. No source photographs supplied or copied.

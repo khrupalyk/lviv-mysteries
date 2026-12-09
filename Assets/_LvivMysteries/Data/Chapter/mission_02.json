@@ -1,0 +1,29 @@
+{
+  "id": "Q02",
+  "scene": "CoffeeCafe",
+  "scenes": [
+    "CoffeeCafe",
+    "CoffeeMine"
+  ],
+  "mechanic": "Heat Reveal and underground carts",
+  "required": [
+    "CLUE_COFFEE_WORD"
+  ],
+  "legacyAccessAllowance": "legacyCoffeeAccess",
+  "heatBand": [
+    60,
+    70
+  ],
+  "cartOrder": [
+    "Harvest",
+    "Roast",
+    "Brew"
+  ],
+  "rewards": [
+    "BRASS_KEY",
+    "PAGE_02"
+  ],
+  "successFlag": "COFFEE_CASE_COMPLETE",
+  "completion": "Return to OldTown with key and page",
+  "next": "Pharmacy"
+}

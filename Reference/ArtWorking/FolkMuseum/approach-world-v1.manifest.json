@@ -1,0 +1,41 @@
+{
+  "status": "Offline authoring preview; not imported, not a finished or playable map",
+  "sourceFiles": [
+    {
+      "path": "Assets/_LvivMysteries/Data/Geo/chapter2_osm_2026-10-31.osm",
+      "sha256": "5734cc04dd3d4739a9ccc27368d24ae6dc84cb58b44aa2de864764c5cae61d47"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/folk-museum-2026-11-01.osm",
+      "sha256": "e2bb6a2b582a77a0a5449d26e5d699198bedee62567844921125257a0984c689"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/overview-northeast-2026-11-01.osm",
+      "sha256": "84c29ab40d79015a17e17cf6d09daec24cad3f90259c3acacdf9455ff62ff27c"
+    }
+  ],
+  "baselineSha256": "8ad3d3e755e9390401934563af57dd6dea7939910043129a70fd9d9f5d35378b",
+  "bounds": [
+    2110,
+    2440,
+    -220,
+    150
+  ],
+  "buildings": 66,
+  "frozenBuildingsRetained": 0,
+  "roads": 54,
+  "areas": 0,
+  "passages": 0,
+  "groundCovers": 10,
+  "treeAnchors": 0,
+  "sourceVersionConflicts": [],
+  "incompleteFeatures": [],
+  "anchors": [],
+  "outputSha256": "af91fc9690fdfcaad77ff02bfb804d1da9aba619c22ec5056d83f2d94e56e5d9",
+  "license": "\u00a9 OpenStreetMap contributors; ODbL 1.0",
+  "pending": [
+    "Validate connecting street graph and choose safe geographic crossing spawns.",
+    "Review actual portals against source photographs; no candidate is an approved door.",
+    "Author detailed environments before enabling the locations in production."
+  ]
+}

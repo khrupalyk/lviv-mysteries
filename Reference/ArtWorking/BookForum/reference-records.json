@@ -1,0 +1,16 @@
+{
+  "reviewedOn": "2026-11-01",
+  "sources": [
+    "https://lviv.travel/ua/places/museums/lvivskyi-palats-mystetstv",
+    "https://bookforum.ua/"
+  ],
+  "photo": "palace-arts-exterior-study.jpg",
+  "photoUrl": "https://lviv.travel/image/locations/f9/28/f9283c21728e84dae0fa9bd1bf50543e1123b608_1728462849.jpg?crop=4043%2C2175%2C-2%2C75",
+  "photoSha256": "0f8a80904e18acbc243e786d1ab650a006e80e73f80fa855992aaa7440421155",
+  "rights": "Architectural study only; photo, venue lettering/logos, exhibition posters and sculptural artwork are not packaged. Runtime covers/banners are original invented art.",
+  "architecture": "Long recessed arched colonnade and balustrade at source edge0; steep slate roof/dormers; inset portal block at edge17. Preserve covered circulation instead of filling the arcade with a generic solid wall.",
+  "event": "Explicit in-game fictional event flag; default off; no date or network dependency; no permanent outdoor booths. Current real festival program is not reproduced.",
+  "mission": "SIDE_BOOKFORUM_001 deferred to the mission milestone",
+  "runtimeArt": "Original cover-banner atlas copied into Resources/ChapterTwo/bookforum-covers-v1.png. Nine separately sampled regions; six covers also appear in native-resolution UI. No source photo shipped.",
+  "fictionalLayout": "Original24x18m festival hall; three fictional publishers, six covers, three banners, reading tables/benches, original framed illustrations and pixel chandeliers. Event default off; no mission rewards."
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "fictional": true,
+  "receiptHour": 15,
+  "receiptMinute": 25,
+  "receiptItem": "bookmark",
+  "tables": [
+    {
+      "id": "table.notebook",
+      "name": "Зачинений записник",
+      "item": "notebook",
+      "hour": 15,
+      "minute": 10,
+      "art": 0
+    },
+    {
+      "id": "table.bookmark",
+      "name": "Книга із закладкою",
+      "item": "bookmark",
+      "hour": 15,
+      "minute": 25,
+      "art": 1
+    },
+    {
+      "id": "table.umbrella",
+      "name": "Складена парасоля",
+      "item": "umbrella",
+      "hour": 15,
+      "minute": 40,
+      "art": 2
+    }
+  ],
+  "ticketSymbols": [
+    "leaf",
+    "bridge"
+  ],
+  "routes": [
+    {
+      "id": "route.arches",
+      "name": "Маршрут А",
+      "symbols": [
+        "arch",
+        "key",
+        "bridge"
+      ]
+    },
+    {
+      "id": "route.bridge",
+      "name": "Маршрут Б",
+      "symbols": [
+        "leaf",
+        "key",
+        "bridge"
+      ]
+    },
+    {
+      "id": "route.garden",
+      "name": "Маршрут В",
+      "symbols": [
+        "leaf",
+        "arch",
+        "garden"
+      ]
+    }
+  ],
+  "symbolNames": [
+    "Арка",
+    "Ключ",
+    "Міст",
+    "Листок",
+    "Сад"
+  ],
+  "symbolIds": [
+    "arch",
+    "key",
+    "bridge",
+    "leaf",
+    "garden"
+  ]
+}

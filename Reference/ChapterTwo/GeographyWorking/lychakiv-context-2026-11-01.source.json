@@ -1,0 +1,26 @@
+{
+  "status": "Working source outside Assets; not a delivered environment.",
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=24.051,49.8305,24.060,49.836",
+  "sha256": "0501229e4a7b8ec97105a299c133ff2f493a5ccd025528ff4127b13dc0335e32",
+  "nodes": 3015,
+  "ways": 413,
+  "incompleteWays": [],
+  "partialParentRelations": [
+    "1133369",
+    "2375374",
+    "2377769",
+    "2563782",
+    "2964135",
+    "3046280",
+    "7514465",
+    "7514471",
+    "7515344",
+    "7515345",
+    "10692513",
+    "13577742",
+    "14187470",
+    "17852991",
+    "17883966"
+  ],
+  "license": "\u00a9 OpenStreetMap contributors; ODbL 1.0"
+}

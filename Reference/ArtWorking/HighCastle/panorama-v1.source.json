@@ -1,0 +1,9 @@
+{
+  "mode": "built-in image_gen",
+  "sha256": "145bfe01128599806b8fb87d7ef4421752b622174723f301e7a8b341e9679fd3",
+  "asset": "Reference/ArtWorking/HighCastle/panorama-v1.png",
+  "prompt": "Reference/ArtWorking/HighCastle/panorama-prompt-v1.txt",
+  "purpose": "Original stylized panorama illustration for future HighCastle environment; fictional composition, not surveyed geography or historical evidence. No standing castle; no duplicate3Dcity.",
+  "rights": "Original generated artwork; no reference photos, venue logos or copied illustrations supplied.",
+  "status": "Working artwork outside Assets; not in preview09; HighCastle environment and CASTLE_PANORAMA mission remain unimplemented."
+}

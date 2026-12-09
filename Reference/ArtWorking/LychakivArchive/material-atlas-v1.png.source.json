@@ -1,0 +1,10 @@
+{
+  "generator": "built-in image_gen",
+  "defaultOutputPreserved": "Private generation archive",
+  "selected": "Reference/ArtWorking/LychakivArchive/material-atlas-v1.png",
+  "runtime": "Assets/_LvivMysteries/Resources/ChapterTwo/lychakiv-material-atlas-v1.png",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "2ab3e33474e67e7effdfd174aa658c65a43f50ee6bf1a3927b44267dd6c5f471",
+  "prompt": "Reference/ArtWorking/LychakivArchive/material-atlas-prompt-v1.txt"
+}

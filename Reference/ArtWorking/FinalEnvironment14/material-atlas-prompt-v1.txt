@@ -1,0 +1,15 @@
+Use case: stylized-concept.
+Asset type: one original pixel-painted material atlas consumed by a Unity isometric Android game, not a scene mockup.
+Primary request: create a polished 4-column by 2-row atlas of eight equal square material swatches on a wide 2:1 canvas. Edge-to-edge rectangular cells, no gaps, no borders and absolutely no labels or writing. Each material is flat, front-on, suitable for UV mapping onto simple 3D game geometry.
+Style/medium: hand-painted pixel-game materials with broad deliberate colour clusters and sparse wear, readable after point-sampling each cell to 96 or 128 pixels. Rich crafted surfaces, crisp silhouettes, no photographic noise, no tiny uniform dithering, no smooth airbrushing. Warm late-afternoon old-Lviv palette: pale honey limestone, ivory plaster, aged walnut, muted sage, slate, bronze and restrained burgundy with amber accents and violet-brown recesses.
+Exact cell order, left to right:
+Top row 1: warm honey limestone, large staggered cut blocks, restrained chipped edges, recessed mortar with clear clustered ambient shading.
+Top row 2: carved old walnut counter front, two broad raised wooden panels, layered rails, shallow original floral carving, small brass fittings, readable dark recesses.
+Top row 3: original invented burgundy/ochre/sage café rug, broad geometric central pattern and simple border, no real cultural pattern copied.
+Top row 4: aged dark bronze sculpture surface, long vertical coat folds, restrained green patina, strong broad bronze edge highlights, sculpted rather than fabric-looking.
+Bottom row 1: irregular large warm-grey square paving slabs, low-contrast broad stone clusters, subtle joints, no gravel or speckled noise.
+Bottom row 2: original coffee shelf still life seen directly from front, walnut shelves with clear ceramic jars, copper vessels and cup silhouettes, generous object separation, no labels.
+Bottom row 3: warm gallery plaster with an original carved stone acanthus/frieze band, deep cornice recess and clear ivory/ochre relief clusters, front-on architectural surface.
+Bottom row 4: original old book-spine display, varied heights and muted colours with broad gold bands and binding marks, no letters, no actual book-cover designs.
+Lighting: consistent gentle upper-left amber illumination and lower-right violet-brown recesses; material shading stays restrained enough to work with game lighting.
+Constraints: original artwork only. Do not copy photographs, actual gallery works, logos, identifiable book covers, museum labels or monuments. No people, environment scene, user interface, captions, tile numbers, watermark, typography or text. Keep all eight swatches separated exactly by the 4x2 grid while extending each swatch to its cell edges.

@@ -1,0 +1,9 @@
+{
+  "asset": "atlas-v1.png",
+  "prompt": "atlas-prompt-v1.txt",
+  "defaultOriginal": "Private generation archive",
+  "generator": "built-in image_gen",
+  "sha256": "f7ce5978023e55e92419b9f11c59e28bff435de27db164f2363b642317e53a1e",
+  "rights": "Original generated artwork;fictional characters and café/gallery recollections,no reference photographs or venue logos",
+  "runtime": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/virmenka-atlas-v1.png"
+}

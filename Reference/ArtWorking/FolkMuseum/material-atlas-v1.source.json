@@ -1,0 +1,8 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Reference/ArtWorking/FolkMuseum/material-atlas-prompt-v1.txt",
+  "sha256": "1ee496a01adff8898b2aacfed5c8b3cb6a3bba71c98d042a54bffc4974b2bb1c",
+  "rights": "Original generic painted material atlas; no source photo supplied to generation; no museum photographs, objects, labels or logos copied.",
+  "grid": "3 columns2 rows of equal square cells; log, timber, plaster / thatch, shingle, boards",
+  "status": "Working artwork for next environment; not in preview10 APK"
+}

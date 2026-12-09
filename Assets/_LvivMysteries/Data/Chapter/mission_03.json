@@ -1,0 +1,14 @@
+{
+  "id": "Q03",
+  "scene": "Pharmacy",
+  "place": "Pharmacy Museum, 2 Drukarska Street",
+  "mechanic": "evidence-year comparison",
+  "factYears": {
+    "sign": 1735,
+    "trade": 1775,
+    "museum": 1966
+  },
+  "solutionYear": 1775,
+  "successFlag": "PAGE_03",
+  "next": "GasLamp"
+}

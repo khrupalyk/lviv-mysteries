@@ -1,0 +1,12 @@
+Use case: stylized-concept
+Asset type: ONE production pixel-art atlas for Lviv Mysteries, landscape 3:2 aspect, exactly three columns and two rows of six equally sized square illustrations with no gutters.
+Primary request: Rich original warm old-town detective scrapbook illustrations. Each tile must remain readable when sampled to 160x160 pixels. Discrete crisp pixel clusters, stepped edges, restrained texture, no soft antialiasing. Warm ivory, walnut, sage, terracotta, amber highlights and cool violet shadows, matching an isometric pixel-art Lviv game.
+Six tiles left-to-right, top-to-bottom:
+1. A cafe tabletop with a CLOSED RED NOTEBOOK secured by a strap and a small sage ceramic coffee cup. Main notebook silhouette is large and unmistakably closed. Carved table edge, a little paving/awning atmosphere behind.
+2. A cafe tabletop with an OPEN CREAM BOOK and a LONG BLUE BOOKMARK, beside a plain ivory coffee cup. The open book and bookmark are dominant, clearly different from the first tile.
+3. A cafe tabletop with a FOLDED STRIPED UMBRELLA leaning beside it and a burgundy coffee cup. The umbrella silhouette dominates and is readable at thumbnail scale.
+4. A blank warm cream receipt paper on a walnut cafe counter with a restrained coffee-ring stain and a small generic coffee-cup stamp decoration. Leave most paper clean for sharp native game UI text. No generated writing.
+5. An invented old tram ticket, ivory paper with clean perforated edges, three empty stamp circles and restrained sage/copper decorative lines. Leave a clean blank central area for native game symbols/text. It must not copy any actual transit ticket design.
+6. An original fictional historical-style small GREEN AND CREAM WOODEN TRAM on a warmly lit old-town street, overhead wire, iron rails, carved facades and amber windows. Unmistakable tram silhouette, no operator marks or route numbers. This is a fictional game postcard, not a historical reconstruction or photograph.
+Composition: every subject safely contained within its own square; original small architectural flourishes and crafted materials, broad color masses, subordinate backgrounds. Plan each tile like a careful 160-pixel painting expanded with nearest-neighbor pixels. Cup colors may differ but the notebook/open book/umbrella shapes must distinguish the three tables independently of color.
+Constraints: no words, no letters, no numbers, no logos, no signatures, no watermarks, no actual venue or transport branding, no copied photos. Opaque artwork. Exactly six square tiles in a 3-column by 2-row grid.

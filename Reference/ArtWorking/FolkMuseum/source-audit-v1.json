@@ -1,0 +1,1187 @@
+{
+  "status": "Reference/source audit only; not a runtime destination",
+  "source": "Reference/ChapterTwo/GeographyWorking/folk-museum-2026-11-01.osm",
+  "elements": 5225,
+  "ways": 595,
+  "missingWayNodeReferences": 0,
+  "features": [
+    {
+      "type": "node",
+      "id": "3682847580",
+      "tags": {
+        "barrier": "gate",
+        "entrance": "main",
+        "foot": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": "3682847919",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": "4000385982",
+      "tags": {
+        "historic": "memorial",
+        "name": "Тарасові Шевченку",
+        "name:uk": "Тарасові Шевченку"
+      }
+    },
+    {
+      "type": "node",
+      "id": "4931671023",
+      "tags": {
+        "museum": "open_air",
+        "name": "Музей народної архітектури і побуту імені Климентія Шептицького „Шевченківський гай“",
+        "name:de": "Museum für Volksarchitektur und Landleben „Schewtschenko-Hain“",
+        "name:en": "Skansen of Folk Architecture and Rural Life „Shevchenkivskyi Hai“",
+        "name:ru": "Музей народной архитектуры и быта им. Климентия Шептицкого „Шевченковский гай“",
+        "name:uk": "Музей народної архітектури і побуту імені Климентія Шептицького „Шевченківський гай“",
+        "tourism": "museum",
+        "website": "https://lvivskansen.org/",
+        "wikidata": "Q4522268",
+        "wikipedia": "uk:Шевченківський гай"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7093387422",
+      "tags": {
+        "bench": "no",
+        "bin": "yes",
+        "bus": "yes",
+        "description": "вул. Кривчицька Дорога, 16",
+        "highway": "bus_stop",
+        "name": "Шевченківський гай",
+        "name:en": "Shevchenkivskyi hai",
+        "name:ru": "Шевченковский гай",
+        "name:uk": "Шевченківський гай",
+        "public_transport": "platform",
+        "ref": "0232",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7093387461",
+      "tags": {
+        "bus": "yes",
+        "description": "вул. Кривчицька Дорога, 19а",
+        "highway": "bus_stop",
+        "name": "Шевченківський гай",
+        "name:en": "Shevchenkivskyi hai",
+        "name:ru": "Шевченковский гай",
+        "name:uk": "Шевченківський гай",
+        "public_transport": "platform",
+        "ref": "235"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7159657338",
+      "tags": {
+        "information": "map",
+        "map_size": "site",
+        "map_type": "scheme",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7159780720",
+      "tags": {
+        "historic": "wayside_cross",
+        "material": "wood",
+        "name": "Придорожній Хрест",
+        "name:en": "Roadside Cross",
+        "name:uk": "Придорожній Хрест",
+        "ref": "16"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7159780721",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7159780732",
+      "tags": {
+        "description": "Громадський дзвін з села Комарівка, Бродівського району, Львівської області, 1887 р.",
+        "description:en": "Public bell from Komarivka village, Brody district, Lviv region, 1887.",
+        "historic": "yes",
+        "man_made": "tower",
+        "material": "wood",
+        "name": "Громадський дзвін, с. Комарівка, 1887",
+        "name:en": "Public bell, Komarivka village, 1887",
+        "name:uk": "Громадський дзвін, с. Комарівка, 1887",
+        "ref": "19",
+        "tower:construction": "pole",
+        "tower:type": "bell_tower"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7167953977",
+      "tags": {
+        "description": "Козацький човен - \"Дуб\", заплава річки Горинь, село Оржів, Рівненського району, Рівненської області.",
+        "description:en": "\"OAK\" - Kozak's boat from floodplain of Horyn' River, Orzhiv village, Rivne district, Rivne region.",
+        "historic": "ship",
+        "material": "wood",
+        "name": "Козацький човен - \"Дуб\", р. Горинь, с. Оржів",
+        "name:en": "\"OAK\" - Kozak's boat, Horyn' River, Orzhiv village",
+        "name:uk": "Козацький човен - \"Дуб\", р. Горинь, с. Оржів",
+        "ref": "15",
+        "website": "https://lvivskansen.org/archive/kozaczkyj-choven-dub-zaplava-richky-gor/",
+        "wikidata": "Q12102577",
+        "wikipedia": "uk:Дуб (судно)"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7168030315",
+      "tags": {
+        "description": "Криниця з села Коростів, Сколівського району, Львівської області",
+        "description:en": "Well from Korostiv village, Skole district, Lviv region.",
+        "historic": "water_well",
+        "name": "Криниця, с. Коростів",
+        "name:en": "Well, Korostiv village",
+        "name:uk": "Криниця, с. Коростів",
+        "pump": "no",
+        "ref": "5"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7170652097",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7170652107",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7170652109",
+      "tags": {
+        "museum": "history",
+        "name": "Виставка с/г реманенту",
+        "name:en": "Exhibition of agricultural stock",
+        "name:uk": "Виставка с/г реманенту",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7564449700",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": "7564449705",
+      "tags": {
+        "name": "Виставка землеробського реманенту",
+        "name:en": "Exhibition of agricultural equipment",
+        "name:uk": "Виставка землеробського реманенту",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "node",
+      "id": "8343443363",
+      "tags": {
+        "bus": "yes",
+        "name": "Шевченківський гай",
+        "name:en": "Shevchenkivskyi hai",
+        "name:uk": "Шевченківський гай",
+        "public_transport": "stop_position",
+        "ref": "232"
+      }
+    },
+    {
+      "type": "node",
+      "id": "8343443364",
+      "tags": {
+        "bus": "yes",
+        "name": "Шевченківський гай",
+        "name:en": "Shevchenkivskyi hai",
+        "name:uk": "Шевченківський гай",
+        "public_transport": "stop_position",
+        "ref": "235"
+      }
+    },
+    {
+      "type": "node",
+      "id": "9895094240",
+      "tags": {
+        "historic": "memorial",
+        "memorial": "plaque"
+      }
+    },
+    {
+      "type": "node",
+      "id": "13709824809",
+      "tags": {
+        "attraction": "animal",
+        "name": "Віслюк",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": "13709824812",
+      "tags": {
+        "attraction": "animal",
+        "name": "Кінь",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": "13709824813",
+      "tags": {
+        "attraction": "animal",
+        "name": "Гуси",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": "13709824814",
+      "tags": {
+        "attraction": "animal",
+        "name": "Вівці",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": "13709824815",
+      "tags": {
+        "attraction": "animal",
+        "name": "Кози",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": "13709824823",
+      "tags": {
+        "name": "Лемківщина",
+        "name:uk": "Лемківщина",
+        "place": "locality"
+      }
+    },
+    {
+      "type": "node",
+      "id": "13709824824",
+      "tags": {
+        "name": "Бойківщина",
+        "name:uk": "Бойківщина",
+        "place": "locality"
+      }
+    },
+    {
+      "type": "node",
+      "id": "14069001209",
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "way",
+      "id": "175756334",
+      "tags": {
+        "disused:railway": "rail",
+        "electrified": "no",
+        "foot": "yes",
+        "gauge": "1520",
+        "name": "Підзамче-Підгайці",
+        "railway": "disused",
+        "service": "spur",
+        "year_of_construction": "1909"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226825",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Орявчик, Сколівського району, Львівської області, 1792 р.",
+        "description:en": "House from Oriavchyk village, Skole district, Lviv region, 1792.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Орявчик, 1792",
+        "name:en": "House, Oriavchyk village, 1792",
+        "name:uk": "Хата, с. Орявчик, 1792",
+        "ref": "1",
+        "website": "https://lvivskansen.org/archive/house-1792-year/",
+        "wikidata": "Q122295787"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226826",
+      "tags": {
+        "barn": "animal",
+        "building": "stable",
+        "description": "Стаєнка з села Плав'є, Сколівського району, Львівської області.",
+        "description:en": "Small stable from Plavie village, Skole district, Lviv region.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Стаєнка, с. Плав'є",
+        "name:en": "Small stable, Plavie village",
+        "name:uk": "Стаєнка, с. Плав'є",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226828",
+      "tags": {
+        "building": "yes",
+        "description": "Шпихлір з села Плав'є, Сколівського району, Львівської області.",
+        "description:en": "Granary from Plavie village, Skole district, Lviv region.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Шпихлір, с. Плав'є",
+        "name:en": "Granary, Plavie village",
+        "name:uk": "Шпихлір, с. Плав'є",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226829",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Тухолька, Сколівського району, Львівської області, 1910 р.",
+        "description:en": "House from Tukholka village, Skole district, Lviv region, 1910.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Тухолька, 1910",
+        "name:en": "House, Tukholka village, 1910",
+        "name:uk": "Хата, с. Тухолька, 1910",
+        "ref": "3",
+        "website": "https://lvivskansen.org/archive/hata-1910r-s-tuholka-skolivskogo-r-nu-l/",
+        "wikidata": "Q122295789"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226830",
+      "tags": {
+        "barn": "animal",
+        "building": "stable",
+        "description": "Стайня-стодола з села Вовче, Турківського району, Львівської області.",
+        "description:en": "Stable-barn from Vovche village, Turka district, Lviv region.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Стайня-стодола, с. Вовче",
+        "name:en": "Stable-barn, Vovche village",
+        "name:uk": "Стайня-стодола, с. Вовче",
+        "ref": "9",
+        "website": "https://lvivskansen.org/archive/hata-1812-r-z-s-lybohora-turkivskogo-r-nu/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226831",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Либохора, Турківського району, Львівської області, 1812 р.",
+        "description:en": "House from Lybokhora village, Turka district, Lviv region, 1812.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Либохора, 1812",
+        "name:en": "House, Lybokhora village, 1812",
+        "name:uk": "Хата, с. Либохора, 1812",
+        "ref": "8",
+        "website": "https://lvivskansen.org/archive/hata-1812-r-z-s-lybohora-turkivskogo-r-nu/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226833",
+      "tags": {
+        "building": "house",
+        "craft": "handicraft",
+        "description": "Хата з села Орявчик, Сколівського району, Львівської області, 1860 р.",
+        "description:en": "House from Oriavchyk village, Skole district, Lviv region, 1860.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Орявчик, 1860",
+        "name:en": "House, Oriavchyk village, 1860",
+        "name:uk": "Хата, с. Орявчик, 1860",
+        "ref": "11",
+        "website": "https://izi.travel/en/5174-hata-1860-roku/uk"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226834",
+      "tags": {
+        "building": "yes",
+        "craft": "oil_mill",
+        "description": "Олійня з села Головецько, Сколівського району, Львівської області, 2-га пол. XIX ст. У сінях - найдавніший прес із клинами і таранами. Проводиться майстер-клас з виробництва олії (з насіння льону і конопель), методом холодного відтискання.",
+        "description:en": "Oil manufactory, Holovetsko village, 2nd half of 19 c. The oldest press with wedges and rams is in the porch. Workshops demonstrating cold press oil making (from flax and hemp) are held inside.",
+        "historic": "building",
+        "material": "wood",
+        "name": "Олійня, с. Головецько, 2-га пол. XIX ст.",
+        "name:en": "Oil manufactory, Holovetsko village, 2nd half of 19 c.",
+        "name:uk": "Олійня, с. Головецько, 2-га пол. XIX ст.",
+        "ref": "10",
+        "website": "https://lvivskansen.org/news/yak-i-z-chogo-bojky-robyly-oliyu/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226835",
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "description": "Церква Св. Михайла з села Тисовець, Сколівського району, Львівської області, 1863 р.",
+        "description:en": "Church of Archangel Michael from Tysovets village, Skole district, Lviv region, 1863.",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Св. Михайла, с. Тисовець, 1863",
+        "name:en": "Church of Archangel Michael, Tysovets village, 1863",
+        "name:uk": "Церква Св. Михайла, с. Тисовець, 1863",
+        "ref": "6",
+        "religion": "christian",
+        "website": "https://lvivskansen.org/archive/czerkva-sv-myhajla-1863r-z-s-tysovecz-skoli/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364226836",
+      "tags": {
+        "bell_tower": "round_tower",
+        "building": "yes",
+        "description": "Дзвіниця з села Тисовець, Сколівського району, Львівської області, кінець XIX ст.",
+        "description:en": "Belfry from Tysovets village, Skole district, Lviv region, end of 19 c.",
+        "historic": "yes",
+        "man_made": "tower",
+        "material": "wood",
+        "name": "Дзвіниця, с. Тисовець, кін. XIX ст.",
+        "name:en": "Belfry, Tysovets village, end of 19 c.",
+        "name:uk": "Дзвіниця, с. Тисовець, кін. XIX ст.",
+        "ref": "7",
+        "religion": "christian",
+        "tower:construction": "freestanding",
+        "tower:type": "bell_tower"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364227620",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "вулиця Чернеча Гора",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "contact:email": "studionlviv1927@gmail.com",
+        "contact:phone": "+380 67 989 7275",
+        "denomination": "ukrainian_greek_catholic",
+        "description": "Церква Премудрості Божої з села Кривка, Турківського району, Львівської області, 1763 р.",
+        "description:en": "Church of the Wisdom of God from Kryvka village, Turka district, Lviv region, 1763.",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Премудрості Божої, с. Кривка, 1763",
+        "name:en": "Church of the Wisdom of God, Kryvka village, 1763",
+        "name:pl": "Kościół Mądrości Bożej",
+        "name:uk": "Церква Премудрості Божої, с. Кривка, 1763",
+        "ref": "17",
+        "religion": "christian",
+        "website": "https://lvivskansen.org/archive/czerkva-premudrosti-bozhoyi-1763r-z-s-kryvka/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364227621",
+      "tags": {
+        "building": "barn",
+        "description": "Cтайня-cтодола з села Либохора, Турківського району, Львівської області, 2-га пол. XIX ст.",
+        "description:en": "Stable-barn from Lybokhora village, Turka district, Lviv region, 2nd half of 19 c.",
+        "historic": "barn",
+        "material": "wood",
+        "name": "Стайня-стодола, с. Либохора, 2-га пол. XIX ст.",
+        "name:en": "Stable-barn, Lybokhora village, 2nd half of 19 c.",
+        "name:uk": "Стайня-стодола, с. Либохора, 2-га пол. XIX ст.",
+        "ref": "24",
+        "stable": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364227955",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Либохора, Сколівського району, Львівської області, 1749 р.",
+        "description:en": "House from Lybokhora village, Skole district, Lviv region, 1749.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Либохора, 1749",
+        "name:en": "House, Lybokhora village, 1749",
+        "name:uk": "Хата, с. Либохора, 1749",
+        "ref": "23",
+        "website": "https://lvivskansen.org/archive/hata-1749-r/",
+        "wikidata": "Q122580254"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364227956",
+      "tags": {
+        "building": "yes",
+        "description": "Водяний млин з села Либохора, Сколівського району, Львівської області, кінець XIX ст.",
+        "description:en": "Water Mill from Lybokhora village, Skole district, Lviv region, end of 19 c.",
+        "historic": "watermill",
+        "man_made": "watermill",
+        "material": "wood",
+        "name": "Водяний млин, с. Либохора, кінець XIX ст.",
+        "name:en": "Water Mill, Lybokhora village, end of 19 c.",
+        "name:uk": "Водяний млин, с. Либохора, кінець XIX ст.",
+        "ref": "21",
+        "website": "https://lvivskansen.org/archive/vodyanyj-mlyn-kin-hih-st-z-s-lybohora-sk/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229130",
+      "tags": {
+        "building": "school",
+        "description": "Школа з села Бусовисько, Старосамбірського району, Львівської області, 1880 р.",
+        "description:en": "School from Busovysko village, Staryi Sambir district, Lviv region, 1880.",
+        "historic": "school",
+        "material": "wood",
+        "name": "Школа, с. Бусовисько, 1880",
+        "name:en": "School, Busovysko village, 1880",
+        "name:uk": "Школа, с. Бусовисько, 1880",
+        "ref": "26",
+        "website": "https://lvivskansen.org/archive/shkola-1880-r-z-s-lybohora-skolivskogo-r-nu/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229131",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Мшанець, Старосамбірського району, Львівської області, 1920 р.",
+        "description:en": "House from Mshanets village, Staryi Sambir district, Lviv region, 1920.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Мшанець, 1920",
+        "name:en": "House, Mshanets village, 1920",
+        "name:uk": "Хата, с. Мшанець, 1920",
+        "ref": "31",
+        "website": "https://lvivskansen.org/archive/hata-1920r-z-s-mshanecz-starosambirskogo/",
+        "wikidata": "Q122295792"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229132",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Шандровець, Турківського району, Львівської області, 1909 р.",
+        "description:en": "House from Shandrovets village, Turka district, Lviv region, 1909.",
+        "historic": "house",
+        "material": "wood",
+        "museum": "history",
+        "name": "Хата, с. Шандровець, 1909",
+        "name:en": "House, Shandrovets village, 1909",
+        "name:uk": "Хата, с. Шандровець, 1909",
+        "ref": "33",
+        "website": "https://lvivskansen.org/archive/hata-1909-r-z-s-shandrovecz-turkivskogo-r-n/",
+        "wikidata": "Q122295791"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229133",
+      "tags": {
+        "building": "chapel",
+        "description": "Каплиця з села Ялинкувате, Сколівського району, Львівської області, 60-70х рр. ХІХ ст.",
+        "description:en": "Chapel from Yalynkuvate village, Skole district, Lviv region, 60-70's of 19 c.",
+        "historic": "chapel",
+        "material": "wood",
+        "name": "Каплиця, с. Ялинкувате, 60-70х рр. ХІХ ст.",
+        "name:en": "Chapel, Yalynkuvate village, 60-70's of 19 c.",
+        "name:uk": "Каплиця, с. Ялинкувате, 60-70х рр. ХІХ ст.",
+        "ref": "14",
+        "religion": "christian",
+        "wikidata": "Q122278715"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229134",
+      "tags": {
+        "building": "yes",
+        "description": "Тартак з села Великосілля, Старосамбірського району, Львівської області, початок XX ст.",
+        "description:en": "Tartak (sawmill) from Velykosillia village, Staryi Sambir district, Lviv region, beginning of 20 c.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Тартак, с. Великосілля, початок XX ст.",
+        "name:en": "Tartak (sawmill), Velykosillia village, beg. of 20 c.",
+        "name:uk": "Тартак, с. Великосілля, початок XX ст.",
+        "ref": "29",
+        "website": "https://lvivskansen.org/archive/tartak-poch-hhst-z-s-velykosillya-staros/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229135",
+      "tags": {
+        "barn": "animal",
+        "building": "stable",
+        "description": "Стайня-стодола з села Пилипець, Міжгірського району, Закарпатської області, кінець XIX ст.",
+        "description:en": "Stable-barn from Pylypets village, Mizhhirya district, Zakarpattia region, end of 19 c.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Стайня-стодола, с. Пилипець, кін. XIX ст.",
+        "name:en": "Stable-barn, Pylypets village, end of 19 c.",
+        "name:uk": "Стайня-стодола, с. Пилипець, кін. XIX ст.",
+        "ref": "35"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229136",
+      "tags": {
+        "building": "yes",
+        "description": "Сукновальня (фолюш) з села Пилипець, Міжгірського району, Закарпатської області, початок XX ст.",
+        "description:en": "Fulling (cloth manufactory) from Pylypets village, Mizhhirya district, Zakarpattia region, beginning of 20 c.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Сукновальня (фолюш), с. Пилипець, поч. XX ст.",
+        "name:en": "Fulling (cloth manufactory), Pylypets village, beg. of 20 c.",
+        "name:uk": "Сукновальня (фолюш), с. Пилипець, поч. XX ст.",
+        "ref": "37",
+        "website": "https://lvivskansen.org/archive/suknovalnya-poch-hh-st-z-s-pylypecz-mizh/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364229137",
+      "tags": {
+        "bakehouse": "yes",
+        "building": "house",
+        "description": "Хата з села Синевирська Поляна, Міжгірського району, Закарпатської області, 1886 р.",
+        "description:en": "House from Synevyrska Poliana village, Mizhhirya district, Zakarpattia region, 1886.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Синевирська Поляна, 1886",
+        "name:en": "House, Synevyrska Poliana village, 1886",
+        "name:uk": "Хата, с. Синевирська Поляна, 1886",
+        "ref": "38",
+        "website": "https://lvivskansen.org/archive/hata-1886-r-z-s-synevirska-polyana-mizhgirs/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364234812",
+      "tags": {
+        "building": "yes",
+        "craft": "blacksmith",
+        "description": "Кузня з села Тур'є, Старосамбірського району, Львівської області, 1870 р.",
+        "description:en": "Smithy from Turie village, Staryi Sambir district, Lviv region, 1870.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Кузня, с. Тур'є, 1870",
+        "name:en": "Smithy, Turie village, 1870",
+        "name:uk": "Кузня, с. Тур'є, 1870",
+        "ref": "39",
+        "website": "https://lvivskansen.org/archive/kuznya-s-turye/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364234820",
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "ukrainian_greek_catholic",
+        "name": "Церква святих Володимира і Ольги",
+        "name:uk": "Церква святих Володимира і Ольги",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239096",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Хата з с. Трійця Снятинського району Івано-Франківської області",
+        "name:uk": "Хата з с. Трійця, 1886 р."
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239098",
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "description": "Церква Св. Миколая з села Соколів, Бучацького району, Тернопольської області, 1773 р.",
+        "description:en": "Church of St. Nicolas from Sokoliv village, Buchach district, Ternopil region, 1773.",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Св. Миколая, с. Соколів, 1773",
+        "name:en": "Church of St. Nicolas, Sokoliv village, 1773",
+        "name:uk": "Церква Св. Миколая, с. Соколів, 1773",
+        "ref": "101",
+        "religion": "christian",
+        "website": "https://lvivskansen.org/archive/czerkva-sv-mykolaya-1773-r-z-s-sokoliv-buchacz/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239106",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1",
+        "building:material": "wood",
+        "name": "Хата з с. Вербовець Косівського району Івано-Франківської області, кінець ХІХ ст.",
+        "name:uk": "Хата з с. Вербовець, кін. ХІХ ст."
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239109",
+      "tags": {
+        "alt_name": "Троїцька церква",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "description": "Церква Св. Трійці 1774 р. з села Клокучка, передмістя Чернівців.",
+        "description:en": "Church of Holy Trinity from Klokuchka village, suburb of Chernivtsi, 1774",
+        "historic": "church",
+        "material": "wood",
+        "name": "Церква Св. Трійці, с. Клокучка, 1774",
+        "name:en": "Church of Holy Trinity, Klokuchka village, 1774",
+        "name:uk": "Церква Св. Трійці, с. Клокучка, 1774",
+        "ref": "82",
+        "religion": "christian",
+        "start_date": "1774",
+        "website": "https://lvivskansen.org/archive/czerkva-sv-trijczi-1774-r-z-s-klokuchka-peredm/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239110",
+      "tags": {
+        "building": "yes",
+        "description": "Дзвіниця 1774 р. з села Клокучка, передмістя Чернівців",
+        "description:en": "Belfry from Klokuchka village, suburb of Chernivtsi, 1774",
+        "historic": "yes",
+        "man_made": "tower",
+        "material": "wood",
+        "name": "Дзвіниця, с. Клокучка, 1774",
+        "name:en": "Belfry, Klokuchka village, 1774",
+        "name:uk": "Дзвіниця, с. Клокучка, 1774",
+        "ref": "83",
+        "religion": "christian",
+        "tower:construction": "freestanding",
+        "tower:type": "bell_tower"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239112",
+      "tags": {
+        "building": "barn",
+        "description": "Стодола з села Бережонка, Вижницького району, Чернівецької області, початок XX ст.",
+        "description:en": "Barn from Berezhonka village, Vyzhnytsia district, Chernivtsi region, beginning of 20 c.",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Стодола, с. Бережонка, поч. XX ст.",
+        "name:en": "Barn, Berezhonka village, beg. of 20 c.",
+        "name:uk": "Стодола, с. Бережонка, поч. XX ст.",
+        "ref": "87"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239113",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Бережонка, Вижницького району, Чернівецької області, початок XX ст.",
+        "description:en": "House from Berezhonka village, Vyzhnytsia district, Chernivtsi region, beginning of 20 c.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Бережонка, поч. XX ст.",
+        "name:en": "House, Berezhonka village, beg. of 20 c.",
+        "name:uk": "Хата, с. Бережонка, поч. XX ст.",
+        "ref": "86",
+        "website": "https://lvivskansen.org/archive/hata-poch-hh-st-z-s-berezhonka-vyzhnyczkog/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239115",
+      "tags": {
+        "building": "stable",
+        "description": "Карник 1880 р. з села Шипинці, Кіцманського району, Чернівецької області",
+        "description:en": "Stable from Shypyntsi village, Kitsman district, Chernivtsi region, 1880",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Карник, с. Шипинці, 1880",
+        "name:en": "Stable, Shypyntsi village, 1880",
+        "name:uk": "Карник, с. Шипинці, 1880",
+        "ref": "88"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239771",
+      "tags": {
+        "building": "house",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Яворів, 1927",
+        "name:uk": "Хата, с. Яворів, 1927",
+        "ref": "78",
+        "website": "https://lvivskansen.org/archive/hata-z-s-yavorova-kosivskogo-rajonu-iv/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239772",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Замагора, Верховинського району, Івано-Франківської бласті, кінець XVIII ст.",
+        "description:en": "House from Zamahora village, Verkhovyna district, Ivano-Frankivsk region, end of 18 c.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Замагора, кін. XVIII ст.",
+        "name:en": "House, Zamahora village, end of 18 c.",
+        "name:uk": "Хата, с. Замагора, кін. XVIII ст.",
+        "ref": "75",
+        "website": "https://lvivskansen.org/archive/hata-z-s-zamagora-verhovynskogo-r-nu/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "364239773",
+      "tags": {
+        "building": "stable",
+        "description": "Стайня з села Замагора, Верховинського району, Івано-Франківської бласті",
+        "description:en": "Stable from Zamahora village, Verkhovyna district, Ivano-Frankivsk region",
+        "historic": "yes",
+        "material": "wood",
+        "name": "Стайня, с. Замагора",
+        "name:en": "Stable, Zamahora village",
+        "name:uk": "Стайня, с. Замагора",
+        "ref": "76"
+      }
+    },
+    {
+      "type": "way",
+      "id": "490728759",
+      "tags": {
+        "disused:railway": "rail",
+        "electrified": "no",
+        "foot": "yes",
+        "gauge": "1520",
+        "name": "Підзамче-Підгайці",
+        "railway": "disused",
+        "service": "spur",
+        "usage": "industrial",
+        "year_of_construction": "1909"
+      }
+    },
+    {
+      "type": "way",
+      "id": "766598209",
+      "tags": {
+        "building": "yes",
+        "description": "Дзвіниця з села Хоросно, Пустомитівського району, Львівської області, 1895 р.",
+        "description:en": "Belfry from Khorosno village, Pustomyty district, Lviv region, 1895.",
+        "historic": "yes",
+        "man_made": "tower",
+        "material": "wood",
+        "name": "Дзвіниця, с. Хоросно, 1895",
+        "name:en": "Belfry, Khorosno village, 1895",
+        "name:uk": "Дзвіниця, с. Хоросно, 1895",
+        "ref": "18",
+        "religion": "christian",
+        "tower:construction": "freestanding",
+        "tower:type": "bell_tower"
+      }
+    },
+    {
+      "type": "way",
+      "id": "767984940",
+      "tags": {
+        "building": "yes",
+        "description": "Криниця (соляна) з села Бабине, Старосамбірського району, Львівської області, 1886 р.",
+        "description:en": "Well (salt) from Babyne village, Staryi Sambir district, Lviv region, 1886.",
+        "drinking_water": "no",
+        "historic": "yes",
+        "man_made": "water_well",
+        "material": "wood",
+        "name": "Соляна криниця, с. Бабине, 1886",
+        "name:en": "Salt well, Babyne village, 1886",
+        "name:uk": "Соляна криниця, с. Бабине, 1886",
+        "ref": "20",
+        "water_characteristic": "mineral",
+        "website": "https://lvivskansen.org/news/solyana-krynyczya-u-skanseni-abo-yak-v-karpatah-sil-varyly/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "767998073",
+      "tags": {
+        "building": "yes",
+        "description": "Пасіка з села Мала Горожанка, Миколаївського району, Львівської області, 30-і рр. XX ст.",
+        "description:en": "Apiary from Mala Horozhanka village, Mykolaiv district, Lviv region, 30's of 19 c.",
+        "historic": "yes",
+        "man_made": "beehive",
+        "material": "wood",
+        "name": "Пасіка, с. Мала Горожанка, 30-і рр. XX ст.",
+        "name:en": "Apiary, Mala Horozhanka village, 30's of 19 c.",
+        "name:uk": "Пасіка, с. Мала Горожанка, 30-і рр. XX ст.",
+        "ref": "28"
+      }
+    },
+    {
+      "type": "way",
+      "id": "767998074",
+      "tags": {
+        "building": "yes",
+        "craft": "beekeeper",
+        "description": "Пасіка з села Осмолода, Рожнятівського району, Івано-Франківської області, 20-і рр. XX ст.",
+        "description:en": "Apiary from Osmoloda village, Rozhniativ district, Ivano-Frankivsk region, 20's of 19 c.",
+        "historic": "yes",
+        "landuse": "apiary",
+        "material": "wood",
+        "name": "Пасіка, с. Осмолода, 20-і рр. XX ст.",
+        "name:en": "Apiary, Osmoloda village, 20's of 19 c.",
+        "name:uk": "Пасіка, с. Осмолода, 20-і рр. XX ст.",
+        "ref": "27",
+        "website": "https://lvivskansen.org/archive/pasika-20-h-rr-z-s-osmoloda-rozhnyativsko/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "768379682",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Пилипець, Міжгірського району, Закарпатської області, 1848 р.",
+        "description:en": "House from Pylypets village, Mizhhirya district, Zakarpattia region, 1848.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Пилипець, 1848",
+        "name:en": "House, Pylypets village, 1848",
+        "name:uk": "Хата, с. Пилипець, 1848",
+        "ref": "34",
+        "website": "https://lvivskansen.org/archive/hata-1848r-z-s-pylypecz-mizhgirskogo-r-nu-z/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "768964456",
+      "tags": {
+        "building": "yes",
+        "description": "Дзвіниця з-під міста Монастирська, Тернопільської області, 2-га пол. XIX ст.",
+        "description:en": "Belfry near Monastyrsk city, Ternopil region, 2nd half of 19 c.",
+        "historic": "yes",
+        "man_made": "tower",
+        "material": "wood",
+        "name": "Дзвіниця, м. Монастирськ, 2-га пол. XIX ст.",
+        "name:en": "Belfry, Monastyrsk city, 2nd half of 19 c.",
+        "name:uk": "Дзвіниця, м. Монастирськ, 2-га пол. XIX ст.",
+        "ref": "102",
+        "religion": "christian",
+        "tower:construction": "freestanding",
+        "tower:type": "bell_tower"
+      }
+    },
+    {
+      "type": "way",
+      "id": "799417512",
+      "tags": {
+        "building": "house",
+        "description": "Хата з села Рівня, Верховинського району, Івано-Франківської області, початок XIX ст.",
+        "description:en": "House from Rivnia village, Verkhovyna district, Ivano-Frankivsk region, beginning of 19 c.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Рівня, поч. XIX ст.",
+        "name:en": "House, Rivnia village, beg. of 19 c.",
+        "name:uk": "Хата, с. Рівня, поч. XIX ст.",
+        "ref": "74"
+      }
+    },
+    {
+      "type": "way",
+      "id": "799417513",
+      "tags": {
+        "building": "house",
+        "description": "Замкнутий двір (ґражда) з села Криворівня, Верховинського району, Івано-Франківської бласті, середина XVIII ст.",
+        "description:en": "Closed courtyard (Grazhda) from Kryvorivnia village, Verkhovyna district, Ivano-Frankivsk region, end of 19c.",
+        "historic": "house",
+        "material": "wood",
+        "name": "Ґражда, с. Криворівня, сер. XVIII ст.",
+        "name:en": "Courtyard, Kryvorivnia village, end of 19 c.",
+        "name:uk": "Ґражда, с. Криворівня, сер. XVIII ст.",
+        "ref": "81",
+        "website": "https://lvivskansen.org/archive/grazhda-ser-hih-st-z-s-kryvorivnya-verhov/"
+      }
+    },
+    {
+      "type": "way",
+      "id": "799425523",
+      "tags": {
+        "building": "house",
+        "description": "Бурдей (землянка), с. Замагора",
+        "historic": "house",
+        "material": "wood",
+        "name": "Бурдей, с. Замагора",
+        "name:uk": "Бурдей, с. Замагора",
+        "ref": "73"
+      }
+    },
+    {
+      "type": "way",
+      "id": "799459070",
+      "tags": {
+        "building": "hut",
+        "description": "Колиба з \"накотом\" (реконструкція) з-під гори Форешек",
+        "description:en": "Kolyba (seasonal hut) (replica), from the Foreshek mountain",
+        "historic": "house",
+        "material": "wood",
+        "name": "Колиба (рек.), г. Форешек",
+        "name:en": "Kolyba (hut) (rep.), Foreshek mountain",
+        "name:uk": "Колиба (рек.), г. Форешек",
+        "ref": "72"
+      }
+    },
+    {
+      "type": "way",
+      "id": "799459071",
+      "tags": {
+        "building": "hut",
+        "description": "Колиба (реконструкція) над річкою Лазещина, з села Котань, Івано-Франківської області",
+        "description:en": "Kolyba (seasonal hut) (replica), by the Lazeshchyna river, Ivano-Frankivsk region",
+        "historic": "house",
+        "material": "wood",
+        "name": "Колиба (рек.), р. Лазещина, с. Котань",
+        "name:en": "Kolyba (hut) (rep.), Lazeshchyna river",
+        "name:uk": "Колиба (рек.), р. Лазещина, с. Котань",
+        "ref": "71"
+      }
+    },
+    {
+      "type": "way",
+      "id": "799469837",
+      "tags": {
+        "building": "house",
+        "historic": "house",
+        "material": "wood",
+        "name": "Хата, с. Бережниця",
+        "name:uk": "Хата, с. Бережниця",
+        "ref": "77"
+      }
+    },
+    {
+      "type": "way",
+      "id": "799476736",
+      "tags": {
+        "building": "yes",
+        "craft": "beekeeper",
+        "description": "Пасіка з села Замагора, Верховинського району, Івано-Франківської бласті",
+        "description:en": "Apiary from Zamahora village, Verkhovyna district, Ivano-Frankivsk region",
+        "historic": "yes",
+        "landuse": "apiary",
+        "material": "wood",
+        "name": "Пасіка, с. Замагора",
+        "name:en": "Apiary, Zamahora village",
+        "name:uk": "Пасіка, с. Замагора",
+        "ref": "79"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1377256616",
+      "tags": {
+        "attraction": "animal",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": "10662118",
+      "tags": {
+        "name": "Бойківщина",
+        "name:en": "Boiko ethnic region",
+        "name:uk": "Бойківщина",
+        "type": "site"
+      }
+    },
+    {
+      "type": "relation",
+      "id": "12215905",
+      "tags": {
+        "name": "Шевченківський гай",
+        "name:en": "Shevchenkivskyi hai",
+        "name:uk": "Шевченківський гай",
+        "public_transport": "stop_area",
+        "type": "public_transport"
+      }
+    },
+    {
+      "type": "relation",
+      "id": "12215906",
+      "tags": {
+        "name": "Шевченківський гай",
+        "name:en": "Shevchenkivskyi hai",
+        "name:uk": "Шевченківський гай",
+        "public_transport": "stop_area",
+        "type": "public_transport"
+      }
+    },
+    {
+      "type": "relation",
+      "id": "18986322",
+      "tags": {
+        "barrier": "fence",
+        "contact:email": "museumlviv@gmail.com",
+        "contact:phone": "+380 32 271 2105",
+        "contact:website": "https://lvivskansen.org/",
+        "fee": "yes",
+        "leisure": "park",
+        "name": "Шевченківський гай",
+        "name:de": "Schewtschenko-Hain",
+        "name:en": "Shevchenkivskyi Hai",
+        "name:fr": "Chevtchenskiy hay",
+        "name:pl": "Skansen „Szewczenkowski gaj“",
+        "name:ru": "Шевченковский гай",
+        "name:uk": "Шевченківський гай",
+        "official_name": "Музей народної архітектури і побуту імені Климентія Шептицького „Шевченківський гай“",
+        "official_name:de": "Museum für Volksarchitektur und Landleben „Schewtschenko-Hain“",
+        "official_name:en": "Skansen of Folk Architecture and Rural Life „Shevchenkivskyi Hai\"",
+        "official_name:uk": "Скансен народної архітектури і побуту імені Климентія Шептицького „Шевченківський гай“",
+        "opening_hours": "09:00-18:00",
+        "tourism": "theme_park",
+        "type": "multipolygon",
+        "website": "https://lvivskansen.org/",
+        "wikidata": "Q4522268",
+        "wikipedia": "uk:Шевченківський гай"
+      }
+    }
+  ],
+  "compositionRule": "Five visibly fictional regional architecture samples; not surveyed exhibit placements. Preserve LV_SHEVCHENKIVSKYI and source entrance anchor."
+}

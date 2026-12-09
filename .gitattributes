@@ -1,0 +1,4 @@
+# Prepared world and navigation assets hash their source files byte for byte.
+Assets/** -text
+Packages/*.json -text
+ProjectSettings/*.asset -text

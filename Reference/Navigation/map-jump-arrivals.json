@@ -1,0 +1,70 @@
+{
+  "purpose": "Reviewed fast-travel arrivals, separate from generated OSM geography",
+  "opera": {
+    "source": "Builds/QA/art-refinement-04/emulator/opera-dry-walking.json",
+    "arrival": [
+      -329.94,
+      0.05,
+      193.93
+    ],
+    "spawn": "quick.lv_opera"
+  },
+  "highCastle": {
+    "source": "Builds/QA/art-refinement-10/emulator/summit-restart.json",
+    "arrival": [
+      588.993,
+      26.24,
+      688.026
+    ],
+    "spawn": "quick.lv_high_castle"
+  },
+  "others": "Reuse validated production interior entries, exterior return entries, or the park arrival. BookForum arrives outside so the fictional event remains opt-in; ChapterOne venues arrive outside so their existing gates remain enforced.",
+  "acceptance": "Source positions require current Physics/PlayMode and exact APK touch/restart verification before delivery. Pixel8 untouched.",
+  "diana": {
+    "source": "Builds/QA/v0.5/emulator-candidate3/diana-walking.json",
+    "arrival": [
+      77.991,
+      0.05,
+      -17
+    ],
+    "spawn": "quick.lv_diana_cafe"
+  },
+  "koliy": {
+    "source": "Builds/QA/v0.5/emulator-candidate3/koliy-walking.json",
+    "arrival": [
+      183.139,
+      0.05,
+      -109.123
+    ],
+    "spawn": "quick.lv_koliy"
+  },
+  "mytna": {
+    "source": "Builds/QA/v0.5/emulator-candidate3/mytna-walking.json",
+    "arrival": [
+      348.003,
+      0.05,
+      -284.954
+    ],
+    "spawn": "quick.lv_mytna"
+  },
+  "boim": {
+    "source": "Builds/QA/art-refinement-04/emulator/boim-portal-walking.json",
+    "arrival": [
+      -43.022,
+      0.05,
+      -123.061
+    ],
+    "spawn": "quick.lv_boim"
+  },
+  "fedorov": {
+    "source": "Builds/QA/mission-courtyard-05/fedorov-arrival-diagnostic.json",
+    "arrival": [
+      237.905,
+      0.05,
+      79.616
+    ],
+    "spawn": "quick.lv_fedorov_market",
+    "legacyAlias": "ch2.lv_fedorov_market",
+    "reason": "OSM POI is monument center;existing base and statue overlap its old arrival. Reviewed candidate is2.2m south of plinth edge. Needs current physics/walking/restart acceptance."
+  }
+}

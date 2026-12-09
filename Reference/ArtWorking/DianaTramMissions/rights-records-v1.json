@@ -1,0 +1,13 @@
+{
+  "title": "Diana cafe and fictional tram investigations — original six-tile atlas",
+  "generator": "OpenAI built-in image_gen",
+  "generatedDate": "2026-11-02",
+  "defaultOriginal": "Private generation archive",
+  "workspaceOriginal": "Reference/ArtWorking/DianaTramMissions/atlas-v1.png",
+  "runtimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/diana-tram-atlas-v1.png",
+  "sha256": "377ee67450db4834edaac029cfe3b28df0c817068fce95a403d91000bb9c2141",
+  "exactPrompt": "atlas-prompt-v1.txt",
+  "thirdPartyInputs": [],
+  "rights": "Original generated game artwork. No reference photographs, logos, actual ticket designs or historical route claims. Fictional tram and puzzle props. Native UI supplies all words, clock times and route symbols.",
+  "layout": "3 columns x 2 rows; notebook, open book/bookmark, umbrella, receipt, ticket, fictional tram postcard"
+}

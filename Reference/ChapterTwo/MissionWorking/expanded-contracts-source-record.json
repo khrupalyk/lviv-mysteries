@@ -1,0 +1,20 @@
+{
+  "status": "Four additional contracts merged in production10;all four case flows executed;startup reliability OPEN. Original17/62source bytes preserved.",
+  "questIdsSuppliedByTaskCards": [
+    "SCIENTISTS_WITNESS",
+    "POTOCKI_PROVENANCE",
+    "ARSENAL_WALLS",
+    "BOIM_SYMBOLS"
+  ],
+  "actionAndRewardIds": "New authored IDs;no such action/reward IDs are supplied for these8expanded quests in the original17quest/62action JSON. Preserve every existing supplied ID and source byte.",
+  "taskCards": [
+    "T27",
+    "T29",
+    "T31",
+    "T33"
+  ],
+  "sourceContract": "Reference/ChapterTwo/Lviv_Mysteries_Expansion_Agent_Pack/data/quest_definitions.json",
+  "nextStep": "Append remaining4expanded definitions and evaluated rules without changing supplied original source;keep startup-memory investigation open.",
+  "runtime": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/expanded-contracts.json",
+  "exactApkSha256": "4eeb9b619f7c899584cb39e335562a7ad1830f766bd081426c391ed1f1add945"
+}

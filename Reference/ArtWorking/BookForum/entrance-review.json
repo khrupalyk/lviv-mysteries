@@ -1,0 +1,16 @@
+{
+  "status": "Photo-reviewed authoring candidate, not a live destination",
+  "id": "LV_BOOKFORUM",
+  "osmId": "way/160741190",
+  "edge": 17,
+  "wallX": -426.6225,
+  "wallZ": -421.84950000000003,
+  "width": 10.418165001572957,
+  "yaw": -41.76279042342696,
+  "x": -429.1534831430025,
+  "z": -419.0150469081608,
+  "frontArcadeEdge": 0,
+  "photoReference": "https://lviv.travel/ua/places/museums/lvivskyi-palats-mystetstv",
+  "notSurveyed": true,
+  "geometryCheck": "Arrival is outside all current imported footprints; collision/touch review still required"
+}

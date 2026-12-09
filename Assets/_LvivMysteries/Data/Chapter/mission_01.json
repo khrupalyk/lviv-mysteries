@@ -1,0 +1,18 @@
+{
+  "id": "Q01",
+  "scene": "OldTown",
+  "place": "Rynok Square",
+  "mechanic": "fountain ordering",
+  "fountain_photo_order": [
+    "Diana",
+    "Neptune",
+    "Adonis",
+    "Amphitrite"
+  ],
+  "required": [
+    "LEVKO",
+    "ORYSIA"
+  ],
+  "successFlag": "Q01_FOUNTAIN_SEQUENCE_SOLVED",
+  "next": "CoffeeCafe"
+}

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e607164b6397f488fb09286cbf319cdf, type: 3}
+  m_Name: OldTown
+  m_EditorClassIdentifier: Assembly-CSharp::LvivMysteries.PreparedEnvironmentCatalog
+  schema: 2
+  scene: 0
+  sourceHash: 9e23377c526bae7fb3454db816442a96e1ada0e01d8259cb9ae2b8fa873c4fba
+  unityVersion: 6000.6.7f1
+  prefabResource: 
+  chunkResources:
+  - Exploration/Prepared/Chunks/OldTown-000
+  - Exploration/Prepared/Chunks/OldTown-001
+  - Exploration/Prepared/Chunks/OldTown-002
+  - Exploration/Prepared/Chunks/OldTown-003
+  - Exploration/Prepared/Chunks/OldTown-004
+  - Exploration/Prepared/Chunks/OldTown-005
+  - Exploration/Prepared/Chunks/OldTown-006
+  - Exploration/Prepared/Chunks/OldTown-007
+  - Exploration/Prepared/Chunks/OldTown-008
+  - Exploration/Prepared/Chunks/OldTown-009
+  - Exploration/Prepared/Chunks/OldTown-010
+  - Exploration/Prepared/Chunks/OldTown-011
+  - Exploration/Prepared/Chunks/OldTown-012
+  - Exploration/Prepared/Chunks/OldTown-013
+  - Exploration/Prepared/Chunks/OldTown-014
+  - Exploration/Prepared/Chunks/OldTown-015
+  - Exploration/Prepared/Chunks/OldTown-016
+  - Exploration/Prepared/Chunks/OldTown-017
+  - Exploration/Prepared/Chunks/OldTown-018
+  - Exploration/Prepared/Chunks/OldTown-019
+  - Exploration/Prepared/Chunks/OldTown-020
+  - Exploration/Prepared/Chunks/OldTown-021
+  - Exploration/Prepared/Chunks/OldTown-022
+  - Exploration/Prepared/Chunks/OldTown-023
+  - Exploration/Prepared/Chunks/OldTown-024
+  - Exploration/Prepared/Chunks/OldTown-025
+  - Exploration/Prepared/Chunks/OldTown-026
+  - Exploration/Prepared/Chunks/OldTown-027
+  - Exploration/Prepared/Chunks/OldTown-028
+  - Exploration/Prepared/Chunks/OldTown-029
+  - Exploration/Prepared/Chunks/OldTown-030
+  - Exploration/Prepared/Chunks/OldTown-031
+  - Exploration/Prepared/Chunks/OldTown-032
+  chunks: 33
+  objects: 37684
+  renderers: 25463
+  colliders: 11810
+  actions: 58
+  assets: 8294
+  bundleFile: 
+  bundleSourceHash: 
+  bundleAssets: []
+  bundleCrc: 0

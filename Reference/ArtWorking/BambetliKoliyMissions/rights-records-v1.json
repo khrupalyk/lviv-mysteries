@@ -1,0 +1,12 @@
+{
+  "title": "Bambetli bench/postcard and fictional community correspondence atlas",
+  "generator": "OpenAI built-in image_gen",
+  "generatedDate": "2026-11-02",
+  "defaultOriginal": "Private generation archive",
+  "runtimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/bambetli-koliy-atlas-v1.png",
+  "sha256": "a52876f1686b17a67c4a73141fa3374970c39a84e17cd8e2a5ab9509d9bcbb54",
+  "exactPrompt": "atlas-prompt-v1.txt",
+  "thirdPartyInputs": [],
+  "rights": "Original game artwork. No copied photographs,real archive correspondence,memorial names/inscriptions,logos or venue branding. Fictional bench mechanism,postcard and letters. Historical context is sourced separately;all text is authored native UI.",
+  "layout": "3columns by2rows:storage bench,passage postcard,spool letter,book letter,jug letter,community folder"
+}

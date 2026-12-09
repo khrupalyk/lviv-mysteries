@@ -1,0 +1,9 @@
+{
+  "asset": "Reference/ArtWorking/StryiskyiPark/water-v1.png",
+  "prompt": "water-prompt-v1.txt",
+  "mode": "built-in image_gen",
+  "sha256": "26129bc08c4d46dfaab5c59be36a3166f7d6f425301200a7d4e5a2b3af6797aa",
+  "rights": "Original pixel-painted water material; no source photographs.",
+  "status": "Integrated painted water and original planted-stone shore; Play Mode art/joystick/corridor passed. Final exact APK build and emulator acceptance pending.",
+  "runtime": "Assets/_LvivMysteries/Resources/ChapterTwo/stryiskyi-water-v1.png"
+}

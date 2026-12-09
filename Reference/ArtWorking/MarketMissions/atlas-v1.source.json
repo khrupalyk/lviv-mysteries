@@ -1,0 +1,9 @@
+{
+  "generator": "built-in image_gen",
+  "defaultOutputPreserved": "Private generation archive",
+  "selected": "Reference/ArtWorking/MarketMissions/atlas-v1.png",
+  "runtime": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/market-atlas-v1.png",
+  "sha256": "8850334e4d1e61ce443d5ab448ec30dab13d7ddfd9a0d713bc12394cbe06ac94",
+  "prompt": "Reference/ArtWorking/MarketMissions/atlas-prompt-v1.txt",
+  "referencePhotosPackaged": false
+}

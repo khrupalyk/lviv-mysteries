@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "fictional": true,
+  "plants": [
+    {
+      "id": "plant.rosette",
+      "label": "Зразок А · 1",
+      "shape": "Низька розетка з широкими овальними листками.",
+      "target": "map.park.plant.0",
+      "art": 0
+    },
+    {
+      "id": "plant.fronds",
+      "label": "Зразок Б · 2",
+      "shape": "Розлогі дуги з багатьма дрібними листочками.",
+      "target": "map.park.plant.1",
+      "art": 1
+    },
+    {
+      "id": "plant.stalks",
+      "label": "Зразок В · 3",
+      "shape": "Три високі стебла з голівками над вузьким листям.",
+      "target": "map.park.plant.2",
+      "art": 2
+    }
+  ],
+  "silhouetteOrder": [
+    "plant.stalks",
+    "plant.rosette",
+    "plant.fronds"
+  ],
+  "notebookPresent": [
+    "plant.stalks",
+    "plant.rosette"
+  ],
+  "missingPlant": "plant.fronds",
+  "letters": [
+    {
+      "id": "letter.reply",
+      "title": "Відповідь",
+      "author": "Нестор Папір",
+      "text": "Таїсо, відповідаю на твоє прохання. Принеси три аркуші до нашої читальні. Спершу склади перелік того, що хочеш зберегти; повернення листів підтвердимо згодом.",
+      "target": "map.lychakiv.illustration.0",
+      "art": 0
+    },
+    {
+      "id": "letter.return",
+      "title": "Повернення",
+      "author": "Таїса Полин",
+      "text": "Несторе, перелік готовий і доданий до пакунка. Повертаю тобі листи після нашої роботи. Чисті аркуші стали трьома короткими спогадами про буденні міські справи.",
+      "target": "map.lychakiv.illustration.1",
+      "art": 1
+    },
+    {
+      "id": "letter.request",
+      "title": "Прохання",
+      "author": "Таїса Полин",
+      "text": "Несторе, я знайшла три чисті аркуші й хочу записати маленьку історію нашого міста. Підкажи, куди їх принести та як упорядкувати. Чекатиму твоєї відповіді.",
+      "target": "map.lychakiv.illustration.2",
+      "art": 2
+    },
+    {
+      "id": "letter.inventory",
+      "title": "Перелік",
+      "author": "Таїса Полин",
+      "text": "Після твоєї відповіді складаю обіцяний перелік: прохання, відповідь і три аркуші спогадів. Усе підготовано для повернення; самі листи надішлю наступним повідомленням.",
+      "target": "map.lychakiv.illustration.3",
+      "art": 3
+    }
+  ],
+  "letterOrder": [
+    "letter.request",
+    "letter.reply",
+    "letter.inventory",
+    "letter.return"
+  ],
+  "parkHistory": "Стрийський парк — історичний міський парк із пейзажними алеями, ставком та оранжереєю. У грі географія доріжок спирається на локальну мапу; навчальні рослини й зошит вигадані.",
+  "parkSource": "https://lviv.travel/ua/places/parks/striiskii-park-27",
+  "archiveHistory": "Личаківський цвинтар засновано 1786 року. Це місце пам’яті й музейний простір. У нашій справі досліджують лише вигадані документи в умовній читальні; жодні надгробки або меморіальні предмети не є механізмами гри.",
+  "archiveSource": "https://lviv.travel/ua/places/museums/muzei-lichakivskii-tsvintar",
+  "fiction": "Усі автори, листи, адреси й події цього пакунка вигадані. Читальня та її план не відтворюють реального архіву."
+}

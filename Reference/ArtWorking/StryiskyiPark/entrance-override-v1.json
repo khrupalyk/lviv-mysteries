@@ -1,0 +1,22 @@
+{
+  "sourceBoundary": "relation/5423208",
+  "sourceEdge": [
+    [
+      -71.396,
+      -1646.082
+    ],
+    [
+      -66.06,
+      -1665.175
+    ]
+  ],
+  "retainedApproachNode": "node/5029521924",
+  "gate": {
+    "x": -68.728,
+    "y": 0.05,
+    "z": -1655.6285
+  },
+  "yaw": 74.38569580467124,
+  "arcadeWidthScale": 0.8260258195201157,
+  "review": "Two public source footway crossings use the two side openings. Arcade artwork/height is an original approximation; this edge is source geography, not a tagged surveyed arch footprint."
+}

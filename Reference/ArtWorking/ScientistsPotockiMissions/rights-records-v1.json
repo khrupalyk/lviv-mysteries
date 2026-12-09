@@ -1,0 +1,24 @@
+{
+  "generator": "built-in image_gen",
+  "generatedDate": "2026-11-02",
+  "defaultOriginal": "Private generation archive",
+  "workspaceOriginal": "Reference/ArtWorking/ScientistsPotockiMissions/atlas-v1.png",
+  "sha256": "f747f2b4479176bf1833f2656d5358e6faaaf612b6d09b817a076162ded5a4d0",
+  "prompt": "Reference/ArtWorking/ScientistsPotockiMissions/atlas-prompt-v1.txt",
+  "promptSha256": "b621afa14bb239f6c112dc6913ff0620467bfc4e14c6863da74aa66ad8bb8d96",
+  "referenceImages": [],
+  "originalFictionalGameArtwork": true,
+  "realPortraitsMuseumArtPhotosLogosOrLabelsCopied": false,
+  "tiles": [
+    "fictionalLidiya",
+    "fictionalMyroslav",
+    "fictionalDanylo",
+    "round-dabRoofCatalog",
+    "diagonal-strokeRoofCatalog",
+    "curved-strokeStillLifeCatalog"
+  ],
+  "runtimeImported": true,
+  "status": "Imported and visually reviewed in actual GameView and exact preview09 emulator APK",
+  "runtimeAtlas": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/scientists-potocki-atlas-v1.png",
+  "verifiedApkSha256": "88d8e6b9b200fb597d896a63c3a294f1f49081300b02e2f353a9289c456bca0a"
+}

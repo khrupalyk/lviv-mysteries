@@ -1,0 +1,10 @@
+{
+  "mode": "built-in image_gen",
+  "asset": "Reference/ArtWorking/BookForum/cover-banner-atlas-v1.png",
+  "prompt": "Reference/ArtWorking/BookForum/cover-banner-atlas-prompt-v1.txt",
+  "sha256": "2430af4f6dc7f93bf990345cc49fc04b2135f3dd408a791fe1f97b0a3b7deb85",
+  "rights": "Original invented covers and publisher emblems; no real logos, book text or reference images supplied",
+  "status": "Original source retained outside Assets; copied into preview09 working source. Festival implementation awaiting compilation/runtime acceptance; manuscript mission deferred.",
+  "observedLayout": "Three columns; two cover rows about y0..450 and y450..895, banner row y895..1536. Output rows are not equal despite the prompt. Author explicit crop rectangles; do not assume 3x3 equal UVs.",
+  "eventContract": "Festival must require an explicit fictional-event flag, default off, independent of real dates; no permanent outside booths. SIDE_BOOKFORUM_001 deferred until map milestone passes."
+}

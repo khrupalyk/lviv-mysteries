@@ -1,0 +1,27 @@
+{
+  "status": "Reference preparation only; no runtime environment or entrance approved",
+  "id": "LV_SCIENTISTS",
+  "sourceFeature": "way/165709572",
+  "sourceCoordinateCentre": [
+    -735.344,
+    -23.077
+  ],
+  "sources": [
+    {
+      "url": "https://lviv.travel/ua/places/attractions/miske-kazino-budinok-vchenikh",
+      "use": "Primary city guide; address and architectural study"
+    }
+  ],
+  "photoUrls": [
+    "https://lviv.travel/image/blocks/09/0d/090d751ea32a29ce6b2ff12fc0f3cff5db03cf47_1671546382.jpeg?crop=12000%2C6000%2C-6000%2C-2000&w=600",
+    "https://lviv.travel/image/locations/72/44/7244e85d6c4fecc97bcd7d9f1ce8c64819b381df_1671545558.jpg?crop=1911%2C1028%2C4%2C137"
+  ],
+  "rights": "Reference only; city guide attributes photos to House of Scientists. Do not package photographs, existing portraits or logos. Ship original pixel art.",
+  "architecturalFocus": [
+    "Neo-Baroque facade, deep portal, supported balcony and loggia",
+    "Original carved-timber stair interpretation, mirrors and chandelier",
+    "Two walkable flights with a clear isometric view; no whole-palace clone"
+  ],
+  "runtimePrerequisite": "A geographically connected western district, with existing styles frozen by OSM ID. Current source-centre is outside playable OldTown bounds.",
+  "missionGate": "Implement the complete detailed environment before the witness/reflection puzzle. Full-map review still precedes mission implementation."
+}

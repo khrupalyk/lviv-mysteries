@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "edition.a",
+      "title": "Зелена ліхтарня",
+      "coverYear": "1848",
+      "colophonYear": "1848",
+      "paperYear": "1848",
+      "fragment": "ВІРМЕН",
+      "art": 0
+    },
+    {
+      "id": "edition.b",
+      "title": "Міст у кільці",
+      "coverYear": "1891",
+      "colophonYear": "1912",
+      "paperYear": "1848",
+      "fragment": "19",
+      "art": 1
+    },
+    {
+      "id": "edition.c",
+      "title": "Дахи над містом",
+      "coverYear": "1912",
+      "colophonYear": "1912",
+      "paperYear": "1912",
+      "fragment": "СЬКА",
+      "art": 2
+    },
+    {
+      "id": "cup.roman",
+      "title": "Роман · зелена чашка",
+      "fragment": "Роман",
+      "art": 3
+    },
+    {
+      "id": "cup.lada",
+      "title": "Лада · золота чашка",
+      "fragment": "Лада",
+      "art": 4
+    },
+    {
+      "id": "cup.emil",
+      "title": "Еміль · бордова чашка",
+      "fragment": "Еміль",
+      "art": 5
+    }
+  ],
+  "quests": [
+    {
+      "id": "CH2_MAIN_01",
+      "hints": [
+        "Поговори з Остапом і знайди три обкладинки зі спільним листком у куті.",
+        "На клаптиках є дві частини назви вулиці та номер будинку.",
+        "Склади: ВІРМЕН → СЬКА → 19. Потрібні розмова й огляд усіх трьох книг."
+      ],
+      "completion": "Першу сторінку розділу «Голоси міста» збережено в Книзі загублених легенд. Покажчик веде на Вірменську, 19 — до «Вірменки».",
+      "actions": [
+        {
+          "id": "CH2_BOOKSELLER_TALK",
+          "kind": "observe",
+          "requires": []
+        },
+        {
+          "id": "CH2_INSPECT_COVER_A",
+          "kind": "observe",
+          "requires": [
+            "CH2_BOOKSELLER_TALK"
+          ]
+        },
+        {
+          "id": "CH2_INSPECT_COVER_B",
+          "kind": "observe",
+          "requires": [
+            "CH2_BOOKSELLER_TALK"
+          ]
+        },
+        {
+          "id": "CH2_INSPECT_COVER_C",
+          "kind": "observe",
+          "requires": [
+            "CH2_BOOKSELLER_TALK"
+          ]
+        },
+        {
+          "id": "CH2_BOOK_RECONSTRUCT",
+          "kind": "puzzle",
+          "requires": [
+            "CH2_BOOKSELLER_TALK",
+            "CH2_INSPECT_COVER_A",
+            "CH2_INSPECT_COVER_B",
+            "CH2_INSPECT_COVER_C"
+          ],
+          "options": [
+            "edition.a",
+            "edition.b",
+            "edition.c"
+          ],
+          "solution": [
+            "edition.a",
+            "edition.c",
+            "edition.b"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "SIDE_BOOK_001",
+      "hints": [
+        "Порівняй три різні примірники; повторний огляд однієї книги не замінить решту.",
+        "Зістав дату обкладинки, друкарського запису й паперової вставки.",
+        "Друкарські дати: 1848 / 1912 / 1912. «Міст у кільці» поєднує три різні роки."
+      ],
+      "completion": "Складену книгу знайдено. Відкриття книжкового ринку записано в нотатнику.",
+      "actions": [
+        {
+          "id": "BOOK_INSPECT_3",
+          "kind": "group",
+          "requires": [],
+          "targets": [
+            "edition.a",
+            "edition.b",
+            "edition.c"
+          ]
+        },
+        {
+          "id": "BOOK_MATCH_DATES",
+          "kind": "puzzle",
+          "requires": [
+            "BOOK_INSPECT_3"
+          ],
+          "options": [
+            "1848",
+            "1891",
+            "1912"
+          ],
+          "solution": [
+            "1848",
+            "1912",
+            "1912"
+          ],
+          "unique": false
+        },
+        {
+          "id": "BOOK_PICK_TRUE_VOLUME",
+          "kind": "puzzle",
+          "requires": [
+            "BOOK_MATCH_DATES"
+          ],
+          "options": [
+            "edition.a",
+            "edition.b",
+            "edition.c"
+          ],
+          "solution": [
+            "edition.b"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "SIDE_PHOTO_001",
+      "hints": [
+        "Попроси Мирона назвати умовну ціну, перш ніж погоджуватися на сувенір.",
+        "Після згоди обери одне з трьох авторських тл.",
+        "Погодь умовні 30 грн, обери тло й натисни «ЗРОБИТИ СУВЕНІР». Реальних платежів немає."
+      ],
+      "completion": "Газетну шпальту збережено. Її можна знову оглянути в нотатнику.",
+      "actions": [
+        {
+          "id": "PHOTO_AGREE_PRICE",
+          "kind": "consent",
+          "requires": [],
+          "quote": 30
+        },
+        {
+          "id": "PHOTO_PICK_BACKGROUND",
+          "kind": "choice",
+          "requires": [
+            "PHOTO_AGREE_PRICE"
+          ],
+          "options": [
+            "market",
+            "roofs",
+            "arcades"
+          ]
+        },
+        {
+          "id": "PHOTO_POSE",
+          "kind": "pose",
+          "requires": [
+            "PHOTO_AGREE_PRICE",
+            "PHOTO_PICK_BACKGROUND"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH2_MAIN_02",
+      "completion": "Порядок спогадів відновлено: Роман → Лада → Еміль. Нову сторінку додано до розділу «Голоси міста». На звороті — слід: Вірменська, 35, галерея.",
+      "hints": [
+        "Роман був у кафе до дощу. Послухай його й Софію, потім оглянь ілюстровану стіну.",
+        "У Лади золота чашка з парою; за вікном дощ. У Еміля бордова чашка й вечірнє світло після дощу.",
+        "Спочатку Роман із зеленою чашкою, далі Лада із золотою, потім Еміль із бордовою."
+      ],
+      "actions": [
+        {
+          "id": "CH2_BARISTA_INTERVIEW",
+          "kind": "observe",
+          "requires": []
+        },
+        {
+          "id": "CH2_REGULAR_INTERVIEW",
+          "kind": "observe",
+          "requires": [
+            "CH2_BARISTA_INTERVIEW"
+          ]
+        },
+        {
+          "id": "CH2_PHOTO_WALL",
+          "kind": "observe",
+          "requires": [
+            "CH2_BARISTA_INTERVIEW",
+            "CH2_REGULAR_INTERVIEW"
+          ]
+        },
+        {
+          "id": "CH2_ORDER_TIMELINE",
+          "kind": "puzzle",
+          "requires": [
+            "CH2_BARISTA_INTERVIEW",
+            "CH2_REGULAR_INTERVIEW",
+            "CH2_PHOTO_WALL"
+          ],
+          "options": [
+            "cup.roman",
+            "cup.lada",
+            "cup.emil"
+          ],
+          "solution": [
+            "cup.roman",
+            "cup.lada",
+            "cup.emil"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "SIDE_VIRMENKA_001",
+      "completion": "Пісочну каву приготовано. Софія додала до нотатника мальовану чашку на згадку про відвідини.",
+      "hints": [
+        "Почни біля пісочної станції. Кнопки − / + змінюють ігрове тепло; це окрема необов’язкова вправа.",
+        "Зелена смуга тепла — 45–55. У ній перейди до настоювання й стеж за другою шкалою.",
+        "Встанови тепло 50, почни настоювання й заверши, коли мине 3,5–5,5 секунди. Після помилки можна спокійно повторити."
+      ],
+      "actions": [
+        {
+          "id": "COFFEE_START",
+          "kind": "start",
+          "requires": []
+        },
+        {
+          "id": "COFFEE_HEAT_TARGET",
+          "kind": "heat",
+          "requires": [
+            "COFFEE_START"
+          ],
+          "minimum": 45,
+          "maximum": 55,
+          "step": 5
+        },
+        {
+          "id": "COFFEE_TIMER_FINISH",
+          "kind": "timing",
+          "requires": [
+            "COFFEE_START",
+            "COFFEE_HEAT_TARGET"
+          ],
+          "minimum": 3.5,
+          "maximum": 5.5
+        }
+      ]
+    },
+    {
+      "id": "CH2_MAIN_03",
+      "completion": "Три шари показали скрипку, світлові знаки й театральний фронтон. Сторінка доповнила розділ «Голоси міста». Наступний слід — фонтан перед Львівською оперою.",
+      "hints": [
+        "Порожня рама — підказка до трьох шарів, а не зникла картина. Поговори з Лесею й знайди два різні ескізи.",
+        "У скрипки гриф має дивитися вгору; книжка лежить під світловими нитками; фронтон стоїть над колонами.",
+        "Від початкових положень поверни скрипку на 90°, світлові нитки на 180°, фронтон на 270°. Потім перевір усі три шари."
+      ],
+      "actions": [
+        {
+          "id": "CH2_TALK_CURATOR",
+          "kind": "observe",
+          "requires": []
+        },
+        {
+          "id": "CH2_INSPECT_EMPTY_FRAME",
+          "kind": "observe",
+          "requires": [
+            "CH2_TALK_CURATOR"
+          ]
+        },
+        {
+          "id": "CH2_COLLECT_SKETCH_1",
+          "kind": "observe",
+          "requires": [
+            "CH2_TALK_CURATOR",
+            "CH2_INSPECT_EMPTY_FRAME"
+          ]
+        },
+        {
+          "id": "CH2_COLLECT_SKETCH_2",
+          "kind": "observe",
+          "requires": [
+            "CH2_TALK_CURATOR",
+            "CH2_INSPECT_EMPTY_FRAME"
+          ]
+        },
+        {
+          "id": "CH2_ALIGN_COLLAGE",
+          "kind": "puzzle",
+          "requires": [
+            "CH2_TALK_CURATOR",
+            "CH2_INSPECT_EMPTY_FRAME",
+            "CH2_COLLECT_SKETCH_1",
+            "CH2_COLLECT_SKETCH_2"
+          ],
+          "options": [
+            "0",
+            "90",
+            "180",
+            "270"
+          ],
+          "solution": [
+            "90",
+            "180",
+            "270"
+          ],
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "SIDE_DZYGA_001",
+      "completion": "Ілля погодив показ. Картину «Синій птах біля бурштинового вікна» відкрито під пересувною панеллю. Відкриття збережено; робота лишилася в галереї.",
+      "hints": [
+        "Це окрема справа. Оглянь закриту панель експозиції й порівняй два різні ескізи. Порожня рама праворуч належить іншій загадці.",
+        "На одному ескізі — синє перо, на другому — золота віконна перемичка. Після порівняння попроси дозволу в Іллі.",
+        "Обери «Синій птах», отримай явний дозвіл автора й відкрий «Нижню панель експозиції». Помилки не забирають ескізів."
+      ],
+      "actions": [
+        {
+          "id": "DZYGA_CHECK_FRAME",
+          "kind": "observe",
+          "requires": []
+        },
+        {
+          "id": "DZYGA_COMPARE_SKETCHES",
+          "kind": "puzzle",
+          "requires": [
+            "DZYGA_CHECK_FRAME"
+          ],
+          "targets": [
+            "CH2_COLLECT_SKETCH_1",
+            "CH2_COLLECT_SKETCH_2"
+          ],
+          "options": [
+            "bluebird",
+            "lantern",
+            "arches"
+          ],
+          "solution": [
+            "bluebird"
+          ],
+          "unique": false
+        },
+        {
+          "id": "DZYGA_TALK_ARTIST",
+          "kind": "consent",
+          "requires": [
+            "DZYGA_COMPARE_SKETCHES"
+          ]
+        },
+        {
+          "id": "DZYGA_REVEAL_LAYER",
+          "kind": "puzzle",
+          "requires": [
+            "DZYGA_CHECK_FRAME",
+            "DZYGA_COMPARE_SKETCHES",
+            "DZYGA_TALK_ARTIST"
+          ],
+          "options": [
+            "upper.frame",
+            "exhibition.lower",
+            "stone.wall"
+          ],
+          "solution": [
+            "exhibition.lower"
+          ],
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "CH2_MAIN_04",
+      "completion": "Розділ «Голоси міста» доповнив Книгу загублених легенд. Лист архіваріуса збережено. Місто відкрите для прогулянки й додаткових історій.",
+      "evidence": [
+        "CH2_PAGE_A",
+        "CH2_PAGE_B",
+        "CH2_PAGE_C"
+      ],
+      "hints": [
+        "Оглянь табличку й чотири різні смуги. Вода й анімація не потрібні.",
+        "У рядку з колажу йдеться про сторінки й книгу.",
+        "Обери літературу. Потім окремо збережи лист архіваріуса."
+      ],
+      "actions": [
+        {
+          "id": "CH2_READ_OPERA_PLAQUE",
+          "kind": "observe"
+        },
+        {
+          "id": "CH2_OBSERVE_STRAND_1",
+          "kind": "observe",
+          "requires": [
+            "CH2_READ_OPERA_PLAQUE"
+          ]
+        },
+        {
+          "id": "CH2_OBSERVE_STRAND_2",
+          "kind": "observe",
+          "requires": [
+            "CH2_READ_OPERA_PLAQUE"
+          ]
+        },
+        {
+          "id": "CH2_OBSERVE_STRAND_3",
+          "kind": "observe",
+          "requires": [
+            "CH2_READ_OPERA_PLAQUE"
+          ]
+        },
+        {
+          "id": "CH2_OBSERVE_STRAND_4",
+          "kind": "observe",
+          "requires": [
+            "CH2_READ_OPERA_PLAQUE"
+          ]
+        },
+        {
+          "id": "CH2_SELECT_LITERATURE",
+          "kind": "puzzle",
+          "requires": [
+            "CH2_READ_OPERA_PLAQUE",
+            "CH2_OBSERVE_STRAND_1",
+            "CH2_OBSERVE_STRAND_2",
+            "CH2_OBSERVE_STRAND_3",
+            "CH2_OBSERVE_STRAND_4"
+          ],
+          "options": [
+            "possibilities",
+            "people",
+            "love",
+            "literature"
+          ],
+          "solution": [
+            "literature"
+          ],
+          "unique": false
+        },
+        {
+          "id": "CH2_FINAL_NOTE",
+          "kind": "acknowledge",
+          "requires": [
+            "CH2_READ_OPERA_PLAQUE",
+            "CH2_OBSERVE_STRAND_1",
+            "CH2_OBSERVE_STRAND_2",
+            "CH2_OBSERVE_STRAND_3",
+            "CH2_OBSERVE_STRAND_4",
+            "CH2_SELECT_LITERATURE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIDE_COURTYARD_001",
+      "completion": "Листівку з трьома ярусами аркад і штемпелем збережено. Її можна оглянути в нотатнику.",
+      "hints": [
+        "Знайди точку огляду під трьома ярусами. Оглянь символи на підлозі.",
+        "Поверни три шари рамки: корона вгору, опори донизу, дуга над ними.",
+        "Шари: 90° / 180° / 270°. Потім окремо збережи листівку."
+      ],
+      "actions": [
+        {
+          "id": "ARC_FIND_VIEWPOINT",
+          "kind": "observe"
+        },
+        {
+          "id": "ARC_ALIGN_SHAPES",
+          "kind": "puzzle",
+          "requires": [
+            "ARC_FIND_VIEWPOINT"
+          ],
+          "options": [
+            "0",
+            "90",
+            "180",
+            "270"
+          ],
+          "solution": [
+            "90",
+            "180",
+            "270"
+          ],
+          "unique": false
+        },
+        {
+          "id": "ARC_CAPTURE",
+          "kind": "acknowledge",
+          "requires": [
+            "ARC_FIND_VIEWPOINT",
+            "ARC_ALIGN_SHAPES"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIDE_LIONS_001",
+      "completion": "П’ять різних левиних мотивів нашого маршруту зібрано. Це не перелік усіх левів Львова.",
+      "hints": [
+        "Оглянь лева у дворику й лівого вартового біля входу до Ратуші.",
+        "Ще три авторські мотиви є на ринку книг, у «На бамбетлі» та біля Опери.",
+        "Підійди до кожного з п’яти різних мотивів і натисни «ЗБЕРЕГТИ ЗНІМОК». Повтор одного не замінює інший."
+      ],
+      "actions": [
+        {
+          "id": "LION_PHOTO_01",
+          "kind": "acknowledge",
+          "targets": [
+            "lion.courtyard"
+          ]
+        },
+        {
+          "id": "LION_PHOTO_02",
+          "kind": "acknowledge",
+          "targets": [
+            "lion.ratusha.left"
+          ]
+        },
+        {
+          "id": "LION_PHOTO_03",
+          "kind": "acknowledge",
+          "targets": [
+            "lion.market.bookend"
+          ]
+        },
+        {
+          "id": "LION_PHOTO_04",
+          "kind": "acknowledge",
+          "targets": [
+            "lion.bambetli.relief"
+          ]
+        },
+        {
+          "id": "LION_PHOTO_05",
+          "kind": "acknowledge",
+          "targets": [
+            "lion.opera.copper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIDE_DIANA_001",
+      "completion": "Чек Ірини збігся зі столиком з відкритою книгою: 15:25 і синя закладка. Зустріч записано; предмети лишилися на місці.",
+      "hints": [
+        "Поговори з Іриною біля Діани. На чеку є час і форма загубленої речі; вода не потрібна.",
+        "Оглянь три різні столики. Зістав точний час та предмет, а не лише колір філіжанки.",
+        "Чек: 15:25 і синя закладка. Обери столик 2 — відкриту книгу із закладкою."
+      ],
+      "actions": [
+        {
+          "id": "DIANA_TALK_BARISTA",
+          "kind": "observe"
+        },
+        {
+          "id": "DIANA_INSPECT_3_TABLES",
+          "kind": "group",
+          "requires": [
+            "DIANA_TALK_BARISTA"
+          ],
+          "targets": [
+            "table.notebook",
+            "table.bookmark",
+            "table.umbrella"
+          ]
+        },
+        {
+          "id": "DIANA_COMPARE_RECEIPT",
+          "kind": "puzzle",
+          "requires": [
+            "DIANA_TALK_BARISTA",
+            "DIANA_INSPECT_3_TABLES"
+          ],
+          "options": [
+            "table.notebook",
+            "table.bookmark",
+            "table.umbrella"
+          ],
+          "solution": [
+            "table.bookmark"
+          ],
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "SIDE_TRAM_001",
+      "completion": "Квиток повернуто Ірині. На згадку вона дала листівку із зеленим трамваєм. Схема до справи не є історичною транспортною картою.",
+      "hints": [
+        "Біля Ірини лежить квиток. Знайди його й окремо оглянь схему до справи на переносному стенді.",
+        "На квитку два знаки: листок → міст. Порівняй початок і кінець кожного маршруту на схемі.",
+        "Обери маршрут Б: листок → ключ → міст. Потім підійди до Ірини й окремо поверни квиток."
+      ],
+      "actions": [
+        {
+          "id": "TRAM_FIND_TICKET",
+          "kind": "observe"
+        },
+        {
+          "id": "TRAM_CHECK_ROUTE",
+          "kind": "puzzle",
+          "requires": [
+            "TRAM_FIND_TICKET"
+          ],
+          "targets": [
+            "tram.diagram"
+          ],
+          "options": [
+            "route.arches",
+            "route.bridge",
+            "route.garden"
+          ],
+          "solution": [
+            "route.bridge"
+          ],
+          "unique": false
+        },
+        {
+          "id": "TRAM_RETURN_TICKET",
+          "kind": "acknowledge",
+          "requires": [
+            "TRAM_FIND_TICKET",
+            "TRAM_CHECK_ROUTE"
+          ],
+          "targets": [
+            "tram.owner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIDE_ANDREOLLI_001",
+      "completion": "Засуви розійшлися, сидіння піднялося. Листівку з пасажем збережено. Її можна перечитати в нотатнику.",
+      "hints": [
+        "Зайди у «На бамбетлі» й оглянь різьблену лавку. На схемі показано два прості засуви.",
+        "Стрілки на схемі спрямовані від середини лавки. Засуви мають розійтися в різні боки.",
+        "Лівий засув посунь ліворуч, правий — праворуч. Потім окремо натисни «ВІДКРИТИ»; листівку буде записано один раз."
+      ],
+      "actions": [
+        {
+          "id": "BAMBETLI_ENTER",
+          "kind": "observe"
+        },
+        {
+          "id": "BAMBETLI_INSPECT_BENCH",
+          "kind": "observe",
+          "requires": [
+            "BAMBETLI_ENTER"
+          ]
+        },
+        {
+          "id": "BAMBETLI_OPEN_COMPARTMENT",
+          "kind": "puzzle",
+          "requires": [
+            "BAMBETLI_ENTER",
+            "BAMBETLI_INSPECT_BENCH"
+          ],
+          "options": [
+            "in",
+            "out"
+          ],
+          "solution": [
+            "out",
+            "out"
+          ],
+          "unique": false
+        }
+      ]
+    },
+    {
+      "id": "SIDE_KOLIY_001",
+      "completion": "Три листи зіставлено із записами про сусідів. Добірку передано до архіву цієї історії. Історичні написи й меморіальні об’єкти лишилися недоторканими.",
+      "hints": [
+        "Прочитай історичну довідку на окремому стенді, потім оглянь три різні листи в папці до справи.",
+        "У листах є згадки про нитки, палітурку й полив’яний посуд. Зістав їх із заняттями трьох адресатів.",
+        "Лист 1 — Аделя, шиття; лист 2 — Леон, палітурка; лист 3 — Олена, кераміка. Після перевірки окремо передай добірку до уявного архіву."
+      ],
+      "actions": [
+        {
+          "id": "KOLIY_READ_CONTEXT",
+          "kind": "observe"
+        },
+        {
+          "id": "KOLIY_MATCH_LETTERS",
+          "kind": "puzzle",
+          "requires": [
+            "KOLIY_READ_CONTEXT"
+          ],
+          "targets": [
+            "letter.spool",
+            "letter.book",
+            "letter.jug"
+          ],
+          "options": [
+            "archive.tailor",
+            "archive.bindery",
+            "archive.pottery"
+          ],
+          "solution": [
+            "archive.tailor",
+            "archive.bindery",
+            "archive.pottery"
+          ],
+          "unique": true
+        },
+        {
+          "id": "KOLIY_SHARE_ARCHIVE",
+          "kind": "acknowledge",
+          "requires": [
+            "KOLIY_READ_CONTEXT",
+            "KOLIY_MATCH_LETTERS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIDE_MYTNA_001",
+      "completion": "Три смуги сухої симуляції пройдено. Картку з водним знаком збережено. Екранна вправа не є порадою для руху біля справжнього фонтану.",
+      "hints": [
+        "Знайди суху симуляцію біля фонтану на Митній. Для неї не потрібні вода чи сезонний режим.",
+        "На кожній із трьох смуг почни відлік і зроби крок у широкій зеленій зоні. Підтверджені смуги не губляться після помилки.",
+        "Зелена зона — від 2 до 4 секунд. Пройди три смуги. Після перезапуску поточний відлік починається заново, а підтверджені смуги лишаються."
+      ],
+      "actions": [
+        {
+          "id": "MYTNA_START",
+          "kind": "acknowledge",
+          "targets": [
+            "mytna.exercise"
+          ]
+        },
+        {
+          "id": "MYTNA_TIMING_COMPLETE",
+          "kind": "timing",
+          "requires": [
+            "MYTNA_START"
+          ],
+          "minimum": 2,
+          "maximum": 4,
+          "targets": [
+            "lane.left",
+            "lane.middle",
+            "lane.right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIDE_CHOC_001",
+      "completion": "Прогрес наявної шоколадної історії зараховано: обгортка, правильний рецепт і знайдена картка. Повторювати чотири поверхи не потрібно; готовий результат можна оглянути.",
+      "hints": [
+        "Ця справа використовує вже наявну історію Майстерні шоколаду. Знайди обгортку й записку на поверсі майстерні.",
+        "Рецепт: розтопити → темперувати → відлити у форму. Потім бариста, авторська листівка й огляд тераси.",
+        "Після зіставлення листівки з терасою оглянь нішу біля квітів. Якщо картку вже знайдено, раніше зароблений прогрес буде зараховано автоматично."
+      ],
+      "actions": [
+        {
+          "id": "CHOC_FIND_LABEL",
+          "kind": "legacy"
+        },
+        {
+          "id": "CHOC_MATCH_INGREDIENTS",
+          "kind": "legacy",
+          "requires": [
+            "CHOC_FIND_LABEL"
+          ]
+        },
+        {
+          "id": "CHOC_UNLOCK_NOTE",
+          "kind": "legacy",
+          "requires": [
+            "CHOC_FIND_LABEL",
+            "CHOC_MATCH_INGREDIENTS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIDE_BOOKFORUM_001",
+      "completion": "Три версії рукопису зіставлено. Незмінений фрагмент зберегла «Місячна друкарня». Відзнаку «Книжкових зустрічей» записано.",
+      "hints": [
+        "Відкрий «Книжкові зустрічі» у Палаці мистецтв. Оглянь три різні примірники й поговори з трьома представниками.",
+        "Улюблені мотиви авторів — листя, нічне небо й ріка. Порівняй їх із мотивами видавництв, а потім зістав друкований фрагмент із рукописом.",
+        "Липова полиця — Меланія Сивокрил; Місячна друкарня — Климент Ладолист; Тихий берег — Северин Трембіт. Незмінена версія — Місячна друкарня."
+      ],
+      "actions": [
+        {
+          "id": "BOOKFORUM_FIND_COPIES",
+          "kind": "group",
+          "targets": [
+            "publisher.linden",
+            "publisher.moon",
+            "publisher.shore"
+          ]
+        },
+        {
+          "id": "BOOKFORUM_INTERVIEW_3",
+          "kind": "group",
+          "requires": [
+            "BOOKFORUM_FIND_COPIES"
+          ],
+          "targets": [
+            "editor.linden",
+            "editor.moon",
+            "editor.shore"
+          ]
+        },
+        {
+          "id": "BOOKFORUM_IDENTIFY_ORIGINAL",
+          "kind": "puzzle",
+          "requires": [
+            "BOOKFORUM_FIND_COPIES",
+            "BOOKFORUM_INTERVIEW_3"
+          ],
+          "options": [
+            "author.melania",
+            "author.severyn",
+            "author.klyment",
+            "publisher.linden",
+            "publisher.moon",
+            "publisher.shore"
+          ],
+          "solution": [
+            "author.melania",
+            "author.klyment",
+            "author.severyn",
+            "publisher.moon"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "SCIENTISTS_WITNESS",
+      "completion": "Три свідчення погоджено: ліворуч книга, посередині ключ, праворуч зірка. Демонстрацію пояснено; спостереження збережено в нотатнику.",
+      "hints": [
+        "Поговори з Лідією внизу, Мирославом на проміжному майданчику й Данилом у верхній галереї. Оглянь раму.",
+        "Зірка праворуч від книги й ключа, а ключ — між книгою та зіркою. Усі описи стосуються оглядової схеми.",
+        "Обери ракурс 90°. На схемі порядок зліва направо: книга, ключ, зірка. Потім перевір."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "SCIENTISTS_TALK_3",
+          "kind": "group",
+          "targets": [
+            "witness.lidiya",
+            "witness.myroslav",
+            "witness.danylo"
+          ]
+        },
+        {
+          "id": "SCIENTISTS_INSPECT_MIRROR",
+          "kind": "observe"
+        },
+        {
+          "id": "SCIENTISTS_ALIGN_PERSPECTIVE",
+          "kind": "puzzle",
+          "requires": [
+            "SCIENTISTS_TALK_3",
+            "SCIENTISTS_INSPECT_MIRROR"
+          ],
+          "options": [
+            "0",
+            "90",
+            "180",
+            "270"
+          ],
+          "solution": [
+            "90"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "POTOCKI_PROVENANCE",
+      "completion": "Каталог Г-17 і короткі скісні мазки відповідають Орині Листовій. Висновок справи збережено. Він не є атрибуцією справжнього музейного твору.",
+      "hints": [
+        "Поговори з кураторкою, оглянь «Дахи в сутінках» і три різні каталожні стенди.",
+        "Самих дахів замало: цей сюжет мають дві картки. Зістав номер Г-17 і форму трьох коротких скісних мазків.",
+        "Каталог Г-17 зі скісними мазками належить Орині Листовій. Обери її й перевір."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "POTOCKI_TALK_CURATOR",
+          "kind": "observe"
+        },
+        {
+          "id": "POTOCKI_INSPECT_PAINTING",
+          "kind": "observe"
+        },
+        {
+          "id": "POTOCKI_INSPECT_CATALOGS",
+          "kind": "group",
+          "targets": [
+            "catalog.sun",
+            "catalog.leaf",
+            "catalog.square"
+          ]
+        },
+        {
+          "id": "POTOCKI_MATCH_ARTIST",
+          "kind": "puzzle",
+          "requires": [
+            "POTOCKI_TALK_CURATOR",
+            "POTOCKI_INSPECT_PAINTING",
+            "POTOCKI_INSPECT_CATALOGS"
+          ],
+          "options": [
+            "artist.marta",
+            "artist.oryna",
+            "artist.vanda"
+          ],
+          "solution": [
+            "artist.oryna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ARSENAL_WALLS",
+      "completion": "П’ять фрагментів навчального макета узгоджено. Схему збережено в нотатнику. Це умовний план до справи, не археологічна реконструкція.",
+      "hints": [
+        "Поговори з Андрієм, оглянь стіл і п’ять різних карток. Напрями й положення записано на самих картках.",
+        "Брама внизу, вежа праворуч, наріжник угорі праворуч, пряма стіна ліворуч, подвійний прохід угорі. Обирай фрагмент, тоді клітинку; повертай на 90°.",
+        "Координати від нижнього лівого кута: брама (6,1), 0°; вежа (10,4), 90°; наріжник (9,7), 180°; стіна (2,4), 270°; прохід (5,7), 0°. Натискання або перетягування в межах однієї клітинки підхоплює точне місце."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "ARSENAL_TALK_GUIDE",
+          "kind": "observe"
+        },
+        {
+          "id": "ARSENAL_INSPECT_MODEL",
+          "kind": "observe"
+        },
+        {
+          "id": "ARSENAL_COLLECT_5_PIECES",
+          "kind": "group",
+          "targets": [
+            "piece.gate",
+            "piece.tower",
+            "piece.corner",
+            "piece.wall",
+            "piece.passage"
+          ]
+        },
+        {
+          "id": "ARSENAL_FIT_WALLS",
+          "kind": "wallplan",
+          "requires": [
+            "ARSENAL_TALK_GUIDE",
+            "ARSENAL_INSPECT_MODEL",
+            "ARSENAL_COLLECT_5_PIECES"
+          ],
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "90",
+            "180",
+            "270"
+          ],
+          "solution": [
+            "6",
+            "1",
+            "0",
+            "10",
+            "4",
+            "90",
+            "9",
+            "7",
+            "180",
+            "2",
+            "4",
+            "270",
+            "5",
+            "7",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BOIM_SYMBOLS",
+      "completion": "Силуети зіставлено: купол із ліхтарем, колони, рослинний орнамент. Архітектурні спостереження збережено в нотатнику.",
+      "hints": [
+        "Прочитай короткий контекст біля порталу й оглянь три різні деталі з рівня вулиці. Повтор однієї не замінює інших.",
+        "Порівнюй контури: округле завершення з ліхтарем, вертикальні опори з капітелями, листя й завитки. Колір не потрібний для відповіді.",
+        "Перший малюнок — купол і ліхтар; другий — колони й капітелі; третій — рослинний орнамент. Обери відповідні назви й перевір."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "BOIM_READ_CONTEXT",
+          "kind": "observe"
+        },
+        {
+          "id": "BOIM_INSPECT_3_FEATURES",
+          "kind": "group",
+          "targets": [
+            "feature.columns",
+            "feature.foliage",
+            "feature.lantern"
+          ]
+        },
+        {
+          "id": "BOIM_MATCH_SYMBOLS",
+          "kind": "puzzle",
+          "requires": [
+            "BOIM_READ_CONTEXT",
+            "BOIM_INSPECT_3_FEATURES"
+          ],
+          "options": [
+            "feature.columns",
+            "feature.foliage",
+            "feature.lantern"
+          ],
+          "solution": [
+            "feature.lantern",
+            "feature.columns",
+            "feature.foliage"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "CASTLE_PANORAMA",
+      "completion": "Панорамну рамку узгоджено з трьома силуетами сучасної ілюстрації. Листівку збережено. Старий замок показаний лише на вигаданому ескізі; сучасна гора має руїни, а не цілий замок.",
+      "hints": [
+        "Прочитай історичну картку, оглянь фрагмент муру й сучасну ілюстровану панораму на вершині.",
+        "Умовна рамка має три прорізи: над лівим куполом, Ратушею та правим шпилем. Зсунь усю рамку разом. Кнопка орієнтирів підсвічує місця.",
+        "Від початкового положення зроби три кроки праворуч. Усі три прорізи мають одночасно облягати силуети. Натисни «Перевірити»."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "CASTLE_READ_HISTORY",
+          "kind": "observe"
+        },
+        {
+          "id": "CASTLE_INSPECT_RUIN",
+          "kind": "observe"
+        },
+        {
+          "id": "CASTLE_OBSERVE_SKYLINE",
+          "kind": "observe"
+        },
+        {
+          "id": "CASTLE_ALIGN_PANORAMA",
+          "kind": "puzzle",
+          "requires": [
+            "CASTLE_READ_HISTORY",
+            "CASTLE_INSPECT_RUIN",
+            "CASTLE_OBSERVE_SKYLINE"
+          ],
+          "options": [
+            "-6",
+            "-5",
+            "-4",
+            "-3",
+            "-2",
+            "-1",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "solution": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FOLK_LETTER",
+      "completion": "П’ять клаптиків зіставлено з картками хат. Лист від Уляни до Ганни відновлено й збережено. Регіональні довідки подано окремо від умовних знаків справи.",
+      "hints": [
+        "Поговори з Ганною й оглянь п’ять різних хат. Кожна дає один клаптик та картку з умовним знаком.",
+        "Обирай клаптик, потім назву регіону. Порівнюй його умовний знак із уже зібраними картками хат; колір не потрібний.",
+        "Від першого клаптика: Лемківщина → Покуття → Бойківщина → Полісся → Гуцульщина. Усі п’ять умовних знаків є в зібраних картках."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "FOLK_TALK_KEEPER",
+          "kind": "observe"
+        },
+        {
+          "id": "FOLK_COLLECT_5_SCRAPS",
+          "kind": "group",
+          "targets": [
+            "scrap.boyko",
+            "scrap.hutsul",
+            "scrap.lemko",
+            "scrap.pokuttia",
+            "scrap.polissia"
+          ]
+        },
+        {
+          "id": "FOLK_MATCH_LETTER",
+          "kind": "puzzle",
+          "requires": [
+            "FOLK_TALK_KEEPER",
+            "FOLK_COLLECT_5_SCRAPS"
+          ],
+          "options": [
+            "region.boyko",
+            "region.hutsul",
+            "region.lemko",
+            "region.pokuttia",
+            "region.polissia"
+          ],
+          "solution": [
+            "region.lemko",
+            "region.pokuttia",
+            "region.boyko",
+            "region.polissia",
+            "region.hutsul"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    {
+      "id": "STRYI_BOTANY",
+      "completion": "Три силуети зіставлено; малюнок зразка Б повернуто до зошита Богдана. Картки й спостереження збережено. Справжні рослини лишилися недоторканими.",
+      "hints": [
+        "Поговори з Богданом і оглянь три різні навчальні зразки біля початку маршруту. Рослин не збираємо.",
+        "Порівнюй тільки форму: три стебла; широка розетка; розлогі дрібні листочки. Позначки А/Б/В та 1/2/3 дублюють колір.",
+        "Силуети зліва направо: В → А → Б. У зошиті вже є В та А, отже бракує малюнка Б. Після зіставлення перевір зошит окремо."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "STRYI_TALK_GARDENER",
+          "kind": "observe"
+        },
+        {
+          "id": "STRYI_INSPECT_3_PLANTS",
+          "kind": "group",
+          "targets": [
+            "plant.rosette",
+            "plant.fronds",
+            "plant.stalks"
+          ]
+        },
+        {
+          "id": "STRYI_MATCH_SILHOUETTES",
+          "kind": "puzzle",
+          "requires": [
+            "STRYI_TALK_GARDENER",
+            "STRYI_INSPECT_3_PLANTS"
+          ],
+          "options": [
+            "plant.rosette",
+            "plant.fronds",
+            "plant.stalks"
+          ],
+          "solution": [
+            "plant.stalks",
+            "plant.rosette",
+            "plant.fronds"
+          ],
+          "unique": true
+        },
+        {
+          "id": "STRYI_RESTORE_DRAWING",
+          "kind": "puzzle",
+          "requires": [
+            "STRYI_MATCH_SILHOUETTES"
+          ],
+          "options": [
+            "plant.rosette",
+            "plant.fronds",
+            "plant.stalks"
+          ],
+          "solution": [
+            "plant.fronds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LYCHAKIV_LETTERS",
+      "completion": "Чотири листи до справи впорядковано: Прохання → Відповідь → Перелік → Повернення. Історична довідка лишається окремою від цього листування.",
+      "hints": [
+        "Поговори з Оленою, прочитай окремий історичний стенд і чотири різні листи на ілюстрованих столах читальні.",
+        "Кожен лист згадує попередню дію: прохання чекає відповіді; відповідь просить перелік; повернення вже додає готовий перелік.",
+        "Послідовність: Прохання → Відповідь → Перелік → Повернення. Усі документи лишаються в умовній читальні; пам’ятні об’єкти не чіпаємо."
+      ],
+      "evidence": [],
+      "actions": [
+        {
+          "id": "LYCHAKIV_TALK_ARCHIVIST",
+          "kind": "observe"
+        },
+        {
+          "id": "LYCHAKIV_READ_CONTEXT",
+          "kind": "observe"
+        },
+        {
+          "id": "LYCHAKIV_READ_4_LETTERS",
+          "kind": "group",
+          "targets": [
+            "letter.reply",
+            "letter.return",
+            "letter.request",
+            "letter.inventory"
+          ]
+        },
+        {
+          "id": "LYCHAKIV_ORDER_LETTERS",
+          "kind": "puzzle",
+          "requires": [
+            "LYCHAKIV_TALK_ARCHIVIST",
+            "LYCHAKIV_READ_CONTEXT",
+            "LYCHAKIV_READ_4_LETTERS"
+          ],
+          "options": [
+            "letter.reply",
+            "letter.return",
+            "letter.request",
+            "letter.inventory"
+          ],
+          "solution": [
+            "letter.request",
+            "letter.reply",
+            "letter.inventory",
+            "letter.return"
+          ],
+          "unique": true
+        }
+      ]
+    }
+  ]
+}

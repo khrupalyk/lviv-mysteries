@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1dd6fdf1f7d64fe29b61e06dfcff268, type: 3}
+  m_Name: WesternCenter
+  m_EditorClassIdentifier: Assembly-CSharp::LvivMysteries.CameraProfile
+  scene: 16
+  focusPolicy: 0
+  yaw: 45
+  pitch: 38
+  size: 14
+  minPitch: 15
+  maxPitch: 85
+  minSize: 5.6
+  maxSize: 22.4
+  followSeconds: 0.2
+  orbitSeconds: 0.16
+  resetSeconds: 0.4
+  distance: 90
+  nearClip: 0.3
+  farClip: 1000
+  roomVerticalBias: 4.4
+  roomCenter: {x: 0, y: 0, z: 1.5}
+  worldOffset: {x: 4, y: 0, z: 0}

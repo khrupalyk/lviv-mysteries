@@ -1,0 +1,33 @@
+{
+  "reviewedOn": "2026-11-01",
+  "museum": "https://lvivskansen.org/naukovczyam/ekspozycziya/",
+  "regionalSources": [
+    "https://lvivskansen.org/exposition-region/bojkivshhyna/",
+    "https://lvivskansen.org/exposition-region/guczulshhyna/",
+    "https://lvivskansen.org/exposition-region/lemkivshhyna/",
+    "https://lvivskansen.org/exposition-region/pokuttya/",
+    "https://lvivskansen.org/exposition-region/polissya/"
+  ],
+  "photo": {
+    "url": "https://lviv.travel/image/locations/dd/61/dd61d8b2b4f143e8de5d0ec0ff194ec345deee54_1666778014.JPG?crop=1599%2C860%2C-2%2C0",
+    "local": "architecture-photo-study.jpg",
+    "sha256": "5f53d26f68d90a568e0d5a35f306c23c6e8f84f04492226e3f435cccbc96264e",
+    "usage": "Study only; not shipped; redistribution rights not licensed"
+  },
+  "observedProportions": "Deep hipped thatch with layered stepped bundles and projecting ridge poles; low horizontal log body, protruding log ends, pale surrounds, small recessed windows, stone footings, woven rail fence and planted verge. Do not flatten the roof into one thin plane.",
+  "composition": "Five original architecture samples, not a surveyed museum layout or copies of exhibit labels. Source OSM anchors identify the location; regional display and educational facts remain separately attributed.",
+  "originalArt": "material-atlas-v1.png and garden-atlas-v1.png; built-in image_gen, exact prompts and SHA retained.",
+  "runtimeStatus": "Imported into preview11. Exact signed APK completed source approach, five-house exploration/views, native map, restarts and matching-return emulator checks; see Builds/QA/art-refinement-11.",
+  "objectSources": {
+    "Бойківщина": "https://lvivskansen.org/archive/hata-zi-s-tuholka-1910-r/",
+    "Гуцульщина": "https://lvivskansen.org/archive/hata-zi-s-zamagora-kin-xviii-st/",
+    "Лемківщина": "https://lvivskansen.org/archive/sadyba-zi-s-zarichevo-perechynskogo-r-nu-zakarpatskoyi-obl-1920-r/",
+    "Покуття": "https://lvivskansen.org/archive/hata-zi-s-trijczya-1895-r/",
+    "Полісся": "https://lvivskansen.org/archive/solomyr/"
+  },
+  "shapeStudyNotes": [
+    "The official Tukhola account describes a gabled shingle roof and richly carved galleries; use these to distinguish the Boyko-inspired sample from the hipped-thatch sample.",
+    "The official Zamahora account describes low lean-to service rooms around three sides of the main room/entry volume; study this sheltering roof composition rather than inventing a tall chalet.",
+    "Generic city-guide hero photo has deep hipped thatch, projecting log ends and pale surrounds; do not assign its unnamed image to a specific village without verification."
+  ]
+}

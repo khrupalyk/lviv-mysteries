@@ -1,0 +1,12 @@
+{
+  "id": "Q05_ARCHIVE",
+  "scene": "DragonArchive",
+  "mechanic": "evidence synthesis",
+  "required": [
+    "BRASS_KEY",
+    "YEAR_1775",
+    "P4_PROJECTION_SOLVED",
+    "P5_PHOTOS_SOLVED"
+  ],
+  "successFlag": "BOOK_COMPLETE"
+}

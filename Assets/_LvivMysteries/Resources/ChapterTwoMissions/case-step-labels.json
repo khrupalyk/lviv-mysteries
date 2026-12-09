@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "steps": [
+    {
+      "action": "CH2_BOOKSELLER_TALK",
+      "label": "Поговори з Остапом"
+    },
+    {
+      "action": "CH2_INSPECT_COVER_A",
+      "label": "Оглянь книгу «Зелена ліхтарня»"
+    },
+    {
+      "action": "CH2_INSPECT_COVER_B",
+      "label": "Оглянь книгу «Міст у кільці»"
+    },
+    {
+      "action": "CH2_INSPECT_COVER_C",
+      "label": "Оглянь книгу «Дахи над містом»"
+    },
+    {
+      "action": "CH2_BOOK_RECONSTRUCT",
+      "label": "Склади адресу з трьох клаптиків"
+    },
+    {
+      "action": "BOOK_INSPECT_3",
+      "label": "Оглянь три різні книги"
+    },
+    {
+      "action": "BOOK_MATCH_DATES",
+      "label": "Зістав друкарські роки"
+    },
+    {
+      "action": "BOOK_PICK_TRUE_VOLUME",
+      "label": "Визнач складений примірник"
+    },
+    {
+      "action": "PHOTO_AGREE_PRICE",
+      "label": "Домовся з Мироном про ціну"
+    },
+    {
+      "action": "PHOTO_PICK_BACKGROUND",
+      "label": "Обери тло фотографії"
+    },
+    {
+      "action": "PHOTO_POSE",
+      "label": "Зроби газетний сувенір"
+    },
+    {
+      "action": "CH2_BARISTA_INTERVIEW",
+      "label": "Поговори із Софією"
+    },
+    {
+      "action": "CH2_REGULAR_INTERVIEW",
+      "label": "Послухай спогад Романа"
+    },
+    {
+      "action": "CH2_PHOTO_WALL",
+      "label": "Оглянь ілюстровану стіну"
+    },
+    {
+      "action": "CH2_ORDER_TIMELINE",
+      "label": "Віднови порядок гостей"
+    },
+    {
+      "action": "COFFEE_START",
+      "label": "Почни приготування кави"
+    },
+    {
+      "action": "COFFEE_HEAT_TARGET",
+      "label": "Налаштуй тепло"
+    },
+    {
+      "action": "COFFEE_TIMER_FINISH",
+      "label": "Заверши настоювання"
+    },
+    {
+      "action": "CH2_TALK_CURATOR",
+      "label": "Поговори з Лесею"
+    },
+    {
+      "action": "CH2_INSPECT_EMPTY_FRAME",
+      "label": "Оглянь порожню раму"
+    },
+    {
+      "action": "CH2_COLLECT_SKETCH_1",
+      "label": "Оглянь перший ескіз"
+    },
+    {
+      "action": "CH2_COLLECT_SKETCH_2",
+      "label": "Оглянь другий ескіз"
+    },
+    {
+      "action": "CH2_ALIGN_COLLAGE",
+      "label": "Сумісти шари колажу"
+    },
+    {
+      "action": "DZYGA_CHECK_FRAME",
+      "label": "Оглянь закриту панель"
+    },
+    {
+      "action": "DZYGA_COMPARE_SKETCHES",
+      "label": "Порівняй два ескізи"
+    },
+    {
+      "action": "DZYGA_TALK_ARTIST",
+      "label": "Отримай дозвіл Іллі"
+    },
+    {
+      "action": "DZYGA_REVEAL_LAYER",
+      "label": "Відкрий дозволений шар"
+    },
+    {
+      "action": "CH2_READ_OPERA_PLAQUE",
+      "label": "Прочитай довідку біля Опери"
+    },
+    {
+      "action": "CH2_OBSERVE_STRAND_1",
+      "label": "Оглянь перший покажчик теми"
+    },
+    {
+      "action": "CH2_OBSERVE_STRAND_2",
+      "label": "Оглянь другий покажчик теми"
+    },
+    {
+      "action": "CH2_OBSERVE_STRAND_3",
+      "label": "Оглянь третій покажчик теми"
+    },
+    {
+      "action": "CH2_OBSERVE_STRAND_4",
+      "label": "Оглянь четвертий покажчик теми"
+    },
+    {
+      "action": "CH2_SELECT_LITERATURE",
+      "label": "Зістав теми з колажем"
+    },
+    {
+      "action": "CH2_FINAL_NOTE",
+      "label": "Прочитай і збережи лист"
+    },
+    {
+      "action": "ARC_FIND_VIEWPOINT",
+      "label": "Знайди точку огляду"
+    },
+    {
+      "action": "ARC_ALIGN_SHAPES",
+      "label": "Сумісти три шари фоторамки"
+    },
+    {
+      "action": "ARC_CAPTURE",
+      "label": "Збережи листівку"
+    },
+    {
+      "action": "LION_PHOTO_01",
+      "label": "Сфотографуй лева в Італійському дворику"
+    },
+    {
+      "action": "LION_PHOTO_02",
+      "label": "Сфотографуй лева біля Ратуші"
+    },
+    {
+      "action": "LION_PHOTO_03",
+      "label": "Сфотографуй лева на ринку"
+    },
+    {
+      "action": "LION_PHOTO_04",
+      "label": "Сфотографуй медальйон «На бамбетлі»"
+    },
+    {
+      "action": "LION_PHOTO_05",
+      "label": "Сфотографуй мотив біля Опери"
+    },
+    {
+      "action": "DIANA_TALK_BARISTA",
+      "label": "Поговори з Іриною"
+    },
+    {
+      "action": "DIANA_INSPECT_3_TABLES",
+      "label": "Оглянь три різні столики"
+    },
+    {
+      "action": "DIANA_COMPARE_RECEIPT",
+      "label": "Зістав чек із предметами"
+    },
+    {
+      "action": "TRAM_FIND_TICKET",
+      "label": "Знайди загублений квиток"
+    },
+    {
+      "action": "TRAM_CHECK_ROUTE",
+      "label": "Порівняй квиток зі схемою"
+    },
+    {
+      "action": "TRAM_RETURN_TICKET",
+      "label": "Поверни квиток Ірині"
+    },
+    {
+      "action": "BAMBETLI_ENTER",
+      "label": "Зайди до кав’ярні"
+    },
+    {
+      "action": "BAMBETLI_INSPECT_BENCH",
+      "label": "Оглянь різьблену лавку"
+    },
+    {
+      "action": "BAMBETLI_OPEN_COMPARTMENT",
+      "label": "Відкрий схованку"
+    },
+    {
+      "action": "KOLIY_READ_CONTEXT",
+      "label": "Прочитай історичну довідку"
+    },
+    {
+      "action": "KOLIY_MATCH_LETTERS",
+      "label": "Зістав три вигадані листи"
+    },
+    {
+      "action": "KOLIY_SHARE_ARCHIVE",
+      "label": "Передай добірку до архіву"
+    },
+    {
+      "action": "MYTNA_START",
+      "label": "Почни суху вправу"
+    },
+    {
+      "action": "MYTNA_TIMING_COMPLETE",
+      "label": "Заверши три смуги"
+    },
+    {
+      "action": "CHOC_FIND_LABEL",
+      "label": "Знайди шоколадну обгортку"
+    },
+    {
+      "action": "CHOC_MATCH_INGREDIENTS",
+      "label": "Склади рецепт у майстерні"
+    },
+    {
+      "action": "CHOC_UNLOCK_NOTE",
+      "label": "Відшукай шоколадну картку"
+    },
+    {
+      "action": "BOOKFORUM_FIND_COPIES",
+      "label": "Оглянь три різні примірники"
+    },
+    {
+      "action": "BOOKFORUM_INTERVIEW_3",
+      "label": "Поговори з трьома представниками"
+    },
+    {
+      "action": "BOOKFORUM_IDENTIFY_ORIGINAL",
+      "label": "Зістав авторів і версії уривка"
+    },
+    {
+      "action": "SCIENTISTS_TALK_3",
+      "label": "Послухай трьох свідків"
+    },
+    {
+      "action": "SCIENTISTS_INSPECT_MIRROR",
+      "label": "Оглянь дзеркало на сходах"
+    },
+    {
+      "action": "SCIENTISTS_ALIGN_PERSPECTIVE",
+      "label": "Зістав три погляди"
+    },
+    {
+      "action": "POTOCKI_TALK_CURATOR",
+      "label": "Поговори з Катериною"
+    },
+    {
+      "action": "POTOCKI_INSPECT_PAINTING",
+      "label": "Оглянь картину до справи"
+    },
+    {
+      "action": "POTOCKI_INSPECT_CATALOGS",
+      "label": "Прочитай три каталожні картки"
+    },
+    {
+      "action": "POTOCKI_MATCH_ARTIST",
+      "label": "Визнач авторку картини"
+    },
+    {
+      "action": "ARSENAL_TALK_GUIDE",
+      "label": "Поговори з Андрієм"
+    },
+    {
+      "action": "ARSENAL_INSPECT_MODEL",
+      "label": "Оглянь настільний макет"
+    },
+    {
+      "action": "ARSENAL_COLLECT_5_PIECES",
+      "label": "Збери п’ять карток фрагментів"
+    },
+    {
+      "action": "ARSENAL_FIT_WALLS",
+      "label": "Склади план мурів"
+    },
+    {
+      "action": "BOIM_READ_CONTEXT",
+      "label": "Прочитай довідку про каплицю"
+    },
+    {
+      "action": "BOIM_INSPECT_3_FEATURES",
+      "label": "Оглянь три архітектурні деталі"
+    },
+    {
+      "action": "BOIM_MATCH_SYMBOLS",
+      "label": "Зістав деталі з малюнками"
+    },
+    {
+      "action": "CASTLE_READ_HISTORY",
+      "label": "Прочитай історичну картку"
+    },
+    {
+      "action": "CASTLE_INSPECT_RUIN",
+      "label": "Оглянь збережений мур"
+    },
+    {
+      "action": "CASTLE_OBSERVE_SKYLINE",
+      "label": "Оглянь сучасну панораму"
+    },
+    {
+      "action": "CASTLE_ALIGN_PANORAMA",
+      "label": "Сумісти панорамну рамку"
+    },
+    {
+      "action": "FOLK_TALK_KEEPER",
+      "label": "Поговори з Ганною"
+    },
+    {
+      "action": "FOLK_COLLECT_5_SCRAPS",
+      "label": "Збери п’ять різних клаптиків"
+    },
+    {
+      "action": "FOLK_MATCH_LETTER",
+      "label": "Віднови лист за умовними знаками"
+    },
+    {
+      "action": "STRYI_TALK_GARDENER",
+      "label": "Поговори з Богданом"
+    },
+    {
+      "action": "STRYI_INSPECT_3_PLANTS",
+      "label": "Оглянь три навчальні зразки"
+    },
+    {
+      "action": "STRYI_MATCH_SILHOUETTES",
+      "label": "Зістав силуети за формою"
+    },
+    {
+      "action": "STRYI_RESTORE_DRAWING",
+      "label": "Віднови відсутній малюнок"
+    },
+    {
+      "action": "LYCHAKIV_TALK_ARCHIVIST",
+      "label": "Поговори з Оленою"
+    },
+    {
+      "action": "LYCHAKIV_READ_CONTEXT",
+      "label": "Прочитай історичну довідку"
+    },
+    {
+      "action": "LYCHAKIV_READ_4_LETTERS",
+      "label": "Прочитай чотири різні листи"
+    },
+    {
+      "action": "LYCHAKIV_ORDER_LETTERS",
+      "label": "Віднови порядок листування"
+    }
+  ]
+}

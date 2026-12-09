@@ -1,0 +1,11 @@
+Next environment after the verified Scientists checkpoint. Working material only; no palace environment or mission is delivered by preview-07.
+
+Current source identity: OSM way/170023137. Its complete polygon extends x=-380.541..-319.445, z=-445.035..-386.333 in the preserved project origin. Current WesternCenter bounds end at x=-350, so do not enable its entrance without extending/reviewing the district bounds; merely selecting the building by an intersecting vertex is insufficient. Candidate extension to x=-250 needs frozen-ID comparison and route/collision review. Source height 6.6m is a level-based default, not a surveyed architectural height.
+
+Use the official architecture photographs for the central projecting entrance, window rhythm, stone balustrades, sculptural accents and dark roof silhouette. Review the actual street-facing edge and garden approach; do not place a door at the footprint centroid. Establish a safe return point with the same scene/spawn contracts as Scientists.
+
+Build one visibly fictional gallery, six original paintings and original frame/pedestal props. The painting-atlas-v1 is prepared, with exact prompt and source/rights metadata. No museum painting or reference photograph may enter Assets. Maintain at least 1.4m principal circulation. Match the fixed isometric camera and 360-pixel render; unique atlas-region material names are now required by regression checks. Native Ukrainian inspection UI and map discovery are independent of mission completion.
+
+T29 POTOCKI_PROVENANCE remains deferred until all 19 map environments pass. It needs three fictional catalogue cards and an evidence-validated brushstroke comparison. The generated sky motif alone is not an implemented or tested solution.
+
+Also fix the short map helper-label rectangles in the next UI pass: the native preview-07 map's attribution is visible, but the small legend/instruction text is clipped. Increase label height or lower font size and verify native captures.

@@ -1,0 +1,478 @@
+{
+  "status": "Read-only source audit; no active destination or runtime import",
+  "source": "Reference/ChapterTwo/GeographyWorking/high-castle-2026-11-01.osm",
+  "sha256": "e9010a059d52cae5a65e315b5179b0d7e75b8194d231845a633a98c2fa304450",
+  "elements": {
+    "bounds": 1,
+    "node": 6602,
+    "way": 796,
+    "relation": 106
+  },
+  "highways": {
+    "secondary": 13,
+    "footway": 102,
+    "residential": 26,
+    "steps": 30,
+    "service": 52,
+    "primary": 5,
+    "tertiary": 2,
+    "platform": 4,
+    "path": 44,
+    "track": 2,
+    "pedestrian": 2,
+    "cycleway": 3
+  },
+  "specialFeatures": [
+    {
+      "id": "node/285906072",
+      "tags": {
+        "alt_name": "Княжа гора;Високий Замок",
+        "ele": "413",
+        "int_name": "Zamkova",
+        "man_made": "flagpole",
+        "name": "Замкова гора",
+        "name:be": "Замкавая",
+        "name:de": "Schloßberg",
+        "name:en": "Zamkova",
+        "name:fr": "Mont du château",
+        "name:it": "Monte del Castello",
+        "name:pl": "Kopiec Unii Lubelskiej",
+        "name:ru": "Замковая",
+        "name:uk": "Замкова гора",
+        "name:uk-Latn": "Zamkova hora",
+        "natural": "peak",
+        "old_name": "Kopiec Unii Lubelskiej",
+        "old_name:de": "Union-Hügel",
+        "source": "survey, names according to wikipedia",
+        "wikidata": "Q13542711",
+        "wikipedia": "uk:Замкова гора (Львів)"
+      }
+    },
+    {
+      "id": "node/1838612330",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "id": "node/1838612339",
+      "tags": {
+        "entrance": "main"
+      }
+    },
+    {
+      "id": "node/1906721293",
+      "tags": {
+        "name": "Нижній оглядовий майданчик",
+        "name:ru": "Нижняя смотровая площадка",
+        "name:uk": "Нижній оглядовий майданчик",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "id": "node/1934365924",
+      "tags": {
+        "information": "board",
+        "name": "Мапа парку",
+        "name:en": "Park Map",
+        "name:fr": "Plan du parc",
+        "name:pl": "Mapa parku",
+        "name:ru": "Карта парка",
+        "name:uk": "Мапа парку",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": "node/1934365928",
+      "tags": {
+        "historic": "memorial",
+        "material": "stone",
+        "memorial": "stele",
+        "name": "Пам'ятний знак на честь Кривоноса",
+        "name:pl": "pomnik Maksyma Krzywonosa",
+        "name:uk": "Пам'ятний знак на честь Кривоноса"
+      }
+    },
+    {
+      "id": "node/1934392040",
+      "tags": {
+        "board_type": "nature",
+        "information": "board",
+        "name": "Карта парку",
+        "name:en": "Park Map",
+        "name:ru": "Карта парка",
+        "name:uk": "Карта парку",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": "node/2279816697",
+      "tags": {
+        "ele": "388",
+        "name": "гора Лева",
+        "name:de": "Sandberg",
+        "name:en": "Hora Leva",
+        "name:es": "Monte del León",
+        "name:uk": "гора Лева",
+        "natural": "peak",
+        "wikidata": "Q12096842",
+        "wikipedia": "uk:Гора Лева"
+      }
+    },
+    {
+      "id": "node/2279816701",
+      "tags": {
+        "ele": "377",
+        "name": "Змієва гора",
+        "name:en": "Zmiieva",
+        "name:ru": "Змеева",
+        "name:uk": "Змієва гора",
+        "natural": "peak"
+      }
+    },
+    {
+      "id": "node/4258783483",
+      "tags": {
+        "addr:housenumber": "8",
+        "addr:postcode": "79019",
+        "addr:street": "Замкова вулиця",
+        "name": "\"Rent and Stay",
+        "name:uk": "\"Rent and Stay",
+        "smoking": "outside",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "id": "node/4558430090",
+      "tags": {
+        "artwork_type": "sculpture",
+        "name": "Жертводавець",
+        "name:uk": "Жертводавець",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "id": "node/4558430490",
+      "tags": {
+        "artwork_type": "sculpture",
+        "name": "Жертводавці",
+        "name:uk": "Жертводавці",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "id": "node/4716033089",
+      "tags": {
+        "historic": "memorial",
+        "memorial": "stone",
+        "name": "Високий Замок",
+        "name:en": "High Castle",
+        "name:uk": "Високий Замок"
+      }
+    },
+    {
+      "id": "node/5140387247",
+      "tags": {
+        "name": "Діва Марія",
+        "name:uk": "Діва Марія",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "id": "node/5790310272",
+      "tags": {
+        "entrance": "staircase"
+      }
+    },
+    {
+      "id": "node/5810434869",
+      "tags": {
+        "historic": "memorial",
+        "image": "https://photos.app.goo.gl/JYJDD53TXLRidMLJ6",
+        "mapillary": "1430520273967666",
+        "material": "stone",
+        "memorial": "stone",
+        "name": "Jan III Sobieski",
+        "name:uk": "Ян ІІІ Собеський",
+        "website": "https://wschodnik.pl/publicystyka/item/5978-piec-najstarszych-pomnikow-we-lwowie.html"
+      }
+    },
+    {
+      "id": "node/6074628248",
+      "tags": {
+        "artist_name": "Грех Віталій, Грех Сергій, Тарас Довгалюк",
+        "artwork_type": "mural",
+        "start_date": "2018-10",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "id": "node/6074628254",
+      "tags": {
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": "node/6074628265",
+      "tags": {
+        "information": "map",
+        "name": "Регіональний ландшафтний парк \"Знесіння\"",
+        "name:ru": "Региональный ландшафтный парк \"Вознесение\"",
+        "name:uk": "Регіональний ландшафтний парк \"Знесіння\"",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": "node/6125100657",
+      "tags": {
+        "name": "Під Високим замком",
+        "name:uk": "Під Високим замком",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "id": "node/6319134034",
+      "tags": {
+        "entrance": "staircase"
+      }
+    },
+    {
+      "id": "node/6812583185",
+      "tags": {
+        "historic": "monument",
+        "name": "Монумент Майдану",
+        "name:en": "Maidan memorial",
+        "name:uk": "Монумент Майдану"
+      }
+    },
+    {
+      "id": "node/6832739685",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "id": "node/6832739686",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "id": "node/6832739687",
+      "tags": {
+        "entrance": "yes"
+      }
+    },
+    {
+      "id": "node/6959486774",
+      "tags": {
+        "entrance": "main"
+      }
+    },
+    {
+      "id": "node/7340222027",
+      "tags": {
+        "direction": "20",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "id": "node/9032185096",
+      "tags": {
+        "information": "map",
+        "map_size": "park",
+        "map_type": "map",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": "node/9999368611",
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "id": "node/9999411024",
+      "tags": {
+        "historic": "wayside_cross",
+        "name": "13 стація"
+      }
+    },
+    {
+      "id": "node/9999411025",
+      "tags": {
+        "historic": "wayside_cross",
+        "name": "14 стація"
+      }
+    },
+    {
+      "id": "node/9999411027",
+      "tags": {
+        "historic": "memorial"
+      }
+    },
+    {
+      "id": "node/9999411028",
+      "tags": {
+        "historic": "wayside_cross"
+      }
+    },
+    {
+      "id": "node/9999411030",
+      "tags": {
+        "historic": "wayside_cross"
+      }
+    },
+    {
+      "id": "node/9999411031",
+      "tags": {
+        "historic": "wayside_cross"
+      }
+    },
+    {
+      "id": "node/9999411032",
+      "tags": {
+        "historic": "wayside_cross",
+        "name": "4 стація",
+        "name:uk": "4 стація"
+      }
+    },
+    {
+      "id": "node/9999411033",
+      "tags": {
+        "historic": "wayside_cross",
+        "name": "5 стація",
+        "name:uk": "5 стація"
+      }
+    },
+    {
+      "id": "node/9999411034",
+      "tags": {
+        "historic": "wayside_cross",
+        "name": "6 стація",
+        "name:uk": "6 стація"
+      }
+    },
+    {
+      "id": "node/10248781172",
+      "tags": {
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "id": "node/10308123450",
+      "tags": {
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "id": "way/256295566",
+      "tags": {
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Балькон",
+        "name:uk": "Балькон",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "id": "way/286856146",
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "id": "way/286856148",
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "id": "way/345493593",
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "id": "way/445339551",
+      "tags": {
+        "access": "no",
+        "barrier": "fence",
+        "fence_type": "metal",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "id": "way/785180822",
+      "tags": {
+        "boundary": "protected_area",
+        "leisure": "park",
+        "name": "Регіональний ландшафтний парк «Знесіння»",
+        "name:pl": "Regionalny Park Krajobrazowy \"Zniesenie\"",
+        "name:ru": "Региональный ландшафтный парк \"Знесенье\"",
+        "name:uk": "Регіональний ландшафтний парк «Знесіння»",
+        "protect_class": "5",
+        "protection_status": "local",
+        "protection_title": "regional_landscape_park",
+        "wikidata": "Q4192952",
+        "wikipedia": "uk:Знесіння (парк)"
+      }
+    },
+    {
+      "id": "way/835304882",
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "id": "way/987799314",
+      "tags": {
+        "historic": "ruins",
+        "name": "Високий замок",
+        "ruins": "castle",
+        "wikidata": "Q2623848",
+        "wikipedia": "uk:Високий замок"
+      }
+    },
+    {
+      "id": "way/1025474951",
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "id": "way/1482631021",
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "id": "relation/8362281",
+      "tags": {
+        "boundary": "protected_area",
+        "leisure": "park",
+        "name": "Парк Високий Замок",
+        "name:de": "Hoher Schloßberg",
+        "name:en": "High Castle Park",
+        "name:fr": "Parc du haut château",
+        "name:pl": "Park Wysoki Zamek",
+        "name:ru": "Парк Высокий Замок",
+        "name:uk": "Парк Високий Замок",
+        "old_name:de": "Franz-Josefs-Berg",
+        "protect_class": "5",
+        "protection_status": "local",
+        "protection_title": "park_monument_of_landscape_art",
+        "start_date": "09.10.1984",
+        "type": "boundary",
+        "wikidata": "Q4129315",
+        "wikipedia": "uk:Високий Замок (парк)"
+      }
+    }
+  ],
+  "incompleteWays": [],
+  "conceptInterpretation": "Use the concept for autumn vegetation, layered stone paths and panorama composition. Do not reproduce its invented standing gateway/castle walls as extant architecture. TasksT20/T34 require a low remnant and a separately labelled fictional historical diagram.",
+  "next": "Derive the source walking graph, choose a reviewed entrance/return and author the playable slope/steps and original skyline card before enabling LV_HIGH_CASTLE."
+}

@@ -1,0 +1,110 @@
+{
+  "asset": "Reference/ArtWorking/StryiskyiPark/plant-atlas-v2.png",
+  "mode": "built-in image_gen",
+  "sourceDefault": "Private generation archive",
+  "sha256": "04336a45e0ad0e5ad11912189495843e93ca50fafce7a8c31f6e538d89e2cf64",
+  "prompt": "plant-atlas-prompt-v1.txt",
+  "editPrompt": "plant-atlas-edit-prompt-v2.txt",
+  "dimensions": [
+    1983,
+    793
+  ],
+  "spriteRects": [
+    {
+      "index": 0,
+      "topLeftPixels": [
+        0,
+        0,
+        399,
+        410
+      ]
+    },
+    {
+      "index": 1,
+      "topLeftPixels": [
+        399,
+        0,
+        832,
+        410
+      ]
+    },
+    {
+      "index": 2,
+      "topLeftPixels": [
+        832,
+        0,
+        1152,
+        410
+      ]
+    },
+    {
+      "index": 3,
+      "topLeftPixels": [
+        1152,
+        0,
+        1549,
+        410
+      ]
+    },
+    {
+      "index": 4,
+      "topLeftPixels": [
+        1549,
+        0,
+        1983,
+        410
+      ]
+    },
+    {
+      "index": 5,
+      "topLeftPixels": [
+        0,
+        410,
+        399,
+        793
+      ]
+    },
+    {
+      "index": 6,
+      "topLeftPixels": [
+        399,
+        410,
+        832,
+        793
+      ]
+    },
+    {
+      "index": 7,
+      "topLeftPixels": [
+        832,
+        410,
+        1152,
+        793
+      ]
+    },
+    {
+      "index": 8,
+      "topLeftPixels": [
+        1152,
+        410,
+        1549,
+        793
+      ]
+    },
+    {
+      "index": 9,
+      "topLeftPixels": [
+        1549,
+        410,
+        1983,
+        793
+      ]
+    }
+  ],
+  "alphaRange": [
+    0,
+    255
+  ],
+  "rights": "Original invented decorative plant sprites; no source photographs or botanical identification claims.",
+  "status": "Integrated in preview12;56 checks and Play Mode art/principal joystick loop passed. Exact signed APK emulator acceptance running. Custom cuts retained because generated spacing is not perfectly uniform."
+}

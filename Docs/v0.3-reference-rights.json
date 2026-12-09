@@ -1,0 +1,82 @@
+{
+  "version": "0.3.0",
+  "review_date": "2026-10-31",
+  "shipped_reference_photographs": false,
+  "shipped_venue_logos": false,
+  "references": [
+    {
+      "url": "https://lviv.travel/ua/places/museums/apteka-muzei-pid-chornim-orlom",
+      "publisher": "Lviv official tourism",
+      "use": "Viewed façade photograph: rough stone base, timber portal, paired circular reliefs; factual 1735 sign / 1775 trade distinction.",
+      "rights": "Reference only; no photograph or venue logo redistributed."
+    },
+    {
+      "url": "https://lviv.travel/en/places/public-places/gas-lamp",
+      "publisher": "Lviv official tourism",
+      "use": "Viewed doorway photograph: pale plaster, deep carved stone portal, dark wood and brass lantern. 1853 kerosene-lamp context.",
+      "rights": "Reference only; no image pixels or logo included."
+    },
+    {
+      "url": "https://zaxid.net/budinok_domu_legend_u_tsentri_lvova_vistavili_na_prodazh_n1535227",
+      "publisher": "ZAXID.NET",
+      "photographer_credit": "Andriy Khudo, as credited by source",
+      "published": "2022-02-04",
+      "use": "Viewed narrow four-storey salmon façade, windows and dark shutters; former venue context.",
+      "rights": "Copyrighted reference only. Not copied into project or build."
+    },
+    {
+      "url": "https://zaxid.net/odin_z_naypopulyarnishih_sered_turistiv_restoraniv_lvova_zakrili_n1478774",
+      "published": "2019-04-02",
+      "use": "Closure context; game labels former site, without claiming this publication date is the exact closure date.",
+      "rights": "Facts paraphrased; no text or photograph reproduced."
+    },
+    {
+      "url": "https://lvivpharmacy.org.ua/torgovyj-zal_ua.html",
+      "use": "Supplied reference; inaccessible (connection refused). Interior is explicitly a fictional exhibition, guided by the supplied visual build guide.",
+      "rights": "No assets obtained."
+    },
+    {
+      "url": "https://pharmacy-museum-lviv.virtual.ua/ua/",
+      "use": "Supplied virtual-tour reference unavailable during review.",
+      "rights": "No assets obtained."
+    }
+  ],
+  "art": {
+    "source": "Original current-project pixel atlas and sprites, original ChapterArt code-painted emblem/archival illustrations, source starter pack preserved separately.",
+    "fictional": "All interior plans, cabinets hiding clues, optical mechanism, photographer/keepers, fountain plaques and archive finale are visibly labeled fictional.",
+    "photo_cards": "Original illustrative drawings of façade, roof, chimney sweep and dragon, not archival photographs."
+  },
+  "fonts": {
+    "family": "Noto Sans, Noto Sans Symbols 2, Noto Sans Math",
+    "source": "https://github.com/notofonts/noto-fonts",
+    "license": "SIL Open Font License 1.1",
+    "license_file": "Assets/_LvivMysteries/Resources/Fonts/OFL.txt",
+    "bundled_tmp_fallback": {
+      "family": "Liberation Sans",
+      "license": "SIL OFL 1.1",
+      "license_file": "Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt"
+    }
+  },
+  "geography": {
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=24.0280,49.8394,24.0365,49.8445",
+    "snapshot": "Assets/_LvivMysteries/Data/Geo/district_osm_2026-10-31.osm",
+    "license": "ODbL 1.0",
+    "credit": "© OpenStreetMap contributors",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "origin": [
+      49.8418,
+      24.0315
+    ],
+    "projection": "EPSG:32635",
+    "raster_tiles": false,
+    "network_at_runtime": false,
+    "derived_database": "Assets/_LvivMysteries/Resources/rynok_world.json",
+    "landmark_ids": {
+      "ratusha": "relation/3578153",
+      "tower": "way/683613329",
+      "pharmacy": "way/40955749",
+      "gas_lamp": "way/41054237",
+      "former_house_legends": "way/179263767"
+    }
+  }
+}

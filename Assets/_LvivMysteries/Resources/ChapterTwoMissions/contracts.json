@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "notes": "Agent-readable task contracts, NOT a plug-and-play Unity runtime format. Integrate with existing quest system.",
+  "quests": [
+    {
+      "id": "CH2_MAIN_01",
+      "name": "Загублені сторінки: Ринок книг",
+      "place": "LV_FEDOROV_MARKET",
+      "type": "main",
+      "minutes": "9-12",
+      "prereq": [
+        "CH1_COMPLETE"
+      ],
+      "actions": [
+        "CH2_BOOKSELLER_TALK",
+        "CH2_INSPECT_COVER_A",
+        "CH2_INSPECT_COVER_B",
+        "CH2_INSPECT_COVER_C",
+        "CH2_BOOK_RECONSTRUCT"
+      ],
+      "resolution": "Assemble 3 fictional imprints into one book; torn index points to Virmenska 19.",
+      "reward": [
+        "CH2_PAGE_A",
+        "CH2_LEAD_VIRMENKA"
+      ],
+      "hint": [
+        "Ask the bookseller to narrow the section.",
+        "Compare the same corner ornament.",
+        "Match the torn index letters across three volumes."
+      ]
+    },
+    {
+      "id": "CH2_MAIN_02",
+      "name": "Кава, що пам’ятає",
+      "place": "LV_VIRMENKA",
+      "type": "main",
+      "minutes": "8-10",
+      "prereq": [
+        "CH2_LEAD_VIRMENKA"
+      ],
+      "actions": [
+        "CH2_BARISTA_INTERVIEW",
+        "CH2_REGULAR_INTERVIEW",
+        "CH2_PHOTO_WALL",
+        "CH2_ORDER_TIMELINE"
+      ],
+      "resolution": "Match three cups/time-of-day clues; photograph points to gallery on Virmenska 35.",
+      "reward": [
+        "CH2_PAGE_B",
+        "CH2_LEAD_DZYGA"
+      ],
+      "hint": [
+        "The regular was here before the rain.",
+        "Look at steam and the cups in the photo.",
+        "Arrange the customers from earliest to latest."
+      ]
+    },
+    {
+      "id": "CH2_MAIN_03",
+      "name": "Порожня рама",
+      "place": "LV_DZYGA",
+      "type": "main",
+      "minutes": "10-12",
+      "prereq": [
+        "CH2_LEAD_DZYGA"
+      ],
+      "actions": [
+        "CH2_TALK_CURATOR",
+        "CH2_INSPECT_EMPTY_FRAME",
+        "CH2_COLLECT_SKETCH_1",
+        "CH2_COLLECT_SKETCH_2",
+        "CH2_ALIGN_COLLAGE"
+      ],
+      "resolution": "Rotate 3 painted panels to show a coded violin/light motif indicating Opera plaza.",
+      "reward": [
+        "CH2_PAGE_C",
+        "CH2_LEAD_OPERA"
+      ],
+      "hint": [
+        "The empty frame is not the missing artwork.",
+        "Overlay the sketches at the same frame edges.",
+        "The drawn strings are not musical notes."
+      ]
+    },
+    {
+      "id": "CH2_MAIN_04",
+      "name": "Код Оперного фонтану",
+      "place": "LV_OPERA",
+      "type": "main",
+      "minutes": "12-18",
+      "prereq": [
+        "CH2_LEAD_OPERA"
+      ],
+      "actions": [
+        "CH2_READ_OPERA_PLAQUE",
+        "CH2_OBSERVE_STRAND_1",
+        "CH2_OBSERVE_STRAND_2",
+        "CH2_OBSERVE_STRAND_3",
+        "CH2_OBSERVE_STRAND_4",
+        "CH2_SELECT_LITERATURE",
+        "CH2_FINAL_NOTE"
+      ],
+      "resolution": "Identify the literature-themed message among 4 real Morse-code themes, then unlock the fictional archivist note.",
+      "reward": [
+        "CH2_BOOK_COMPLETE",
+        "CH2_FREE_ROAM_BADGE"
+      ],
+      "hint": [
+        "The plaza is shaped like an instrument.",
+        "The light strips encode words, not timing the water jets.",
+        "Look for the message about books and literature."
+      ]
+    },
+    {
+      "id": "SIDE_BOOK_001",
+      "name": "Книга, якої не існує",
+      "place": "LV_FEDOROV_MARKET",
+      "type": "side",
+      "minutes": "5-8",
+      "actions": [
+        "BOOK_INSPECT_3",
+        "BOOK_MATCH_DATES",
+        "BOOK_PICK_TRUE_VOLUME"
+      ],
+      "resolution": "Identify an invented composite made from three different editions; no copyrighted text reproduced.",
+      "reward": [
+        "DISCOVERY_FEDOROV"
+      ]
+    },
+    {
+      "id": "SIDE_DIANA_001",
+      "name": "Остання філіжанка",
+      "place": "LV_DIANA_CAFE",
+      "type": "side",
+      "minutes": "4-6",
+      "actions": [
+        "DIANA_TALK_BARISTA",
+        "DIANA_INSPECT_3_TABLES",
+        "DIANA_COMPARE_RECEIPT"
+      ],
+      "resolution": "Use receipt and clock clues to locate fictional visitor; optional dance rhythm if cafe season available.",
+      "reward": [
+        "DISCOVERY_DIANA"
+      ]
+    },
+    {
+      "id": "SIDE_VIRMENKA_001",
+      "name": "Кава на піску",
+      "place": "LV_VIRMENKA",
+      "type": "side",
+      "minutes": "3-5",
+      "actions": [
+        "COFFEE_START",
+        "COFFEE_HEAT_TARGET",
+        "COFFEE_TIMER_FINISH"
+      ],
+      "resolution": "Time a heat-meter into green zone; after mistakes allow easy retry with no punishments.",
+      "reward": [
+        "DISCOVERY_COFFEE_PHOTO"
+      ]
+    },
+    {
+      "id": "SIDE_COURTYARD_001",
+      "name": "Три арки",
+      "place": "LV_ITALIAN_COURTYARD",
+      "type": "side",
+      "minutes": "5-8",
+      "actions": [
+        "ARC_FIND_VIEWPOINT",
+        "ARC_ALIGN_SHAPES",
+        "ARC_CAPTURE"
+      ],
+      "resolution": "Line up three fictional floor marker shapes by rotating camera overlay; reveal postcard stamp.",
+      "reward": [
+        "DISCOVERY_COURTYARD"
+      ]
+    },
+    {
+      "id": "SIDE_DZYGA_001",
+      "name": "Зникла картина",
+      "place": "LV_DZYGA",
+      "type": "side",
+      "minutes": "7-10",
+      "actions": [
+        "DZYGA_CHECK_FRAME",
+        "DZYGA_COMPARE_SKETCHES",
+        "DZYGA_TALK_ARTIST",
+        "DZYGA_REVEAL_LAYER"
+      ],
+      "resolution": "Find fictional painting hidden under exhibition panel; show consent to exhibit, not theft.",
+      "reward": [
+        "DISCOVERY_DZYGA"
+      ]
+    },
+    {
+      "id": "SIDE_ANDREOLLI_001",
+      "name": "Таємниця бамбетля",
+      "place": "LV_ANDREOLLI",
+      "type": "side",
+      "minutes": "5-7",
+      "actions": [
+        "BAMBETLI_ENTER",
+        "BAMBETLI_INSPECT_BENCH",
+        "BAMBETLI_OPEN_COMPARTMENT"
+      ],
+      "resolution": "Find an invented old postcard in a fictional compartment of a traditional bench.",
+      "reward": [
+        "DISCOVERY_ANDREOLLI"
+      ]
+    },
+    {
+      "id": "SIDE_KOLIY_001",
+      "name": "Імена старого міста",
+      "place": "LV_KOLIY",
+      "type": "side",
+      "minutes": "6-9",
+      "actions": [
+        "KOLIY_READ_CONTEXT",
+        "KOLIY_MATCH_LETTERS",
+        "KOLIY_SHARE_ARCHIVE"
+      ],
+      "resolution": "Match fictional correspondence to a contextual archive; memorial stays untouched.",
+      "reward": [
+        "HISTORY_ENTRY_KOLIY"
+      ]
+    },
+    {
+      "id": "SIDE_PHOTO_001",
+      "name": "Перша шпальта",
+      "place": "LV_FEDOROV_MARKET",
+      "type": "side",
+      "minutes": "4-6",
+      "actions": [
+        "PHOTO_AGREE_PRICE",
+        "PHOTO_PICK_BACKGROUND",
+        "PHOTO_POSE"
+      ],
+      "resolution": "With explicit consent and price, make a fictional old-newspaper souvenir.",
+      "reward": [
+        "NEWSPAPER_SOUVENIR"
+      ]
+    },
+    {
+      "id": "SIDE_LIONS_001",
+      "name": "Леви Львова",
+      "place": "LV_ITALIAN_COURTYARD",
+      "type": "collection",
+      "minutes": "persistent",
+      "actions": [
+        "LION_PHOTO_01",
+        "LION_PHOTO_02",
+        "LION_PHOTO_03",
+        "LION_PHOTO_04",
+        "LION_PHOTO_05"
+      ],
+      "resolution": "Capture five distinct sculptural lion motifs within approved world, no fixed full-city count.",
+      "reward": [
+        "LION_BADGE"
+      ]
+    },
+    {
+      "id": "SIDE_TRAM_001",
+      "name": "Загублений квиток",
+      "place": "LV_DIANA_CAFE",
+      "type": "side",
+      "minutes": "4-7",
+      "actions": [
+        "TRAM_FIND_TICKET",
+        "TRAM_CHECK_ROUTE",
+        "TRAM_RETURN_TICKET"
+      ],
+      "resolution": "Match a fictional old ticket to a route on a fictional historical tram diagram.",
+      "reward": [
+        "TRAM_POSTCARD"
+      ]
+    },
+    {
+      "id": "SIDE_MYTNA_001",
+      "name": "Ритм фонтану",
+      "place": "LV_MYTNA",
+      "type": "optional",
+      "minutes": "2-3",
+      "actions": [
+        "MYTNA_START",
+        "MYTNA_TIMING_COMPLETE"
+      ],
+      "resolution": "Short timing exercise when seasonal fountains active; include dry fallback mode.",
+      "reward": [
+        "WATER_BADGE"
+      ]
+    },
+    {
+      "id": "SIDE_BOOKFORUM_001",
+      "name": "Три версії рукопису",
+      "place": "LV_BOOKFORUM",
+      "type": "event",
+      "minutes": "12-15",
+      "actions": [
+        "BOOKFORUM_FIND_COPIES",
+        "BOOKFORUM_INTERVIEW_3",
+        "BOOKFORUM_IDENTIFY_ORIGINAL"
+      ],
+      "resolution": "Match 3 invented publisher versions and their fictitious author names.",
+      "reward": [
+        "FESTIVAL_BADGE"
+      ]
+    },
+    {
+      "id": "SIDE_CHOC_001",
+      "name": "Шоколадна картка",
+      "place": "LV_CHOCOLATE",
+      "type": "side",
+      "minutes": "6-8",
+      "actions": [
+        "CHOC_FIND_LABEL",
+        "CHOC_MATCH_INGREDIENTS",
+        "CHOC_UNLOCK_NOTE"
+      ],
+      "resolution": "Reuse prior ChocolateWorkshop system; no second set of duplicate scenes.",
+      "reward": [
+        "CHOC_RECIPE_CLUE"
+      ]
+    }
+  ]
+}

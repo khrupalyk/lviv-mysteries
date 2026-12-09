@@ -1,0 +1,30 @@
+{
+  "generator": "built-in image_gen",
+  "generatedDate": "2026-11-02",
+  "defaultOriginal": "Private generation archive",
+  "workspaceOriginal": "Reference/ArtWorking/ArsenalBoimMissions/atlas-v1.png",
+  "sha256": "72b4673585ce34734f83ed1684806d2e1eeaf30614608a114874236c48437b4b",
+  "prompt": "Reference/ArtWorking/ArsenalBoimMissions/atlas-prompt-v1.txt",
+  "promptSha256": "328f3e3611ac184be9ebacd66d4d679979561538a176991695d14c289b5b83d4",
+  "referenceImages": [],
+  "originalFictionalTeachingArtwork": true,
+  "actualMuseumObjectsLabelsPhotosLogosOrInscriptionsCopied": false,
+  "tiles": [
+    "square-tower-gate",
+    "round-tower-wall",
+    "corner-wall",
+    "straight-wall",
+    "double-arch-passage",
+    "original-column-study",
+    "original-foliage-study",
+    "original-dome-lantern-study",
+    "decorative-invented-wall-plan"
+  ],
+  "layoutTileIsNotAuthoredPuzzleSolution": true,
+  "runtimeImported": true,
+  "status": "Original artwork executed in full Canvas and exact APK native touch flows;overall startup reliability separately OPEN.",
+  "runtimeAtlas": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/arsenal-boim-atlas-v1.png",
+  "exactApkSha256": "4eeb9b619f7c899584cb39e335562a7ad1830f766bd081426c391ed1f1add945",
+  "nativeArtReview": "Five distinct teaching piece cards,three recognizable shape studies and native board screenshots inspected at actual resolution;no copied photographs/inscriptions.",
+  "qa": "Builds/QA/mission-arsenal-boim-10/"
+}

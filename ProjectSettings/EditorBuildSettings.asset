@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/OldTown.unity
+    guid: 0a804a9a42766467288e4b378bb73440
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/CoffeeCafe.unity
+    guid: 2766221a598a94ea394a8cc66012bed1
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/CoffeeMine.unity
+    guid: eb5da5d497f0646a0b05ff8b9223bc7c
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/Pharmacy.unity
+    guid: 9fed5e789ba424a028626ce82d628dd7
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/GasLamp.unity
+    guid: 62f8c48aa674d44c0bd5112d7721e77d
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/DragonArchive.unity
+    guid: 4fc649866271a4f56930dc6a50581215
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/ChocolateShop.unity
+    guid: d89f3079ea724473993c5d98e09099f2
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/ChocolateWorkshop.unity
+    guid: f51d86001f4fa4c7999d37923faa76da
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/ChocolateCafe.unity
+    guid: c64eae81aa5b847678c05bbe613862d3
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/ChocolateTerrace.unity
+    guid: fb3ee3451ae324ed1b31217c6cc526e8
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/VirmenkaCafe.unity
+    guid: 37cffc1e628874750b8fa5c1f88eca01
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/ItalianCourtyard.unity
+    guid: 5dbf65e6693f34ab698eff7e078a47c5
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/DzygaGallery.unity
+    guid: 7b1f200bcfbdf414e90b8ee6b9e7c980
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/NaBambetli.unity
+    guid: 89892b9ca9b9247319b9e19bb1d771de
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/OperaPlaza.unity
+    guid: bed8897ba514c4583a8d57d4df25ddbf
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/ArsenalExhibit.unity
+    guid: 5e5e17f4bc0944555b8c49d0febac426
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/WesternCenter.unity
+    guid: c23b109a8c7d54e2784875bd83239233
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/ScientistsHall.unity
+    guid: 77fe09951f5fa42ecae187457715b456
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/PotockiGallery.unity
+    guid: dd2ee3593a84045bba3ab03b8bc2c0c5
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/BookForumFestival.unity
+    guid: 176f5ae3cd89f4aa38cf57ea440ab448
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/HighCastleViewpoint.unity
+    guid: d9bcda4218b90443db215033cb8744f6
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/MuseumApproach.unity
+    guid: 78cc52689527743b694b41349c3deee0
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/FolkMuseum.unity
+    guid: 5b0eaed0484a5471c872b1ec1a85ecac
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/StryiskyiPark.unity
+    guid: 2376563d82f404ec3ac511d8db8b0003
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/LychakivApproach.unity
+    guid: da2eb3604a40847918b9205eee15c243
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/LychakivArchive.unity
+    guid: 52094a5419959490ea1cd8fa5dce3909
+  - enabled: 1
+    path: Assets/_LvivMysteries/Scenes/CircusPlaza.unity
+    guid: 694bb5d6f4a54b29b8d563f09b4d196b
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

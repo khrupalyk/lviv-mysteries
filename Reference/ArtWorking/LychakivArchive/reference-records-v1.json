@@ -1,0 +1,26 @@
+{
+  "reviewedUtc": "2026-11-02",
+  "historicalContext": {
+    "url": "https://lviv.travel/ua/places/museums/muzei-lichakivskii-tsvintar",
+    "verifiedClaim": "History starts1786; addressMechnykova33",
+    "credit": "City tourism guide; its museum-photo collection credits Zlata Vovk",
+    "use": "History/context and composition study only"
+  },
+  "gatePhoto": {
+    "page": "https://lviv.travel/en/news/muzei-lvova-z-lviv-city-card",
+    "image": "https://lviv.travel/image/blocks/4d/27/4d27e8469ce99140c8d9f44f618dfd4476e7b09b_1698138123.jpeg?crop=2235%2C1467%2C187%2C0&w=600",
+    "local": "Reference/ArtWorking/LychakivArchive/entrance-reference-study.jpg",
+    "credit": "Individual photographer not established for this separate city-card image; no reuse permission assumed",
+    "use": "OutsideAssets study of three pointed portals, piers, pinnacles, green ironwork; never packaged"
+  },
+  "guide": {
+    "path": "Reference/ChapterTwo/Lviv_Mysteries_Expansion_Agent_Pack/Lviv_Mysteries_Chapter2_Expansion_Visual_Implementation_Guide.pdf",
+    "page": 16,
+    "use": "Fictional archive composition, timber cabinets, framed story illustrations and warm reading lamps"
+  },
+  "originalArtwork": [
+    "material-atlas-v1.png",
+    "illustration-atlas-v1.png"
+  ],
+  "referencePhotosPackaged": false
+}

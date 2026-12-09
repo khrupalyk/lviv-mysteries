@@ -1,0 +1,32 @@
+{
+  "status": "Originalassetreuse/fiction/context separation reviewed in actualCanvas/joystick and exactAPK12nativecaseflows;7warmprofilesPASS. Fullgoal audit/startup/HUDfollow-up remainsOPEN.",
+  "rights": "Reuse existing original game plant/illustration assets unmodified. No reference photographs,museum labels,real correspondence,venue logos or copied works shipped. Ukrainian letters and shape notes newly authored for this fictional quest.",
+  "plantSilhouettes": "Runtime Canvas tints the same sampled alpha sprites black;no bitmap edits. A/B/V and1/2/3plus shape descriptions make color unnecessary.",
+  "archiveFiction": "Taisa Polyn and Nestor Papir are explicitly fictional authors. Correspondence is unrelated to actual families/graves/events;all gameplay stays inside an invented reading room.",
+  "existingOriginalAssets": [
+    {
+      "path": "Assets/_LvivMysteries/Resources/ChapterTwo/stryiskyi-plant-atlas-v2.png",
+      "sha256": "04336a45e0ad0e5ad11912189495843e93ca50fafce7a8c31f6e538d89e2cf64"
+    },
+    {
+      "path": "Assets/_LvivMysteries/Resources/ChapterTwo/stryiskyi_plant_rects.json",
+      "sha256": "8e4c364e6c7c533c8cbb53ff8a13d00fdb31a78326f9a51408b7fcac1ccd5844"
+    },
+    {
+      "path": "Assets/_LvivMysteries/Resources/ChapterTwo/lychakiv-illustration-atlas-v1.png",
+      "sha256": "4eb0bc202914e8f2ca3826c5bbebb7e0b2cbe33c62047830d113c56da7bf396b"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://lviv.travel/ua/places/parks/striiskii-park-27",
+      "use": "Short general park context only;no photographed botanical labels or unverified species"
+    },
+    {
+      "url": "https://lviv.travel/ua/places/museums/muzei-lichakivskii-tsvintar",
+      "use": "Short separate1786historical context;no memorial-object manipulation"
+    }
+  ],
+  "physicalDeviceTested": false,
+  "runtimeEvidence": "Builds/QA/mission-stryi-lychakiv-12/stryi-lychakiv-emulator/result.json"
+}

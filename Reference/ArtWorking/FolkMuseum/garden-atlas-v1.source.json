@@ -1,0 +1,8 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "garden-atlas-prompt-v1.txt",
+  "sha256": "3c2c0a1ddcd407c595ed7a12c23b1bd51471bb43fe9e437e7208f9af0d591938",
+  "layout": "2columns2rows, decorative invented plants; preserve RGBA",
+  "rights": "Original generated plant sprites, no source photographs or plant-identification claims",
+  "status": "Integrated and executed in exact preview11 APK; emulator museum acceptance passed."
+}

@@ -1,0 +1,18 @@
+{
+  "reviewedOn": "2026-11-01",
+  "architectureSource": "https://lviv.travel/ua/places/attractions/palats-pototskikh",
+  "referencePhotos": [
+    {
+      "file": "exterior-study.jpg",
+      "url": "https://lviv.travel/image/locations/5d/bb/5dbb6ed1bef1145011afbdc749fee6177b5e548e_1666113665.jpg?crop=1137%2C612%2C0%2C45",
+      "sha256": "9cc553c778a1e7ca9b7201d08a4ff9de04bdda8eb379a5bcb11718ec5d38df01"
+    },
+    {
+      "file": "interior-study.jpg",
+      "url": "https://lviv.travel/image/blocks/e9/ee/e9eeb36178785c698eece5f1adc61f754b42aaaa_1666099359.jpeg?crop=2400%2C1377%2C-1200%2C-459&w=600",
+      "sha256": "0eeaa75fa54955c7b8ca8b7da3c776c25ac07788d8950c1619fd45f95c7ea5cb"
+    }
+  ],
+  "rights": "Reference study only, outside Assets; no photographs or real museum artworks packaged. Paintings are original invented game artwork, generated from the recorded written prompt.",
+  "status": "Next-location authoring preparation; not an environment in preview-07"
+}

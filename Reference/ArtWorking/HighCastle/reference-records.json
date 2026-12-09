@@ -1,0 +1,36 @@
+{
+  "reviewedOn": "2026-11-01",
+  "source": "https://lviv.travel/ua/places/parks/park-visokii-zamok-63",
+  "guide": "Reference/ChapterTwo/Lviv_Mysteries_Expansion_Agent_Pack/art/concepts/06_high_castle.png",
+  "factsToKeepSeparate": [
+    "The park occupies the historic castle hill; current world should show a viewpoint and a low surviving remnant, not a standing castle.",
+    "The city guide describes the nineteenth-century viewing mound; do not depict the relocated historic lion as a current outdoor collectible."
+  ],
+  "artInterpretation": "Use the concept for layered autumn vegetation, stone paths, railings and a sunset panorama. Its invented standing gateway is not a geographic source.",
+  "sourceGeography": "HighCastle raw OSM cache has7505 elements,102 footways,30 step ways and44 paths; no missing way nodes in that extract. Source ruins way987799314; peak/flagpole node285906072 has ele413. Existing LV_HIGH_CASTLE reference alias node4716033089 is a named memorial, not a surveyed entrance.",
+  "rights": "Linked website/photos for study only, not packaged. Original panorama-v1 generated without reference images; preserve its fictional-illustration label. No raster tiles.",
+  "stage": "Working preview10 runtime environment; final signed APK and native full hike pending",
+  "photos": [
+    {
+      "url": "https://lviv.travel/image/locations/fc/64/fc64067ad363939cd7639b270c60e7a797bd5148_1557306762.jpg?crop=3273%2C1582%2C-21%2C294",
+      "local": "park-photo-study.jpg",
+      "sha256": "5095c5e928b93c3dba8788cf6c78ad47fb309dc2c1074cc6e070719ca06ae764",
+      "usage": "Reference study only; not shipped; photographer rights not licensed for redistribution"
+    },
+    {
+      "url": "https://lia.lvivcenter.org/assets/images/ci_object/378/1200/800/fity/1/378.jpg",
+      "local": "ruin-photo-study.jpg",
+      "sha256": "445d9bdc40bf1aa0aaf6fa62faa3cf9c3f8c09baba3c362b3ecd93e5003f336c",
+      "usage": "Reference study only; not shipped; photographer rights not licensed for redistribution"
+    }
+  ],
+  "historySources": [
+    "https://lia.lvivcenter.org/uk/objects/high-castle-ruins/",
+    "https://lia.lvivcenter.org/uk/objects/park-vysokyi-zamok/"
+  ],
+  "originalArtwork": [
+    "panorama-v1.png",
+    "autumn-canopy-v1.png",
+    "ruin-masonry-v1.png"
+  ]
+}

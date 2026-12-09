@@ -1,0 +1,13 @@
+{
+  "id": "Q04",
+  "scene": "GasLamp",
+  "place": "Gas Lamp, 20 Virmenska Street",
+  "mechanic": "three dial projection",
+  "solution": {
+    "lamp": 1,
+    "mirror": 2,
+    "stencil": 3
+  },
+  "successFlag": "PAGE_04",
+  "next": "OldTown"
+}

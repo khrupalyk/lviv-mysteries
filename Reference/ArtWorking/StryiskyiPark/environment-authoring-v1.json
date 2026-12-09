@@ -1,0 +1,17 @@
+{
+  "source": "source-details-v1.json",
+  "runtimeInput": "Assets/_LvivMysteries/Data/ChapterTwo/stryiskyi-map-input.json",
+  "plantKit": "Assets/_LvivMysteries/Resources/ChapterTwo/stryiskyi-plant-atlas-v2.png",
+  "plantRects": "Assets/_LvivMysteries/Resources/ChapterTwo/stryiskyi_plant_rects.json",
+  "exactPrompts": [
+    "plant-atlas-prompt-v1.txt",
+    "plant-atlas-edit-prompt-v2.txt"
+  ],
+  "method": "built-in image_gen; read-only PNG alpha/layout audit, no image manipulation",
+  "references": "reference-records-v1.json",
+  "architecture": "Original three-high/two-side entrance arcade; greenhouse walls/roof retain nonrectangular OSM footprint; original ten-plant kit and decorative swans.",
+  "status": "Integrated detailed environment:56 checks, principal1.4m corridor, actual Canvas joystick and diagnostic art views passed. Exact APK preview12 emulator acceptance running; not yet accepted.",
+  "glazingKit": "Assets/_LvivMysteries/Resources/ChapterTwo/stryiskyi-glass-atlas-v1.png",
+  "glazingPrompt": "glass-atlas-prompt-v1.txt",
+  "entranceOverride": "entrance-override-v1.json"
+}

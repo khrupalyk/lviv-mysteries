@@ -1,0 +1,25 @@
+{
+  "status": "Original atlas imported; Unity review and exact signed APK emulator art/navigation/retention/performance review passed.",
+  "tool": "Built-inimagegen(default),notCLI",
+  "defaultOriginal": "Private generation archive",
+  "defaultOriginalRetained": true,
+  "workspaceCopy": "Reference/ArtWorking/FinalEnvironment14/material-atlas-v1.png",
+  "sha256": "f68285eabb7f332d1326564e849c385d520daca30ba3d847c737f34a6948c025",
+  "prompt": "material-atlas-prompt-v1.txt",
+  "promptSha256": "f04eaea40e43de56c0906e72bd4e15b1a658e72467dae3b4d07b92031dea7e18",
+  "cells": [
+    "Honeylimestone",
+    "Carvedwalnutcounter",
+    "Originalfictionalcafé rug",
+    "Agedbronzerobefolds",
+    "Largegreystonepavers",
+    "Originalcoffeeshelfstilllife",
+    "Originalstonefrieze/plaster",
+    "Originalbookspines"
+  ],
+  "rights": "Originalgeneratedgameart;no referencephotographs,actualgalleryworks,logos,bookcovers,museumlabels or monumentimagery copied.",
+  "usage": "Authored3Dsurfaces/props in upcomingenvironmentart14;never substitute an editedgameplay screenshot for actualrenderedacceptance.",
+  "physicalDeviceTested": false,
+  "runtimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwoArt/environment14-atlas-v1.png",
+  "exactApkSha256": "a74d4eab70a4b10d80a819bcaf532852c34393ccad288c89d849e4b831d34ad0"
+}

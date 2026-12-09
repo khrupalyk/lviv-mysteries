@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original seamless pixel-painted greenhouse glazing texture atlas for a 3D isometric Android game.
+Exactly two equal square cells side by side on a landscape opaque sheet. No margins, frames, labels or text.
+Left cell: quiet pale sage-blue frosted greenhouse roof glass. Broad muted colour clusters suggest soft warm sky reflections and a few ochre highlights. Keep the surface mostly calm, with no hard stripes, diagonal bars or painted window frames. Tile seamlessly in both directions.
+Right cell: slightly darker sage-grey greenhouse wall glass, with original soft blocky leaf silhouettes suggesting foliage behind it, a few pale sky reflections and subtle warm light. No identifiable plant species, photographic leaves, window frames or scenery. Tile seamlessly in both directions.
+Style: rich but restrained hand-painted pixel game materials designed to be sampled at64×64 pixels per cell. Broad colour groups, crisp pixel steps and limited palette; no smooth photorealistic gradients, dense speckles or high-contrast noise. Warm old-town afternoon lighting, green-grey and dusty blue midtones, restrained ochre accents and quiet violet lower shadows. Original artwork, no reference photographs or logos. Opaque output.

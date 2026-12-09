@@ -1,0 +1,65 @@
+{
+  "targets": [
+    {
+      "id": "chocolate.venue",
+      "title": "Львівська майстерня шоколаду · Сербська, 3",
+      "buildingId": "40955733",
+      "edge": 0,
+      "entryX": 107.4,
+      "entryZ": -73.3,
+      "frontageName": "Serbska 3 authored three-axis frontage OSM40955733",
+      "outwardSign": -1,
+      "hotspot": "Кам’яний портал і заглиблені двері утворюють виразний вхід. Рельєф, вивіска й фактури в грі — оригінальна піксельна інтерпретація архітектури. Це архітектурна нотатка, без сюжетної нагороди.",
+      "useEntryLocal": true,
+      "entryLocal": {
+        "x": -1.85,
+        "y": 1.7,
+        "z": -0.4
+      }
+    },
+    {
+      "id": "coffee.venue",
+      "title": "Львівська копальня кави · площа Ринок, 10",
+      "buildingId": "40887647",
+      "edge": -1,
+      "entryX": 86,
+      "entryZ": -10,
+      "frontageName": "Coffee Mine authored frontage",
+      "outwardSign": 0
+    },
+    {
+      "id": "pharmacy.venue",
+      "title": "Аптека-музей · Друкарська, 2",
+      "buildingId": "40955749",
+      "edge": -1,
+      "entryX": 68,
+      "entryZ": 91,
+      "frontageName": "Authored mission frontage 0",
+      "outwardSign": -1,
+      "useEntryLocal": true,
+      "entryLocal": {
+        "x": 0,
+        "y": 1.8,
+        "z": -0.51
+      }
+    },
+    {
+      "id": "LV_VIRMENKA",
+      "title": "Вірменка · вуличний фасад",
+      "buildingId": "170023107",
+      "edge": 0,
+      "entryX": 29.601,
+      "entryZ": 160.93,
+      "outwardSign": 0
+    },
+    {
+      "id": "LV_DZYGA",
+      "title": "Дзиґа · вхід до галереї",
+      "buildingId": "relation/1582525",
+      "edge": 14,
+      "entryX": 157.379,
+      "entryZ": 165.644,
+      "outwardSign": 0
+    }
+  ]
+}

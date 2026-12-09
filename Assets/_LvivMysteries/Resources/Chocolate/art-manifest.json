@@ -1,0 +1,248 @@
+{
+  "original": true,
+  "photo_pixels_used": false,
+  "models": [
+    {
+      "asset": "CafeTable",
+      "vertices": 2276,
+      "triangles": 1108,
+      "uvs": 2276,
+      "normals": 2276
+    },
+    {
+      "asset": "BentwoodChair",
+      "vertices": 2732,
+      "triangles": 1356,
+      "uvs": 2732,
+      "normals": 2732
+    },
+    {
+      "asset": "DisplayCase0",
+      "vertices": 2660,
+      "triangles": 1240,
+      "uvs": 2660,
+      "normals": 2660
+    },
+    {
+      "asset": "DisplayCase1",
+      "vertices": 2000,
+      "triangles": 940,
+      "uvs": 2000,
+      "normals": 2000
+    },
+    {
+      "asset": "FittedCabinet0",
+      "vertices": 2648,
+      "triangles": 1324,
+      "uvs": 2648,
+      "normals": 2648
+    },
+    {
+      "asset": "FittedCabinet1",
+      "vertices": 2400,
+      "triangles": 1200,
+      "uvs": 2400,
+      "normals": 2400
+    },
+    {
+      "asset": "FittedCabinet2",
+      "vertices": 2800,
+      "triangles": 1400,
+      "uvs": 2800,
+      "normals": 2800
+    },
+    {
+      "asset": "PharmacyCabinet0",
+      "vertices": 3656,
+      "triangles": 1828,
+      "uvs": 3656,
+      "normals": 3656
+    },
+    {
+      "asset": "PharmacyCabinet1",
+      "vertices": 3912,
+      "triangles": 1956,
+      "uvs": 3912,
+      "normals": 3912
+    },
+    {
+      "asset": "PharmacyCabinet2",
+      "vertices": 3808,
+      "triangles": 1904,
+      "uvs": 3808,
+      "normals": 3808
+    },
+    {
+      "asset": "WindingStair",
+      "vertices": 8160,
+      "triangles": 4080,
+      "uvs": 8160,
+      "normals": 8160
+    },
+    {
+      "asset": "CopperBowl",
+      "vertices": 1944,
+      "triangles": 936,
+      "uvs": 1944,
+      "normals": 1944
+    },
+    {
+      "asset": "PreparationBench",
+      "vertices": 1584,
+      "triangles": 792,
+      "uvs": 1584,
+      "normals": 1584
+    },
+    {
+      "asset": "ServiceCounter",
+      "vertices": 408,
+      "triangles": 204,
+      "uvs": 408,
+      "normals": 408
+    },
+    {
+      "asset": "FlowerPlanter",
+      "vertices": 1280,
+      "triangles": 620,
+      "uvs": 1280,
+      "normals": 1280
+    },
+    {
+      "asset": "Lantern",
+      "vertices": 456,
+      "triangles": 224,
+      "uvs": 456,
+      "normals": 456
+    },
+    {
+      "asset": "HeritageKey",
+      "vertices": 1192,
+      "triangles": 596,
+      "uvs": 1192,
+      "normals": 1192
+    },
+    {
+      "asset": "StoneArch",
+      "vertices": 952,
+      "triangles": 476,
+      "uvs": 952,
+      "normals": 952
+    },
+    {
+      "asset": "Window",
+      "vertices": 312,
+      "triangles": 156,
+      "uvs": 312,
+      "normals": 312
+    },
+    {
+      "asset": "KitchenFrame",
+      "vertices": 192,
+      "triangles": 96,
+      "uvs": 192,
+      "normals": 192
+    },
+    {
+      "asset": "SkylightFrame",
+      "vertices": 192,
+      "triangles": 96,
+      "uvs": 192,
+      "normals": 192
+    },
+    {
+      "asset": "IronRailing",
+      "vertices": 5224,
+      "triangles": 2612,
+      "uvs": 5224,
+      "normals": 5224
+    },
+    {
+      "asset": "ArchedNiche",
+      "vertices": 552,
+      "triangles": 276,
+      "uvs": 552,
+      "normals": 552
+    },
+    {
+      "asset": "UpholsteredBench",
+      "vertices": 352,
+      "triangles": 176,
+      "uvs": 352,
+      "normals": 352
+    },
+    {
+      "asset": "ChocolateTray",
+      "vertices": 168,
+      "triangles": 84,
+      "uvs": 168,
+      "normals": 168
+    },
+    {
+      "asset": "GiftStack",
+      "vertices": 168,
+      "triangles": 84,
+      "uvs": 168,
+      "normals": 168
+    },
+    {
+      "asset": "CafeCup",
+      "vertices": 944,
+      "triangles": 464,
+      "uvs": 944,
+      "normals": 944
+    },
+    {
+      "asset": "TerraceUmbrella",
+      "vertices": 464,
+      "triangles": 216,
+      "uvs": 464,
+      "normals": 464
+    },
+    {
+      "asset": "TerraceLights",
+      "vertices": 1632,
+      "triangles": 768,
+      "uvs": 1632,
+      "normals": 1632
+    },
+    {
+      "asset": "MeltedBatch",
+      "vertices": 140,
+      "triangles": 60,
+      "uvs": 140,
+      "normals": 140
+    },
+    {
+      "asset": "TemperedBatch",
+      "vertices": 1268,
+      "triangles": 624,
+      "uvs": 1268,
+      "normals": 1268
+    },
+    {
+      "asset": "FinishedMould",
+      "vertices": 168,
+      "triangles": 84,
+      "uvs": 168,
+      "normals": 168
+    },
+    {
+      "asset": "PreparationTools",
+      "vertices": 320,
+      "triangles": 160,
+      "uvs": 320,
+      "normals": 320
+    },
+    {
+      "asset": "CopperUrn",
+      "vertices": 1036,
+      "triangles": 508,
+      "uvs": 1036,
+      "normals": 1036
+    }
+  ],
+  "atlasSize": [
+    512,
+    256
+  ]
+}

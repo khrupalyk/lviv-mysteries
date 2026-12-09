@@ -1,0 +1,47 @@
+{
+  "status": "Source feature, not a standing-wall reconstruction",
+  "osmId": "way/987799314",
+  "points": [
+    [
+      491.958,
+      660.142
+    ],
+    [
+      515.62,
+      659.039
+    ],
+    [
+      535.27,
+      650.224
+    ],
+    [
+      532.073,
+      641.466
+    ],
+    [
+      523.764,
+      643.966
+    ],
+    [
+      509.861,
+      649.381
+    ],
+    [
+      495.991,
+      651.432
+    ],
+    [
+      491.958,
+      660.142
+    ]
+  ],
+  "tags": {
+    "historic": "ruins",
+    "name": "Високий замок",
+    "ruins": "castle",
+    "wikidata": "Q2623848",
+    "wikipedia": "uk:Високий замок"
+  },
+  "interpretation": "Check source photographs before extruding this historic-ruin footprint. The concept gateway is fictional; no standing castle.",
+  "lengthMetres": 101.76408098679785
+}

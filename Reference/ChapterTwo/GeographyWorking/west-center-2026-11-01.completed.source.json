@@ -1,0 +1,55 @@
+{
+  "status": "Validated completed working source; not imported into production",
+  "original": "Reference/ChapterTwo/GeographyWorking/west-center-2026-11-01.osm",
+  "originalSha256": "934aaf4cf665619ce14a7d1b04d009a49209956ecccd94d6b9505cadb7ba5e2f",
+  "output": "Reference/ChapterTwo/GeographyWorking/west-center-2026-11-01.completed.osm",
+  "sha256": "528714764e279b5cc3bc32e63071c5f069c12be6d4cd2ee213ac25a2bd43aa3f",
+  "coordinateOrigin": [
+    49.8418,
+    24.0315
+  ],
+  "downloads": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/254623/full",
+      "downloadedUtc": "2026-11-01T14:08:48.415391+00:00",
+      "sha256": "ac071f9f4bedf04702b06cfcc2623a5a7bcc5057e52cebb77c4243135cdecaf9",
+      "added": 5,
+      "updated": 0
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2021186/full",
+      "downloadedUtc": "2026-11-01T14:08:48.927051+00:00",
+      "sha256": "b703c3180e68e874e531fba3c3a88755673ce5d352b3533b5e236adc11beea9d",
+      "added": 5,
+      "updated": 0
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2021187/full",
+      "downloadedUtc": "2026-11-01T14:08:49.439209+00:00",
+      "sha256": "57735e7061806f99dbd344c75a4ac7db7bf98d9934e6260aad48d9e2834aa85c",
+      "added": 5,
+      "updated": 0
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2276366/full",
+      "downloadedUtc": "2026-11-01T14:08:49.917922+00:00",
+      "sha256": "e76010156d5d6e21b351ddf304a00159d6216341736e20ac18ae855b22d24ee7",
+      "added": 7,
+      "updated": 0
+    }
+  ],
+  "validation": {
+    "incompleteWays": [],
+    "incompleteRelevantRelations": []
+  },
+  "nodes": 10196,
+  "ways": 1606,
+  "relations": 313,
+  "license": "© OpenStreetMap contributors; Open Database License 1.0",
+  "notes": [
+    "Original extraction and its source metadata remain unchanged.",
+    "Full relation responses may update existing members to their current OSM version.",
+    "Unrelated parent route/boundary relations may remain partial and are not geometry inputs.",
+    "Feature rings, entrances and integration still require review before production import."
+  ]
+}

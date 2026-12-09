@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "fictional": true,
+  "minimum": -6,
+  "maximum": 6,
+  "solution": 3,
+  "step": 0.035,
+  "castleHistory": "На Високому Замку зберігся фрагмент південного муру давнього укріплення. Оглядовий насип почали споруджувати 1869 року. Ці факти відокремлено від нашого вигаданого ескізу й панорамної вправи.",
+  "castleSources": [
+    "https://lia.lvivcenter.org/en/objects/high-castle-ruins/",
+    "https://lviv.travel/ua/places/parks/park-visokii-zamok-63"
+  ],
+  "museumHistory": "Музей організований за етнографічними регіонами. П’ять хат тут — оригінальні ігрові зразки з умовним розташуванням. Листи й геометричні знаки не є справжніми рукописами чи етнографічними візерунками.",
+  "museumSource": "https://lvivskansen.org/naukovczyam/",
+  "scraps": [
+    {
+      "id": "scrap.boyko",
+      "regionId": "region.boyko",
+      "region": "Бойківщина",
+      "stamp": "Подвійна вершина",
+      "fragment": "кожного дому,",
+      "note": "Дерев’яне різьблення оздоблювало одвірки й окремі деталі бойківських осель. У музейному секторі показано й господарські споруди.",
+      "source": "https://lvivskansen.org/exposition-region/bojkivshhyna/",
+      "target": "map.folk.house.0",
+      "art": 0,
+      "stampIndex": 0
+    },
+    {
+      "id": "scrap.hutsul",
+      "regionId": "region.hutsul",
+      "region": "Гуцульщина",
+      "stamp": "Коло з крапкою",
+      "fragment": "і передавай їх далі.",
+      "note": "Деревина була важливим матеріалом для гуцульських будівничих. У краї розвивалися різьбярство, гончарство, ткацтво та інші ремесла.",
+      "source": "https://lvivskansen.org/exposition-region/guczulshhyna/",
+      "target": "map.folk.house.1",
+      "art": 1,
+      "stampIndex": 1
+    },
+    {
+      "id": "scrap.lemko",
+      "regionId": "region.lemko",
+      "region": "Лемківщина",
+      "stamp": "Три поперечини",
+      "fragment": "Ганно,",
+      "note": "Серед лемківських ремесел були теслярство й плетіння кошиків. Ігрова хата тут є авторським зразком, а не точним музейним планом.",
+      "source": "https://lvivskansen.org/exposition-region/lemkivshhyna/",
+      "target": "map.folk.house.2",
+      "art": 2,
+      "stampIndex": 2
+    },
+    {
+      "id": "scrap.pokuttia",
+      "regionId": "region.pokuttia",
+      "region": "Покуття",
+      "stamp": "Дві хвилі",
+      "fragment": "бережи голос",
+      "note": "У різних частинах Покуття будували з дерева або глини; для покрівель використовували солому, а для підмурівків — також камінь. Авторська хата поєднує ці матеріали.",
+      "source": "https://lvivskansen.org/exposition-region/pokuttya/",
+      "target": "map.folk.house.3",
+      "art": 3,
+      "stampIndex": 3
+    },
+    {
+      "id": "scrap.polissia",
+      "regionId": "region.polissia",
+      "region": "Полісся",
+      "stamp": "Ромб із перехрестям",
+      "fragment": "збирай історії",
+      "note": "У Поліссі будівлі зводили з колод, зокрема хвойних порід. У грі показано умовний зруб; це не точний план музейного експоната.",
+      "source": "https://lvivskansen.org/exposition-region/polissya/",
+      "target": "map.folk.house.4",
+      "art": 4,
+      "stampIndex": 4
+    }
+  ],
+  "letterOrder": [
+    "scrap.lemko",
+    "scrap.pokuttia",
+    "scrap.boyko",
+    "scrap.polissia",
+    "scrap.hutsul"
+  ],
+  "letter": "Ганно, бережи голос кожного дому, збирай історії і передавай їх далі.\n\nУляна\nЛист до справи.",
+  "anchors": [
+    {
+      "x": 0.125,
+      "y": 0.53,
+      "w": 0.09,
+      "h": 0.3,
+      "name": "Лівий купол"
+    },
+    {
+      "x": 0.526,
+      "y": 0.57,
+      "w": 0.06,
+      "h": 0.33,
+      "name": "Ратуша"
+    },
+    {
+      "x": 0.914,
+      "y": 0.51,
+      "w": 0.057,
+      "h": 0.44,
+      "name": "Правий шпиль"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "Derived authoring points, not runtime acceptance",
+  "osmId": "way/40793097",
+  "sourceWallEdge": 2,
+  "center": [
+    -34.963589553121544,
+    -120.87247692990283
+  ],
+  "yaw": -109.66287716865571,
+  "width": 8.533107392413601,
+  "depth": 10.735940870561212,
+  "hotspots": [
+    {
+      "actionId": "map.boim.portal",
+      "x": -41.996,
+      "z": -123.385,
+      "footprintBlockers": []
+    },
+    {
+      "actionId": "map.boim.columns",
+      "x": -41.151,
+      "z": -126.345,
+      "footprintBlockers": []
+    },
+    {
+      "actionId": "map.boim.reliefs",
+      "x": -43.218,
+      "z": -120.56,
+      "footprintBlockers": []
+    },
+    {
+      "actionId": "map.boim.dome",
+      "x": -38.397,
+      "z": -115.126,
+      "footprintBlockers": []
+    },
+    {
+      "actionId": "map.boim.portraits",
+      "x": -27.931,
+      "z": -118.36,
+      "footprintBlockers": []
+    }
+  ],
+  "pending": "Check collision margin, nearest-action reachability, fading and all five targets in Unity and through real touch controls."
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "questId": "CW_MISSING_CHOCOLATE_CARD",
+  "buildingWay": "40955733",
+  "poiNode": "2926831790",
+  "streetEdge": ["498891005", "498891011"],
+  "frontageOrigin": [108.725, 0, -71.635],
+  "frontageYaw": 73.55,
+  "authoredHeightEstimate": 15,
+  "windowAxes": 3,
+  "door": [107.4, 0, -73.3],
+  "returnSpawn": [106.8, 0.05, -73.7],
+  "exteriorReference": "https://lia.lvivcenter.org/uk/objects/serbska-3/",
+  "interiors": "Four fictional 16 x 12 m game rooms, not surveyed commercial floor plans",
+  "productionScenes": ["OldTown", "ChocolateShop", "ChocolateWorkshop", "ChocolateCafe", "ChocolateTerrace"],
+  "mainChapterEndingUnchanged": "BOOK_COMPLETE"
+}

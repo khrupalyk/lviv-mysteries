@@ -1,0 +1,9 @@
+Use case: stylized-concept
+Asset type: original transparent sprite atlas for an isometric Android pixel-art game, landscape sheet with exactly 5 equal columns and 2 equal rows, ten isolated plants.
+Primary request: paint a coherent modular park planting kit for Lviv Mysteries. These are invented decorative game plants, not scientific botanical illustrations. Give every cell one full rooted plant, centered horizontally, base aligned at 88 percent cell height, with wide transparent gutters. Nothing crosses cell boundaries.
+Top row, left to right: a low rosette of broad sage leaves; a fern-like arching feathery clump; a tall reed clump with three ochre seed heads; a rounded shrub with russet berries; a low violet flower mound.
+Bottom row, left to right: a branching little shrub with clearly lobed leaves; a star-shaped palmate-leaf clump; an upright fan of narrow leaves; a cream-and-ochre daisy-like flower clump; a spreading burgundy-leaf groundcover.
+Style/medium: original richly painted pixel game sprites, broad stepped colour clusters, clean dark lower edges, restrained sparse texture and readable silhouettes at 32–48 pixels high. The broad, feathery and palmate leaves must remain distinguishable without colour. Avoid fine botanical noise and smooth gradients.
+Lighting/mood: warm late-afternoon light from upper left, quiet violet-green lower shadows, tiny amber highlights. No cast ground shadow or opaque ground disc.
+Color palette: muted sage, moss and olive greens, warm ochre, restrained dusty violet and russet. Shared warm old-town game palette.
+Composition: an evenly spaced five-column two-row contact sheet on genuinely transparent alpha. Entire plant visible in every cell. No pots, trees, people, buildings, text, labels, logos, borders or watermark. No reference photographs are supplied or copied.

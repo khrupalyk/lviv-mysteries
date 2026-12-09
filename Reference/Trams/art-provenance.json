@@ -1,0 +1,23 @@
+{
+  "atlas": {
+    "file": "Assets/_LvivMysteries/Resources/Trams/tram-atlas-v1.png",
+    "generator": "OpenAI built-in imagegen",
+    "source": "Private generation archive",
+    "sha256": "20cc2a859377e1fcbf6581813575d4946d661e4ad4367b08d228f1db5dc54e04",
+    "usage": "Original production material atlas; imported at512x512, point filtered"
+  },
+  "audio": [
+    {
+      "file": "tram_motor_loop_original.wav",
+      "source": "User-supplied tram add-on; documented original synthesized audio",
+      "sha256": "01137370256bcd3858ef574bb648404b469fd50a7f28f51cb2dde8f9c01772be"
+    },
+    {
+      "file": "tram_bell_original.wav",
+      "source": "User-supplied tram add-on; documented original synthesized audio",
+      "sha256": "242db68b842197aa9c6a173ba0f66c3541b1685c3cdec302c1d8f9eaaee5536d"
+    }
+  ],
+  "referencePhotosPackaged": false,
+  "venueLogosPackaged": false
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Q05",
+  "scene": "OldTown",
+  "place": "Former House of Legends, 48 Staroievreiska",
+  "mechanic": "photo ordering",
+  "solution": [
+    "Facade",
+    "Rooftop",
+    "Chimney",
+    "Dragon"
+  ],
+  "successFlag": "P5_PHOTOS_SOLVED",
+  "next": "DragonArchive"
+}

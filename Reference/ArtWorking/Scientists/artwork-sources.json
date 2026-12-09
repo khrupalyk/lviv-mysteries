@@ -1,0 +1,11 @@
+{
+  "mode": "built-in image_gen",
+  "selectedAtlas": "Reference/ArtWorking/Scientists/ornament-atlas-v2.png",
+  "generationPrompt": "Reference/ArtWorking/Scientists/atlas-prompt-v1.txt",
+  "edit": "Targeted removal of baked checkerboard; preserve all carved artwork and upper panels; actual alpha required",
+  "originalGeneratedFile": "Private generation archive",
+  "rights": "Original game art generated from a written brief. No photographs or copied historical portraits supplied to image generation. Photo references remain study-only outside Assets.",
+  "runtimeStatus": "Included in exact art-preview-07 APK d0acce823b88277805da10876fc9e14f08e88be703495fa956aa68932d483caf; normal-touch emulator stair/travel/restart verification passed. No physical test.",
+  "runtimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwo/scientists-ornament-v2.png",
+  "sha256": "f9661b32863e560c421b250fc4666e931cac2a09dc23e3ad5986bee7e0cc70bc"
+}

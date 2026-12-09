@@ -1,0 +1,34 @@
+{
+  "status": "Validated completed working source; not imported into production",
+  "original": "Reference/ChapterTwo/GeographyWorking/stryiskyi-2026-11-01.osm",
+  "originalSha256": "f2fd57da186de31d88c1328a9a4ba2b0d7eedd88272a5551f6c369f58132eb0c",
+  "output": "Reference/ChapterTwo/GeographyWorking/stryiskyi-2026-11-01.completed.osm",
+  "sha256": "6883ab7eaa7a9beb35313640128e5c5b0c17896f6ecc07ea600a56c02cefb782",
+  "coordinateOrigin": [
+    49.8418,
+    24.0315
+  ],
+  "downloads": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5423208/full",
+      "downloadedUtc": "2026-11-01T14:08:46.071598+00:00",
+      "sha256": "70b186fe011bf207ae833b9ed063117255ebdc4fe2aab8038ebf3c4b9fd29f9b",
+      "added": 36,
+      "updated": 0
+    }
+  ],
+  "validation": {
+    "incompleteWays": [],
+    "incompleteRelevantRelations": []
+  },
+  "nodes": 9044,
+  "ways": 1430,
+  "relations": 155,
+  "license": "© OpenStreetMap contributors; Open Database License 1.0",
+  "notes": [
+    "Original extraction and its source metadata remain unchanged.",
+    "Full relation responses may update existing members to their current OSM version.",
+    "Unrelated parent route/boundary relations may remain partial and are not geometry inputs.",
+    "Feature rings, entrances and integration still require review before production import."
+  ]
+}

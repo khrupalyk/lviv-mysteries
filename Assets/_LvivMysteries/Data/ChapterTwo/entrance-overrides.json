@@ -1,0 +1,52 @@
+{
+  "LV_ITALIAN_COURTYARD": {
+    "edge": 0,
+    "wallX": 77.6305,
+    "wallZ": 42.202,
+    "width": 16.078917531973353,
+    "yaw": -105.80660209950236,
+    "x": 75.41760227667713,
+    "z": 41.57503615246773,
+    "overrideReason": "Reviewed Rynok-facing palace elevation spans collinear OSM edges 0 and 1; central portal with six upper window axes",
+    "facadeEdges": [
+      0,
+      1
+    ]
+  },
+  "LV_CHOCOLATE": {
+    "x": 106.8,
+    "z": -73.7,
+    "overrideReason": "Existing reviewed Chocolate Workshop street entrance; venue node remains source identity"
+  },
+  "LV_BOIM": {
+    "x": -41.996,
+    "z": -123.385,
+    "buildingId": "40793097",
+    "edge": 2,
+    "wallX": -40.0195,
+    "wallZ": -122.67,
+    "yaw": -109.66287716865571,
+    "width": 8.514490530853855,
+    "facadeEdges": [
+      2
+    ],
+    "overrideReason": "Architectural-source west facade on actual OSM wall edge 2. Exterior inspection approach, not an interior portal. Runtime reach and fading review pending."
+  },
+  "LV_ARSENAL": {
+    "x": 267.498,
+    "z": -32.358,
+    "buildingId": "41265856",
+    "edge": 8,
+    "wallX": 269.0995,
+    "wallZ": -39.07,
+    "width": 2.8776075131956413,
+    "yaw": -13.422935470811302,
+    "facadeEdges": [
+      8,
+      9,
+      10
+    ],
+    "overrideReason": "Corrected to the clear northern edge beside OSM main entrance node/1852724456. Former edge 10 approach intersected defensive-tower remnant way/987794107; keep that footprint intact. Ramp/interior are game interpretations, not a surveyed museum layout.",
+    "entranceSourceNode": "node/1852724456"
+  }
+}

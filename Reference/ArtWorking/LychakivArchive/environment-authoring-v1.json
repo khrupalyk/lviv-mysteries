@@ -1,0 +1,19 @@
+{
+  "status": "PASS: original art/source, PlayMode normal joystick/1.4m lanes and exact signed APK emulator touch/views/returns/restarts",
+  "scenes": [
+    "LychakivApproach",
+    "LychakivArchive"
+  ],
+  "location": "LV_LYCHAKIV",
+  "roomMetres": [
+    24,
+    20
+  ],
+  "fiction": "Original reading-room plan, cabinets, illustrations, people and correspondence. No graves or memorial objects interactable.",
+  "priorSixDistrictsByteIdentical": true,
+  "sourceConnectedTransferMetres": 1371.75,
+  "qa": "Builds/QA/art-refinement-13",
+  "apkSha256": "5397029199adbf5e9c2ec05194448a5f3cd0782315c2516b375c7ab9cff03003",
+  "physicalDeviceTested": false,
+  "questImplemented": false
+}

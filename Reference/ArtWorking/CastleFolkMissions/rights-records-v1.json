@@ -1,0 +1,21 @@
+{
+  "asset": "atlas-v1.png",
+  "defaultOriginal": "Private generation archive",
+  "sha256": "50116f8ed24723f3c0cf6a60ce38ab5b9570e2ae0604b12d0900babfbe195506",
+  "prompt": "atlas-prompt-v1.txt",
+  "tool": "Built-in imagegen",
+  "runtimeImported": true,
+  "status": "Compiled;actualCanvas/joystick and corrected exactAPK11caseflows PASS;sixwarm world/UI/traversal scopes measured. PriorAndroidstartupreliability remainsOPEN.",
+  "rights": "Original generated fictional game artwork. Reference descriptions informed architecture;no reference photographs,actual manuscripts,museum labels,logos or copied gallery works are included.",
+  "tiles": [
+    "Fictional steep-roof timber house letter",
+    "Fictional enclosed courtyard timber house letter",
+    "Fictional long timber dwelling letter",
+    "Fictional clay-plaster/thatch house letter",
+    "Fictional simple log cottage letter",
+    "Entirely fictional old castle parchment study;not current HighCastle or accurate reconstruction"
+  ],
+  "review": "Sixequaloriginaltiles;nativeUkrainiantextandfictionalgamepatternsstampsarereadableinfinalcaptures.Threepanoramawindowsfitinsideoriginalskyline;fictionaloldpaperexplicitlynotreconstruction.",
+  "runtimeAtlas": "Assets/_LvivMysteries/Resources/ChapterTwoMissions/castle-folk-atlas-v1.png",
+  "evidence": "Builds/QA/mission-castle-folk-11/castle-folk-emulator/result.json"
+}

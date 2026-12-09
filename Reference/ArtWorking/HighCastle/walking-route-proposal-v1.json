@@ -1,0 +1,1091 @@
+{
+  "status": "Source-only proposal; not a reviewed game entrance, terrain or playable route",
+  "sources": [
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/high-castle-2026-11-01.osm",
+      "sha256": "e9010a059d52cae5a65e315b5179b0d7e75b8194d231845a633a98c2fa304450"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/overview-northeast-2026-11-01.osm",
+      "sha256": "84c29ab40d79015a17e17cf6d09daec24cad3f90259c3acacdf9455ff62ff27c"
+    },
+    {
+      "path": "Assets/_LvivMysteries/Data/Geo/chapter2_osm_2026-10-31.osm",
+      "sha256": "5734cc04dd3d4739a9ccc27368d24ae6dc84cb58b44aa2de864764c5cae61d47"
+    }
+  ],
+  "origin": [
+    49.8418,
+    24.0315
+  ],
+  "graphNodes": 6515,
+  "walkableWays": 1733,
+  "incompleteWays": [],
+  "candidateDistrictEdge": {
+    "node": "node/5118021446",
+    "x": 308.778,
+    "z": 283.187,
+    "nextWay": "way/991877914",
+    "highway": "primary",
+    "sourceTags": {
+      "bicycle": "yes",
+      "highway": "primary",
+      "name": "вулиця Володимира Винниченка",
+      "name:en": "Volodymyra Vynnychenka Street",
+      "name:pl": "ulica Wołodymyra Winniczenki",
+      "name:uk": "вулиця Володимира Винниченка",
+      "old_name:pl": "Czarnieckiego",
+      "oneway": "yes",
+      "smoothness": "good",
+      "surface": "asphalt"
+    },
+    "insideFrozenBuildingIds": [],
+    "review": "Source-node proposal only; primary-road sidewalk/arrival and touch traversal still need authoring/review. No active portal."
+  },
+  "sourcePeak": {
+    "id": "node/285906072",
+    "x": 584.625,
+    "z": 686.248,
+    "ele": "413"
+  },
+  "peakToSourcePathOffsetMetres": 5.622,
+  "lengthMetres": 1060.71,
+  "route": [
+    {
+      "node": "node/5118021446",
+      "x": 308.778,
+      "z": 283.187,
+      "nextWay": "way/991877914",
+      "highway": "primary"
+    },
+    {
+      "node": "node/4822492033",
+      "x": 314.413,
+      "z": 298.228,
+      "nextWay": "way/991877914",
+      "highway": "primary"
+    },
+    {
+      "node": "node/2915648795",
+      "x": 325.678,
+      "z": 339.297,
+      "nextWay": "way/991877914",
+      "highway": "primary"
+    },
+    {
+      "node": "node/30524200",
+      "x": 327.283,
+      "z": 349.832,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/6362496899",
+      "x": 327.632,
+      "z": 353.381,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/4753744213",
+      "x": 328.019,
+      "z": 357.329,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/724004624",
+      "x": 325.515,
+      "z": 361.547,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/4753704568",
+      "x": 315.141,
+      "z": 367.391,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/4753744219",
+      "x": 296.047,
+      "z": 374.092,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/724004639",
+      "x": 282.788,
+      "z": 381.04,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/4753704569",
+      "x": 263.474,
+      "z": 398.905,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/6832690073",
+      "x": 248.458,
+      "z": 416.055,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/724004617",
+      "x": 242.232,
+      "z": 423.17,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/6832690058",
+      "x": 233.537,
+      "z": 439.212,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/1644893492",
+      "x": 223.057,
+      "z": 463.263,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/724004629",
+      "x": 213.72,
+      "z": 495.273,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/4753704570",
+      "x": 209.933,
+      "z": 509.628,
+      "nextWay": "way/477148392",
+      "highway": "residential"
+    },
+    {
+      "node": "node/923418287",
+      "x": 206.802,
+      "z": 549.464,
+      "nextWay": "way/78827591",
+      "highway": "service"
+    },
+    {
+      "node": "node/6959486758",
+      "x": 214.66,
+      "z": 571.742,
+      "nextWay": "way/743564266",
+      "highway": "path"
+    },
+    {
+      "node": "node/6959486757",
+      "x": 245.47,
+      "z": 601.517,
+      "nextWay": "way/743564266",
+      "highway": "path"
+    },
+    {
+      "node": "node/9198015594",
+      "x": 254.891,
+      "z": 617.988,
+      "nextWay": "way/743564266",
+      "highway": "path"
+    },
+    {
+      "node": "node/524256584",
+      "x": 257.699,
+      "z": 622.898,
+      "nextWay": "way/42140920",
+      "highway": "residential"
+    },
+    {
+      "node": "node/4887862469",
+      "x": 276.54,
+      "z": 609.471,
+      "nextWay": "way/742975504",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862468",
+      "x": 286.696,
+      "z": 611.63,
+      "nextWay": "way/742975504",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862467",
+      "x": 294.005,
+      "z": 610.951,
+      "nextWay": "way/497187545",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4887862466",
+      "x": 297.872,
+      "z": 650.075,
+      "nextWay": "way/742975506",
+      "highway": "path"
+    },
+    {
+      "node": "node/6954981864",
+      "x": 330.874,
+      "z": 659.39,
+      "nextWay": "way/742975506",
+      "highway": "path"
+    },
+    {
+      "node": "node/6954981865",
+      "x": 349.831,
+      "z": 660.187,
+      "nextWay": "way/742975506",
+      "highway": "path"
+    },
+    {
+      "node": "node/6954981866",
+      "x": 373.793,
+      "z": 661.176,
+      "nextWay": "way/42140917",
+      "highway": "service"
+    },
+    {
+      "node": "node/524256556",
+      "x": 377.77,
+      "z": 654.907,
+      "nextWay": "way/42140917",
+      "highway": "service"
+    },
+    {
+      "node": "node/4753744223",
+      "x": 386.353,
+      "z": 650.593,
+      "nextWay": "way/42140917",
+      "highway": "service"
+    },
+    {
+      "node": "node/524256554",
+      "x": 394.322,
+      "z": 649.843,
+      "nextWay": "way/42140917",
+      "highway": "service"
+    },
+    {
+      "node": "node/524256551",
+      "x": 482.39,
+      "z": 661.578,
+      "nextWay": "way/42140918",
+      "highway": "footway"
+    },
+    {
+      "node": "node/6032740309",
+      "x": 526.297,
+      "z": 669.783,
+      "nextWay": "way/42140918",
+      "highway": "footway"
+    },
+    {
+      "node": "node/524256493",
+      "x": 535.465,
+      "z": 671.336,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865434",
+      "x": 539.748,
+      "z": 670.599,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865432",
+      "x": 543.059,
+      "z": 669.867,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865431",
+      "x": 543.87,
+      "z": 669.623,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865428",
+      "x": 545.563,
+      "z": 669.122,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865427",
+      "x": 547.454,
+      "z": 668.335,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865424",
+      "x": 548.91,
+      "z": 667.464,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865421",
+      "x": 550.096,
+      "z": 666.504,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865418",
+      "x": 551.198,
+      "z": 665.426,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865417",
+      "x": 552.395,
+      "z": 664.198,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865416",
+      "x": 553.865,
+      "z": 662.782,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/524256498",
+      "x": 555.781,
+      "z": 661.17,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865414",
+      "x": 557.975,
+      "z": 659.48,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865412",
+      "x": 560.2,
+      "z": 657.867,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865411",
+      "x": 562.516,
+      "z": 656.361,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865409",
+      "x": 565.003,
+      "z": 654.971,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865408",
+      "x": 567.718,
+      "z": 653.728,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865406",
+      "x": 570.734,
+      "z": 652.641,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865405",
+      "x": 574.126,
+      "z": 651.749,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865403",
+      "x": 577.942,
+      "z": 651.053,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865402",
+      "x": 582.272,
+      "z": 650.581,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865401",
+      "x": 587.173,
+      "z": 650.365,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865404",
+      "x": 592.396,
+      "z": 650.827,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865407",
+      "x": 597.578,
+      "z": 652.247,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865410",
+      "x": 602.588,
+      "z": 654.421,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865413",
+      "x": 607.316,
+      "z": 657.117,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865415",
+      "x": 611.647,
+      "z": 660.13,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865419",
+      "x": 615.463,
+      "z": 663.252,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865429",
+      "x": 618.641,
+      "z": 666.255,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865438",
+      "x": 621.934,
+      "z": 670.89,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865445",
+      "x": 625.785,
+      "z": 675.235,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865452",
+      "x": 626.613,
+      "z": 680.513,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4427865471",
+      "x": 626.908,
+      "z": 684.532,
+      "nextWay": "way/42380212",
+      "highway": "footway"
+    },
+    {
+      "node": "node/4887862478",
+      "x": 626.637,
+      "z": 690.053,
+      "nextWay": "way/497187548",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862479",
+      "x": 622.193,
+      "z": 697.822,
+      "nextWay": "way/497187548",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862480",
+      "x": 620.116,
+      "z": 701.377,
+      "nextWay": "way/497187548",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862481",
+      "x": 618.191,
+      "z": 704.047,
+      "nextWay": "way/497187548",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862482",
+      "x": 614.815,
+      "z": 706.585,
+      "nextWay": "way/497187548",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862483",
+      "x": 609.124,
+      "z": 709.215,
+      "nextWay": "way/497187548",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862484",
+      "x": 602.391,
+      "z": 711.541,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866221",
+      "x": 601.301,
+      "z": 712.007,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866224",
+      "x": 597.238,
+      "z": 713.749,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866227",
+      "x": 592.64,
+      "z": 715.099,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866229",
+      "x": 587.597,
+      "z": 715.544,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866226",
+      "x": 583.194,
+      "z": 714.682,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909818687",
+      "x": 580.583,
+      "z": 713.661,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866225",
+      "x": 578.347,
+      "z": 712.447,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866223",
+      "x": 576.001,
+      "z": 710.658,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866219",
+      "x": 573.225,
+      "z": 707.985,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866218",
+      "x": 570.351,
+      "z": 705.393,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866215",
+      "x": 568.832,
+      "z": 703.772,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866212",
+      "x": 566.737,
+      "z": 701.027,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866210",
+      "x": 564.906,
+      "z": 697.871,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866207",
+      "x": 564.269,
+      "z": 696.694,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866206",
+      "x": 563.909,
+      "z": 695.606,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866204",
+      "x": 563.682,
+      "z": 694.78,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866201",
+      "x": 563.344,
+      "z": 693.869,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427865460",
+      "x": 563.001,
+      "z": 691.567,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256526",
+      "x": 562.878,
+      "z": 686.985,
+      "nextWay": "way/497187546",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569179",
+      "x": 568.948,
+      "z": 679.742,
+      "nextWay": "way/445339552",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909818698",
+      "x": 569.791,
+      "z": 678.495,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909818697",
+      "x": 571.142,
+      "z": 678.987,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909818696",
+      "x": 573.339,
+      "z": 679.201,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909818695",
+      "x": 574.552,
+      "z": 678.185,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909818694",
+      "x": 574.943,
+      "z": 677.702,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909818693",
+      "x": 575.96,
+      "z": 676.838,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862470",
+      "x": 577.128,
+      "z": 676.146,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569176",
+      "x": 580.141,
+      "z": 674.969,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256529",
+      "x": 582.025,
+      "z": 674.56,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909890202",
+      "x": 584.208,
+      "z": 674.419,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569175",
+      "x": 586.066,
+      "z": 674.635,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569174",
+      "x": 588.44,
+      "z": 675.309,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256531",
+      "x": 590.522,
+      "z": 676.807,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909890201",
+      "x": 591.967,
+      "z": 678.398,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569173",
+      "x": 593.275,
+      "z": 679.983,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4887862477",
+      "x": 594.907,
+      "z": 682.112,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569172",
+      "x": 594.963,
+      "z": 684.069,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256532",
+      "x": 594.986,
+      "z": 686.294,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569171",
+      "x": 594.877,
+      "z": 688.269,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569170",
+      "x": 594.293,
+      "z": 690.43,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/13909890203",
+      "x": 593.629,
+      "z": 691.848,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256534",
+      "x": 592.765,
+      "z": 693.107,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569169",
+      "x": 591.401,
+      "z": 694.496,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569168",
+      "x": 589.839,
+      "z": 695.761,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256536",
+      "x": 588.103,
+      "z": 696.475,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569167",
+      "x": 586.098,
+      "z": 696.565,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569166",
+      "x": 583.836,
+      "z": 696.343,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256537",
+      "x": 581.708,
+      "z": 695.67,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569165",
+      "x": 579.699,
+      "z": 694.38,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569164",
+      "x": 577.819,
+      "z": 692.373,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256539",
+      "x": 576.637,
+      "z": 690.683,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569163",
+      "x": 576.036,
+      "z": 688.97,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569162",
+      "x": 576.078,
+      "z": 687.643,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256540",
+      "x": 576.273,
+      "z": 685.487,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569161",
+      "x": 577.65,
+      "z": 682.438,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569160",
+      "x": 578.843,
+      "z": 681.121,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256549",
+      "x": 580.271,
+      "z": 680.464,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569158",
+      "x": 583.435,
+      "z": 679.626,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/3850569159",
+      "x": 586.233,
+      "z": 680.484,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/524256542",
+      "x": 588.301,
+      "z": 681.805,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427865458",
+      "x": 589.588,
+      "z": 683.402,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427865465",
+      "x": 590.191,
+      "z": 685.181,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427865476",
+      "x": 590.296,
+      "z": 687.304,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427865483",
+      "x": 589.942,
+      "z": 689.088,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866191",
+      "x": 589.13,
+      "z": 690.589,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866193",
+      "x": 587.67,
+      "z": 691.883,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866196",
+      "x": 586.144,
+      "z": 692.444,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866198",
+      "x": 584.257,
+      "z": 692.608,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866195",
+      "x": 582.7,
+      "z": 692.191,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866192",
+      "x": 581.113,
+      "z": 691.185,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427866189",
+      "x": 580.211,
+      "z": 689.862,
+      "nextWay": "way/497187547",
+      "highway": "steps"
+    },
+    {
+      "node": "node/4427865481",
+      "x": 579.513,
+      "z": 688.587
+    }
+  ],
+  "next": [
+    "Review source crossing against current buildings and accessible ground.",
+    "Preserve horizontal path geometry; vertical terrain is authored unless elevation data supports it.",
+    "Author detailed stone steps, retaining walls, benches and vegetation, then test real movement/height saves.",
+    "Use an original skyline card, no second3Dcity and no standing castle.",
+    "Keep CASTLE_PANORAMA inactive until the complete map milestone."
+  ],
+  "initialGraphAudit": "HighCastle and northeast extracts alone did not connect to an in-bounds district node. Including the existing central snapshot plus non-foot-prohibited primary/unclassified source streets resolved a source-node connection; no fabricated closing edge.",
+  "nextSceneDesign": {
+    "appendSceneKind": "HighCastleViewpoint=20 after BookForumFestival=19",
+    "classification": "Outdoor, same global coordinate origin",
+    "travel": "Explicit OldTown regional gate and matching return, separate from the hilltop POI coordinate. Do not reuse an interior facade portal loop for an outdoor park.",
+    "terrain": "Source horizontal walking graph; authored relative vertical relief must be labelled as game interpretation, with per-scene valid save-height range and continuous gravity.",
+    "panorama": "Use original panorama-v1 as a labelled stylized card; no duplicated3Dcity, standing castle or falsely historical image.",
+    "missions": "CASTLE_PANORAMA remains deferred until all19 detailed map locations pass."
+  }
+}

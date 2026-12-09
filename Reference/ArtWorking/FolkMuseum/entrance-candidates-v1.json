@@ -1,0 +1,171 @@
+{
+  "status": "Source candidates, not reviewed entrance or activated portal",
+  "source": "Reference/ChapterTwo/GeographyWorking/folk-museum-2026-11-01.osm",
+  "candidates": [
+    {
+      "node": "3682847919",
+      "x": 2478.925,
+      "z": 140.578,
+      "tags": {
+        "entrance": "yes"
+      },
+      "distanceToReference": 76.1,
+      "linkedRoads": [
+        {
+          "osmId": "364227490",
+          "tags": {
+            "handrail": "yes",
+            "highway": "steps",
+            "incline": "up",
+            "surface": "concrete"
+          }
+        },
+        {
+          "osmId": "767984941",
+          "tags": {
+            "highway": "path"
+          }
+        }
+      ]
+    },
+    {
+      "node": "7159780721",
+      "x": 2479.881,
+      "z": 112.42,
+      "tags": {
+        "entrance": "yes"
+      },
+      "distanceToReference": 103.3,
+      "linkedRoads": [
+        {
+          "osmId": "767984941",
+          "tags": {
+            "highway": "path"
+          }
+        }
+      ]
+    },
+    {
+      "node": "7170652097",
+      "x": 2590.257,
+      "z": 134.359,
+      "tags": {
+        "entrance": "yes"
+      },
+      "distanceToReference": 120.9,
+      "linkedRoads": []
+    },
+    {
+      "node": "7170652107",
+      "x": 2625.556,
+      "z": 147.427,
+      "tags": {
+        "entrance": "yes"
+      },
+      "distanceToReference": 142.8,
+      "linkedRoads": []
+    },
+    {
+      "node": "7564449700",
+      "x": 2412.249,
+      "z": 360.569,
+      "tags": {
+        "entrance": "yes"
+      },
+      "distanceToReference": 170.5,
+      "linkedRoads": []
+    },
+    {
+      "node": "3682847580",
+      "x": 2280.168,
+      "z": 30.639,
+      "tags": {
+        "barrier": "gate",
+        "entrance": "main",
+        "foot": "yes"
+      },
+      "distanceToReference": 285.6,
+      "linkedRoads": [
+        {
+          "osmId": "466450443",
+          "tags": {
+            "highway": "service",
+            "surface": "cobblestone"
+          }
+        },
+        {
+          "osmId": "1408433161",
+          "tags": {
+            "bicycle": "no",
+            "highway": "footway",
+            "surface": "cobblestone"
+          }
+        }
+      ]
+    },
+    {
+      "node": "7476978034",
+      "x": 2474.176,
+      "z": 549.304,
+      "tags": {
+        "barrier": "gate"
+      },
+      "distanceToReference": 336.3,
+      "linkedRoads": []
+    },
+    {
+      "node": "7476978036",
+      "x": 2476.081,
+      "z": 549.608,
+      "tags": {
+        "barrier": "gate"
+      },
+      "distanceToReference": 336.5,
+      "linkedRoads": []
+    },
+    {
+      "node": "12752346250",
+      "x": 2201.59,
+      "z": 55.541,
+      "tags": {
+        "barrier": "gate"
+      },
+      "distanceToReference": 337.1,
+      "linkedRoads": [
+        {
+          "osmId": "1377221578",
+          "tags": {
+            "highway": "footway"
+          }
+        },
+        {
+          "osmId": "1377243938",
+          "tags": {
+            "highway": "service"
+          }
+        }
+      ]
+    },
+    {
+      "node": "7476978035",
+      "x": 2473.578,
+      "z": 551.12,
+      "tags": {
+        "barrier": "gate"
+      },
+      "distanceToReference": 338.2,
+      "linkedRoads": []
+    },
+    {
+      "node": "7476978037",
+      "x": 2475.483,
+      "z": 551.424,
+      "tags": {
+        "barrier": "gate"
+      },
+      "distanceToReference": 338.3,
+      "linkedRoads": []
+    }
+  ],
+  "nextReview": "Cross-check museum current visitor entry (education/information centre) and source public-road continuity before choosing an authored entrance override."
+}

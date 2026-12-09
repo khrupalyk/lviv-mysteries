@@ -1,0 +1,7 @@
+Working OSM source extracts, retrieved 2026-11-01 from the official OpenStreetMap API.
+© OpenStreetMap contributors — Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+Source URLs and SHA-256 hashes are in the neighboring .source.json manifests.
+These working extracts are outside Assets and are NOT implemented game environments.
+Original game artwork and code are separate from the OSM database.
+Relevant partial multipolygon relations must be completed before production import.

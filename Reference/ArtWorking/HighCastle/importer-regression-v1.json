@@ -1,0 +1,7 @@
+{
+  "defaultWesternImportByteIdentical": true,
+  "runtimeImport": false,
+  "geographicFreeze": "Reference/ChapterTwo/GeographyWorking/production-map-baseline-09.json",
+  "routeAllNodesInsidePreviewBounds": true,
+  "pending": "Terrain, detailed artwork, entrance/returns, camera, save-height handling, native acceptance; then missions"
+}

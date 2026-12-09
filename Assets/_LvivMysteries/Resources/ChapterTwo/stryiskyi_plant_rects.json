@@ -1,0 +1,98 @@
+{
+  "dimensions": [
+    1983,
+    793
+  ],
+  "spriteRects": [
+    {
+      "index": 0,
+      "topLeftPixels": [
+        0,
+        0,
+        399,
+        410
+      ]
+    },
+    {
+      "index": 1,
+      "topLeftPixels": [
+        399,
+        0,
+        832,
+        410
+      ]
+    },
+    {
+      "index": 2,
+      "topLeftPixels": [
+        832,
+        0,
+        1152,
+        410
+      ]
+    },
+    {
+      "index": 3,
+      "topLeftPixels": [
+        1152,
+        0,
+        1549,
+        410
+      ]
+    },
+    {
+      "index": 4,
+      "topLeftPixels": [
+        1549,
+        0,
+        1983,
+        410
+      ]
+    },
+    {
+      "index": 5,
+      "topLeftPixels": [
+        0,
+        410,
+        399,
+        793
+      ]
+    },
+    {
+      "index": 6,
+      "topLeftPixels": [
+        399,
+        410,
+        832,
+        793
+      ]
+    },
+    {
+      "index": 7,
+      "topLeftPixels": [
+        832,
+        410,
+        1152,
+        793
+      ]
+    },
+    {
+      "index": 8,
+      "topLeftPixels": [
+        1152,
+        410,
+        1549,
+        793
+      ]
+    },
+    {
+      "index": 9,
+      "topLeftPixels": [
+        1549,
+        410,
+        1983,
+        793
+      ]
+    }
+  ]
+}

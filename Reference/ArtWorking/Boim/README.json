@@ -1,0 +1,30 @@
+{
+  "status": "Original asset and exterior integrated into Assets, compiled and reviewed in Unity. Exact art-preview-04 touch/restart route passed; full-map checkpoint remains open.",
+  "locationId": "LV_BOIM",
+  "osmFeature": "way/40793097",
+  "entryEdge": 2,
+  "modelSource": "BoimChapel.cs",
+  "artSource": "boim-elevation-v1.png",
+  "prompt": "atlas-prompt.txt",
+  "mode": "Built-in image_gen; original generated texture, code-authored original geometry",
+  "mapPolicy": "Keep imported footprint; replace generic roof/walls with a dedicated exterior only. No interior portal.",
+  "historicalBasis": {
+    "source": "https://lia.lvivcenter.org/uk/objects/boim-chapel/",
+    "summary": "Renaissance chapel with a richly carved west elevation, simpler side elevations, an octagonal drum, copper dome and lantern. East-side portrait tradition informs distinct original fictional game illustrations.",
+    "dates": "1609–1615; do not present the OSM start_date tag as history."
+  },
+  "rights": {
+    "references": "Study only; no reference photographs or venue marks packaged.",
+    "fiction": "Original texture figures and portraits are stylizations, not reproductions of historic carvings or frescoes."
+  },
+  "plannedChecks": [
+    "Compile in the established project after the current emulator run finishes.",
+    "Inspect front, both oblique angles, walking view and full landmark view at 360 world height.",
+    "Verify original ground footprint, no duplicate generated building, wall/decor occlusion ownership and unchanged shared primitive UV.",
+    "Validate five stable map.boim.* interaction targets through normal touch input and restart.",
+    "Expose LV_BOIM on the notebook only after its entrance and exterior are verified."
+  ],
+  "heightPolicy": "Cupola and lantern proportions are authored from architectural/photo study. Approximate exterior height is not claimed as an OSM measurement; compare in-engine before approval.",
+  "runtimeSource": "Assets/_LvivMysteries/Scripts/BoimChapel.cs",
+  "runtimeArt": "Assets/_LvivMysteries/Resources/ChapterTwo/boim-elevation-v1.png"
+}

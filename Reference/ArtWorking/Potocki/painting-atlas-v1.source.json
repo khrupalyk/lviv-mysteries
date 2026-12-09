@@ -1,0 +1,11 @@
+{
+  "mode": "built-in image_gen",
+  "asset": "Reference/ArtWorking/Potocki/painting-atlas-v1.png",
+  "prompt": "Reference/ArtWorking/Potocki/painting-atlas-prompt-v1.txt",
+  "sha256": "1c8f4a6f50dea68200481b7b5c19f7601806ee64ede9a33a8e6b7307ee577860",
+  "source": "Original generated game art from a written brief; no museum images or photographs supplied",
+  "layout": "3 columns x 2 rows",
+  "runtimeStatus": "Imported in PotockiGallery source; six separately named atlas regions; Editor visual/target/save checks passed; exact preview-08 Android execution pending",
+  "review": "Six clear original subjects and warm palette; shared sky motif present in the first two tiles. Any future provenance solution still needs authored, tested evidence data; image generation does not grant a puzzle solution.",
+  "runtimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwo/potocki-paintings-v1.png"
+}

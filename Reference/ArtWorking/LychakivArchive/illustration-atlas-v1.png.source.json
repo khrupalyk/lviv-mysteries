@@ -1,0 +1,10 @@
+{
+  "generator": "built-in image_gen",
+  "defaultOutputPreserved": "Private generation archive",
+  "selected": "Reference/ArtWorking/LychakivArchive/illustration-atlas-v1.png",
+  "runtime": "Assets/_LvivMysteries/Resources/ChapterTwo/lychakiv-illustration-atlas-v1.png",
+  "width": 1254,
+  "height": 1254,
+  "sha256": "4eb0bc202914e8f2ca3826c5bbebb7e0b2cbe33c62047830d113c56da7bf396b",
+  "prompt": "Reference/ArtWorking/LychakivArchive/illustration-atlas-prompt-v1.txt"
+}

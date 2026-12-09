@@ -1,0 +1,44 @@
+using System;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.UI;
+using Text = TMPro.TextMeshProUGUI;
+namespace LvivMysteries
+{
+    public partial class GameUI
+    {
+        static readonly string[] LionNames={"Лежачий лев дворика","Вартовий Ратуші","Книжковий лев","Різьблений медальйон","Мідний лев стенда"};
+        static readonly string[] LionPlaces={"Італійський дворик","Ратуша · ліворуч від входу","Книжковий ринок","На бамбетлі","Площа перед Оперою"};
+        static readonly string[] LionDestinations={"LV_ITALIAN_COURTYARD","townhall","LV_FEDOROV_MARKET","LV_ANDREOLLI","LV_OPERA"};
+        string CourtyardCaseSummary(string id,bool available,bool done)=>id=="SIDE_COURTYARD_001"?done?ChapterTwoQuestCatalog.Rule(id).completion:"Знайди точку огляду під трьома ярусами. Поверни три шари рамки й окремо збережи листівку. Ходова камера залишається нерухомою.":id=="SIDE_LIONS_001"?done?ChapterTwoQuestCatalog.Rule(id).completion:"Знайди п’ять різних скульптурних мотивів на нашому маршруті. Огляд відкриває ілюстрацію; кожен знімок потрібно окремо зберегти. Головна історія не потрібна.":null;
+        public void ShowCourtyardTarget(ChapterTwoMissionTarget target)
+        {
+            var q=CityQuest;if(target.menu=="courtyard.lion"){if(target.card<0||target.card>4)return;if(GameState.Current.Discover(LionDestinations[target.card]))game.SavePosition();q.SuggestTracking("SIDE_LIONS_001");q.InspectLion(target.card);ShowLionSubject(target.card,true);return;}
+            if(GameState.Current.Discover("LV_ITALIAN_COURTYARD"))game.SavePosition();q.Observe("ARC_FIND_VIEWPOINT");q.SuggestTracking("SIDE_COURTYARD_001");ShowCourtyardAlignment();
+        }
+        void ShowCourtyardAlignment(string message=null,int selected=0)
+        {
+            var q=CityQuest;const string action="ARC_ALIGN_SHAPES";if(q.Recorded(action)){ShowCourtyardPostcard();return;}var p=PuzzleModal("ТРИ АРКИ · ФОТОРАМКА",action);var values=q.Puzzle(action,false)?.values;
+            var guidance=Label(p.gameObject,message??(q.Ready(action)?"Сумісти корону, опори й дугу з блідою рамкою. Обери шар і торкайся ±90° або обертай рамку дотиком.":"Спершу фізично знайди точку огляду в Італійському дворику. Рамка не залежить від масштабу ходової камери."),23,ink,TextAnchor.MiddleCenter,new Vector2(.06f,.68f),new Vector2(.94f,.81f));guidance.enableAutoSizing=true;guidance.fontSizeMin=21;guidance.fontSizeMax=23;
+            var preview=UI("Fictional courtyard photo preview",p,new Vector2(.06f,.23f),new Vector2(.51f,.65f),Vector2.zero,Vector2.zero);var image=preview.gameObject.AddComponent<Image>();image.sprite=CourtyardLionArt.Sprite(0);image.preserveAspect=true;image.raycastTarget=false;var shade=UI("Overlay contrast backing",preview,Vector2.zero,Vector2.one,Vector2.zero,Vector2.zero).gameObject.AddComponent<Image>();shade.color=new Color(.1f,.10f,.14f,.58f);shade.raycastTarget=false;var overlay=UI("Fictional alignment overlay",preview,Vector2.zero,Vector2.one,Vector2.zero,Vector2.zero).gameObject.AddComponent<CourtyardAlignmentGraphic>();overlay.Configure(values,selected,q.Ready(action));overlay.Snapped=(index,quarter)=>{q.SetSlot(action,index,(quarter*90).ToString());ShowCourtyardAlignment(null,index);};overlay.Missed=()=>ShowCourtyardAlignment("Підведи шар ближче до чверті оберту: рамка прилипає в межах 12°. Або скористайся кнопками.",selected);
+            string[] names={"КОРОНА","ОПОРИ","ДУГА"};for(int i=0;i<3;i++){int k=i;float y=.52f-i*.17f;string angle=values!=null&&values.Count>i&&!string.IsNullOrEmpty(values[i])?values[i]:"0";Button((selected==i?"→ ":"")+names[i]+"\n"+angle+"°",p,new Vector2(.55f,y),new Vector2(.73f,y+.12f),selected==i?accent:dark,()=>ShowCourtyardAlignment(null,k),21);Button("−90°",p,new Vector2(.75f,y),new Vector2(.835f,y+.12f),dark,()=>{q.RotatePuzzle(action,k,-1);ShowCourtyardAlignment(null,k);},23).interactable=q.Ready(action);Button("+90°",p,new Vector2(.855f,y),new Vector2(.94f,y+.12f),dark,()=>{q.RotatePuzzle(action,k,1);ShowCourtyardAlignment(null,k);},23).interactable=q.Ready(action);}
+            Button("ПІДКАЗКА",p,new Vector2(.06f,.045f),new Vector2(.32f,.16f),dark,()=>ShowCourtyardAlignment(q.Hint("SIDE_COURTYARD_001"),selected),21);Button("СКИНУТИ",p,new Vector2(.37f,.045f),new Vector2(.63f,.16f),gold,()=>{q.Reset(action);ShowCourtyardAlignment("Обертання скинуто; точку огляду збережено.",selected);},21).interactable=q.Ready(action);Button("ПЕРЕВІРИТИ",p,new Vector2(.68f,.045f),new Vector2(.94f,.16f),accent,()=>{var r=q.Submit(action);if(r==ChapterTwoResult.Recorded||r==ChapterTwoResult.AlreadyRecorded)ShowCourtyardPostcard();else ShowCourtyardAlignment("Рамка ще не суміщена. Вибір і точка огляду залишилися в нотатнику.",selected);},21).interactable=q.Ready(action);
+        }
+        void ShowCourtyardPostcard()
+        {
+            var q=CityQuest;bool done=q.Done("SIDE_COURTYARD_001");var p=Modal(done?"ТРИ АРКИ · ЛИСТІВКУ ЗБЕРЕЖЕНО":"РАМКУ СУМІЩЕНО · ЗРОБИ ЛИСТІВКУ");MissionImage(p,CourtyardLionArt.Sprite(0),new Vector2(.07f,.25f),new Vector2(.47f,.79f));Label(p.gameObject,(done?ChapterTwoQuestCatalog.Rule("SIDE_COURTYARD_001").completion:"Три шари утворили рамку. Окремо збережи листівку, щоб записати відкриття.")+"\n\nМальована листівка подвір’я зі штемпелем.",26,ink,TextAnchor.MiddleLeft,new Vector2(.52f,.28f),new Vector2(.92f,.79f));Label(p.gameObject,"◇ ТРИ АРКИ ◇",23,accent,TextAnchor.MiddleCenter,new Vector2(.53f,.22f),new Vector2(.91f,.29f));Button(done?"СПРАВИ":"ЗБЕРЕГТИ ЛИСТІВКУ",p,new Vector2(.12f,.05f),new Vector2(.88f,.18f),accent,()=>{if(done)ShowChapterTwoCases();else{q.CaptureCourtyard();ShowCourtyardPostcard();}},24).interactable=done||q.Ready("ARC_CAPTURE");
+        }
+        void ShowLionPlace(int index){var s=GameState.Current;s.mapDestination=LionDestinations[index];s.mapArea=index==4?"OperaPlaza":"OldTown";game.SavePosition();ShowDistrictMap();}
+        void ShowLionSubject(int index,bool physical)
+        {
+            var q=CityQuest;string action="LION_PHOTO_"+(index+1).ToString("00");bool captured=q.Recorded(action);var p=Modal(LionNames[index]);MissionImage(p,CourtyardLionArt.Sprite(index+1),new Vector2(.07f,.29f),new Vector2(.46f,.79f));string body=LionPlaces[index]+"\n\n"+(captured?"✓ Знімок збережено в альбомі.":physical?"Мотив оглянуто. Натисни «ЗБЕРЕГТИ ЗНІМОК», щоб додати цей окремий об’єкт до альбому.":"Підходь до самого мотиву й збережи знімок там. Перегляд альбому не зараховує знахідку.")+"\n\nМалюнок скульптурного мотиву. П’ять цілей — наш маршрут, не всі леви Львова.";var text=Label(p.gameObject,body,25,ink,TextAnchor.MiddleLeft,new Vector2(.51f,.29f),new Vector2(.92f,.79f));text.enableAutoSizing=true;text.fontSizeMin=22;text.fontSizeMax=25;
+            Button("АЛЬБОМ",p,new Vector2(.07f,.05f),new Vector2(.31f,.18f),dark,()=>ShowLionsAlbum(index/2),21);Button("МАПА МІСЦЯ",p,new Vector2(.35f,.05f),new Vector2(.61f,.18f),gold,()=>ShowLionPlace(index),20);Button(captured?"✓ ЗБЕРЕЖЕНО":"ЗБЕРЕГТИ ЗНІМОК",p,new Vector2(.65f,.05f),new Vector2(.93f,.18f),accent,()=>{q.CaptureLion(index);ShowLionSubject(index,true);},20).interactable=!captured&&physical&&q.Ready(action);
+        }
+        void ShowLionsAlbum(int page=0,string message=null)
+        {
+            var q=CityQuest;page=Mathf.Clamp(page,0,2);int count=Enumerable.Range(1,5).Count(i=>q.Recorded("LION_PHOTO_"+i.ToString("00")));var p=Modal("ЛЕВИ · АЛЬБОМ МАРШРУТУ");Label(p.gameObject,message??(q.Done("SIDE_LIONS_001")?ChapterTwoQuestCatalog.Rule("SIDE_LIONS_001").completion:"Окремих знімків: "+count+"/5. Зберігай кожен біля відповідної скульптури або декоративного мотиву."),23,ink,TextAnchor.MiddleCenter,new Vector2(.07f,.68f),new Vector2(.93f,.81f));
+            for(int col=0;col<2;col++){int index=page*2+col;if(index>4)break;float x=.07f+col*.46f;bool has=q.Recorded("LION_PHOTO_"+(index+1).ToString("00"));var b=Button((has?"✓ ":"○ ")+LionNames[index],p,new Vector2(x,.25f),new Vector2(x+.40f,.65f),dark,()=>ShowLionSubject(index,false),21);MissionImage(b.transform,CourtyardLionArt.Sprite(index+1),new Vector2(.05f,.24f),new Vector2(.95f,.96f));var label=b.GetComponentInChildren<Text>();label.rectTransform.anchorMin=new Vector2(.03f,.02f);label.rectTransform.anchorMax=new Vector2(.97f,.23f);}
+            int current=page;Button("‹ СТОРІНКА",p,new Vector2(.07f,.14f),new Vector2(.31f,.23f),dark,()=>ShowLionsAlbum(current-1),20).interactable=page>0;Label(p.gameObject,(page+1)+" / 3",21,ink,TextAnchor.MiddleCenter,new Vector2(.35f,.14f),new Vector2(.65f,.23f));Button("ДАЛІ",p,new Vector2(.69f,.14f),new Vector2(.93f,.23f),dark,()=>ShowLionsAlbum(current+1),20).interactable=page<2;Button("ПІДКАЗКА",p,new Vector2(.07f,.025f),new Vector2(.47f,.12f),gold,()=>ShowLionsAlbum(current,q.Hint("SIDE_LIONS_001")),21);Button("СПРАВИ",p,new Vector2(.53f,.025f),new Vector2(.93f,.12f),dark,ShowChapterTwoCases,21);
+        }
+    }
+}

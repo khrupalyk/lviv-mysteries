@@ -1,0 +1,41 @@
+{
+  "status": "Offline authoring preview; not imported, not a finished or playable map",
+  "sourceFiles": [
+    {
+      "path": "Assets/_LvivMysteries/Data/Geo/chapter2_osm_2026-10-31.osm",
+      "sha256": "5734cc04dd3d4739a9ccc27368d24ae6dc84cb58b44aa2de864764c5cae61d47"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/high-castle-2026-11-01.osm",
+      "sha256": "e9010a059d52cae5a65e315b5179b0d7e75b8194d231845a633a98c2fa304450"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/overview-northeast-2026-11-01.osm",
+      "sha256": "84c29ab40d79015a17e17cf6d09daec24cad3f90259c3acacdf9455ff62ff27c"
+    }
+  ],
+  "baselineSha256": "e740e2a75be0348182a6b7631245c6178945a234de2eea658d454e6253bb46fe",
+  "bounds": [
+    160,
+    1060,
+    250,
+    1100
+  ],
+  "buildings": 188,
+  "frozenBuildingsRetained": 9,
+  "roads": 250,
+  "areas": 2,
+  "passages": 4,
+  "groundCovers": 28,
+  "treeAnchors": 37,
+  "sourceVersionConflicts": [],
+  "incompleteFeatures": [],
+  "anchors": [],
+  "outputSha256": "126c67a7d88c6a554f2db5786e76f46d868d24c66ccd19c38dfc842159153533",
+  "license": "© OpenStreetMap contributors; ODbL 1.0",
+  "pending": [
+    "Validate connecting street graph and choose safe geographic crossing spawns.",
+    "Review actual portals against source photographs; no candidate is an approved door.",
+    "Author detailed environments before enabling the locations in production."
+  ]
+}

@@ -1,0 +1,12 @@
+Use case: stylized-concept
+Asset type: ONE shared production pixel-art atlas, landscape 3:2 aspect, exactly three columns by two rows of equally sized square tiles, no gutters, six coherent original game illustrations.
+Primary request: An elegant warm old-town detective scrapbook atlas for the Ukrainian isometric game Lviv Mysteries. Readable at 160x160 pixels per tile, all subjects fully contained inside their tile. Discrete hand-painted pixel clusters and stepped edges, no antialiasing, no soft gradients, rich restrained architectural detail and warm late-afternoon/amber light, walnut, ivory, ochre, sage, terracotta and cool violet shadows.
+Tile order left-to-right, top-to-bottom:
+1. A fictional Italian-style old-town courtyard postcard: THREE clearly visible stacked arcade levels, carved limestone arches, timber upper balustrades, warm paving and a deep central portal, composition includes all three levels. No people. This is an original fictional game interior, not a surveyed photograph.
+2. A reclining pale-stone lion sculpture with broad flowing mane, two forepaws and a simple rectangular plinth, warm courtyard arches behind it.
+3. An upright seated limestone guardian lion with a broad mane and a plain undecorated shield, old-town ivory portal behind; strong different silhouette from the reclining lion.
+4. An original carved walnut lion bookend holding one closed burgundy book on a bookseller's table, green awning softly simplified behind. It must look like a crafted game prop.
+5. An original round carved wooden lion-face relief medallion with an asymmetric leaf surround, on a warm cafe wall, amber sidelight, face clearly readable.
+6. An original small copper standing lion figurine with one raised forepaw on a square interpretive-display base, violet theatre-plaza dusk behind, readable copper silhouette.
+These are original fictional game illustrations of authored props, not copies of actual heraldry or monuments. The three lion poses, wooden face and bookend should be visually distinct. Background detail stays subordinate to the strong foreground subjects. Compose every tile as a careful 160-pixel painting expanded with nearest-neighbour pixels.
+Constraints: no words, no letters, no numbers, no signatures, no logos, no watermarks, no copied photos or exact civic coat of arms. Opaque image. Six square tiles in exactly 3 columns and 2 rows, cohesive palette and pixel scale.

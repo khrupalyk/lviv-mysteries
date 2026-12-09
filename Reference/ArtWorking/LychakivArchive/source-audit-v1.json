@@ -1,0 +1,21 @@
+{
+  "status": "Working source audit only; no archive scene enabled",
+  "source": "Reference/ChapterTwo/GeographyWorking/lychakiv-context-2026-11-01.osm",
+  "sha256": "0501229e4a7b8ec97105a299c133ff2f493a5ccd025528ff4127b13dc0335e32",
+  "nodes": 3015,
+  "ways": 413,
+  "missingWayNodes": [],
+  "boundary": "relation/1768173",
+  "missingBoundaryMembers": [],
+  "entranceCandidate": "node/1630255425",
+  "entranceStatus": "Public foot gate candidate; photographic/current entrance review pending, not a production anchor",
+  "primaryReference": "https://lviv.travel/ua/places/museums/muzei-lichakivskii-tsvintar",
+  "respectfulScope": "Original fictional archive/library with contextual backdrop; no interactive graves, loot markers or named composite letters presented as real documents.",
+  "productionAssetsWritten": false,
+  "officialWebsiteStatus": "Official linked site returned an installation/configuration error on2026-11-01; use the supplied city guide and source imagery/OSM, with current access claims left unverified.",
+  "cityGuidePin": {
+    "lat": 49.8324603,
+    "lon": 24.056091,
+    "meaning": "Listing/map pin; do not automatically treat as an entrance."
+  }
+}

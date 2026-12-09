@@ -1,0 +1,9 @@
+{
+  "asset": "Reference/ArtWorking/StryiskyiPark/glass-atlas-v1.png",
+  "runtime": "Assets/_LvivMysteries/Resources/ChapterTwo/stryiskyi-glass-atlas-v1.png",
+  "prompt": "glass-atlas-prompt-v1.txt",
+  "sha256": "510feb7956f7c9488b0007733f9f06267829f7ddea827d3ed29243720402f5ed",
+  "mode": "built-in image_gen",
+  "rights": "Original pixel-painted game glazing; no photos or copied architecture artwork.",
+  "status": "Park preview12 working asset; art/native review pending."
+}

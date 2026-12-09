@@ -1,0 +1,40 @@
+{
+  "stage": "Authoring input for the next detailed environment; not runtime implementation",
+  "locationId": "LV_SHEVCHENKIVSKYI",
+  "sourceReferenceNode": "4931671023",
+  "sourceEntranceReview": "Pending: named location node is not an entrance; inspect source entrance nodes and connecting public road before placing travel",
+  "composition": "Five compact fictional architecture samples around a clear branching lane. Use real museum reference proportions/materials but do not reproduce a surveyed exhibit plan.",
+  "architecturalSamples": [
+    {
+      "region": "Бойківщина",
+      "form": "Long low timber body, gabled shingle roof and carved gallery: original interpretation informed by the official Tukhola object account. Distinct from the hipped-thatch sample."
+    },
+    {
+      "region": "Гуцульщина",
+      "form": "Main log room/entry volume with very low lean-to service wings on three sides, sheltered yard and original gate details, informed by the official Zamahora account."
+    },
+    {
+      "region": "Лемківщина",
+      "form": "Long combined house/service volume, restrained pale surrounds, asymmetric door/window rhythm and a roof distinct from the other samples"
+    },
+    {
+      "region": "Покуття",
+      "form": "Ivory clay/plaster body, deep stepped thatch, stone footing and woven garden fence; broad material clusters"
+    },
+    {
+      "region": "Полісся",
+      "form": "Dark exposed log construction, simple tall roof, modest entrance and separate service shed; original stylized oven cutaway if later needed"
+    }
+  ],
+  "reviewRules": [
+    "Verify region-specific details against official museum object photographs before implementation, not assumptions from this plan",
+    "Every sample needs a distinct massing and roof silhouette, not recolouring one prefab",
+    "Main routes minimum1.4m; keep display furniture away from door approaches",
+    "Show a native Ukrainian label distinguishing the fictional exhibit composition from the source location",
+    "Map should show the real source entrance for the fictional layout, not claim local exhibit positions are GPS geography",
+    "Use existing GameRoot, Canvas, control, save and portal systems; append scene types",
+    "Preserve all ChapterOne/Chocolate fields and source chapter action/reward IDs",
+    "Create finished art, native-scale views and normal-touch exploration acceptance before enabling FOLK_LETTER rewards"
+  ],
+  "materialKit": "material-atlas-v1.png / material-atlas-prompt-v1.txt (built-in image_gen; working art outside Assets)"
+}

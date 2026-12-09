@@ -1,0 +1,45 @@
+{
+  "status": "Exterior and fictional hall implemented; Unity and exact compact art-preview-05 emulator QA passed. Full-map review and Arsenal mission remain open.",
+  "locationId": "LV_ARSENAL",
+  "osmId": "way/41265856",
+  "references": [
+    "https://lia.lvivcenter.org/uk/objects/city-arsenal/",
+    "https://lviv.travel/ua/places/museums/muzei-arsenal",
+    "https://www.lhm.lviv.ua/location/arsenal.html"
+  ],
+  "photoStudy": {
+    "exterior": "https://lia.lvivcenter.org/assets/images/ci_object/379/1200/800/fity/1/379.jpg",
+    "use": "Reference-only, inspected outside Assets; no redistribution rights assumed.",
+    "observations": [
+      "Long pink plastered wall over a rough stone base.",
+      "Steep terracotta gable roof, small dormers, deep timber eaves.",
+      "Narrow irregularly spaced openings; raised end gable and adjacent fortified remnant.",
+      "Avoid applying generic palace cornices or a whole-tower reconstruction."
+    ],
+    "interiorReference": "Original game interpretation: rough masonry, vault/pier rhythm, timber beams and static armor displays."
+  },
+  "sourceFootprint": {
+    "vertices": 11,
+    "bounds": [
+      253.998,
+      283.196,
+      -102.918,
+      -38.736
+    ],
+    "heightFieldMetres": 8,
+    "note": "Imported height is not a complete roof-height survey. Preserve the original ring; review authored roof proportions against references."
+  },
+  "plannedEnvironment": "One clearly fictional exhibit hall with static original museum props, wall-plan table, accessible perimeter routes and a stable return portal.",
+  "missionGate": "No wall-plan puzzle or rewards before detailed map review.",
+  "pending": [
+    "Full-map visual checkpoint; seven further environments remain unfinished.",
+    "Wall-reconstruction mission after map review; not implemented or granted."
+  ],
+  "uncompiledDraft": "ArsenalHall.cs: original static armor, stone vault rhythm, timber beams, fictional study table; outside Assets and not registered. Needs proportions, route clearance, original wall materials and full Unity review before use.",
+  "runtimeSource": [
+    "Assets/_LvivMysteries/Scripts/ArsenalArt.cs",
+    "Assets/_LvivMysteries/Scripts/ArsenalHall.cs",
+    "Assets/_LvivMysteries/Scripts/StreetWalkSurface.cs"
+  ],
+  "entranceReview": "North edge 10 follows footprint/photo approach. Museum transition at foot of authored slope; restaurant node/4167149614 is not used as museum door. Do not imply surveyed access."
+}

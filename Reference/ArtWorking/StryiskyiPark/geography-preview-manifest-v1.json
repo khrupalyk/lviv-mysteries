@@ -1,0 +1,45 @@
+{
+  "status": "Offline authoring preview; not imported, not a finished or playable map",
+  "sourceFiles": [
+    {
+      "path": "Assets/_LvivMysteries/Data/Geo/chapter2_osm_2026-10-31.osm",
+      "sha256": "5734cc04dd3d4739a9ccc27368d24ae6dc84cb58b44aa2de864764c5cae61d47"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/stryiskyi-2026-11-01.completed.osm",
+      "sha256": "6883ab7eaa7a9beb35313640128e5c5b0c17896f6ecc07ea600a56c02cefb782"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/overview-southwest-2026-11-01.osm",
+      "sha256": "80d3a7a033daad759f09781db4c4bd58f44cc10b328bf93036f359e7566dc3ee"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/overview-southeast-2026-11-01.osm",
+      "sha256": "570f7638082e6a1b23eefdbc8ff9ba217c53c4cfb429e1c72fb90d13da7eb6e9"
+    }
+  ],
+  "baselineSha256": "8f387090293df8f50f0ce01664769f5769472cbf1bb7d08f5ce341c0c491a60f",
+  "bounds": [
+    -460,
+    160,
+    -2010,
+    -1480
+  ],
+  "buildings": 151,
+  "frozenBuildingsRetained": 0,
+  "roads": 221,
+  "areas": 0,
+  "passages": 2,
+  "groundCovers": 37,
+  "treeAnchors": 41,
+  "sourceVersionConflicts": [],
+  "incompleteFeatures": [],
+  "anchors": [],
+  "outputSha256": "242ceb3e4cf5758eb7cfc543ca6cdce92e7b1bc78a41b71fe65550e23d493829",
+  "license": "© OpenStreetMap contributors; ODbL 1.0",
+  "pending": [
+    "Validate connecting street graph and choose safe geographic crossing spawns.",
+    "Review actual portals against source photographs; no candidate is an approved door.",
+    "Author detailed environments before enabling the locations in production."
+  ]
+}

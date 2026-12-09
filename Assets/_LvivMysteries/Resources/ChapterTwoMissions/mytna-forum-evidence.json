@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "fictional": true,
+  "mytna": {
+    "steps": 3,
+    "minimum": 2,
+    "maximum": 4,
+    "waterRequired": false
+  },
+  "originalFragment": "У вікні світився місяць. Біля дверей лежав зелений лист.",
+  "authors": [
+    {
+      "id": "author.melania",
+      "name": "Меланія Сивокрил",
+      "motif": "Листя, сад і кам’яні брами",
+      "art": 3
+    },
+    {
+      "id": "author.severyn",
+      "name": "Северин Трембіт",
+      "motif": "Ріка, човен і ранковий міст",
+      "art": 4
+    },
+    {
+      "id": "author.klyment",
+      "name": "Климент Ладолист",
+      "motif": "Місяць, нічне небо й дахи",
+      "art": 5
+    }
+  ],
+  "copies": [
+    {
+      "id": "publisher.linden",
+      "name": "Липова полиця",
+      "editor": "editor.linden",
+      "author": "author.melania",
+      "interview": "«Наша авторка любить листя, сади та кам’яні брами. Її вподобання записано на авторській картці».",
+      "fragment": "У вікні світився ліхтар. Біля дверей лежав зелений лист.",
+      "cover": 0
+    },
+    {
+      "id": "publisher.moon",
+      "name": "Місячна друкарня",
+      "editor": "editor.moon",
+      "author": "author.klyment",
+      "interview": "«Наш автор пише про місяць, нічне небо й дахи. Звір його вподобання з авторськими картками».",
+      "fragment": "У вікні світився місяць. Біля дверей лежав зелений лист.",
+      "cover": 1
+    },
+    {
+      "id": "publisher.shore",
+      "name": "Тихий берег",
+      "editor": "editor.shore",
+      "author": "author.severyn",
+      "interview": "«Наш автор любить ріку, човни та ранкові мости. Його мотиви є на авторській картці».",
+      "fragment": "У вікні світився місяць. Біля дверей лежала синя стрічка.",
+      "cover": 2
+    }
+  ]
+}

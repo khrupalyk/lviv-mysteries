@@ -1,0 +1,41 @@
+{
+  "status": "Offline authoring preview; not imported, not a finished or playable map",
+  "sourceFiles": [
+    {
+      "path": "Assets/_LvivMysteries/Data/Geo/chapter2_osm_2026-10-31.osm",
+      "sha256": "5734cc04dd3d4739a9ccc27368d24ae6dc84cb58b44aa2de864764c5cae61d47"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/lychakiv-context-2026-11-01.osm",
+      "sha256": "0501229e4a7b8ec97105a299c133ff2f493a5ccd025528ff4127b13dc0335e32"
+    },
+    {
+      "path": "Reference/ChapterTwo/GeographyWorking/overview-southeast-2026-11-01.osm",
+      "sha256": "570f7638082e6a1b23eefdbc8ff9ba217c53c4cfb429e1c72fb90d13da7eb6e9"
+    }
+  ],
+  "baselineSha256": "545e254662088d207caa372b0edbc4a1c72f495dc8a1917608d0d11f63b22ce6",
+  "bounds": [
+    1220,
+    1580,
+    -1080,
+    -760
+  ],
+  "buildings": 42,
+  "frozenBuildingsRetained": 0,
+  "roads": 82,
+  "areas": 2,
+  "passages": 0,
+  "groundCovers": 3,
+  "treeAnchors": 0,
+  "sourceVersionConflicts": [],
+  "incompleteFeatures": [],
+  "anchors": [],
+  "outputSha256": "6fe38de764aaa775869f4b5b592481da984d547a953251ac576228d6a05cf2c4",
+  "license": "© OpenStreetMap contributors; ODbL 1.0",
+  "pending": [
+    "Validate connecting street graph and choose safe geographic crossing spawns.",
+    "Review actual portals against source photographs; no candidate is an approved door.",
+    "Author detailed environments before enabling the locations in production."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS: source geometry and public-connection study; production art/controls pending",
+  "nodes": 74065,
+  "ways": 13625,
+  "buildings": 151,
+  "parkOuterRings": 1,
+  "pondOuterRings": 1,
+  "pondHoles": 0,
+  "routeNodes": 71,
+  "transferLengthMetres": 1561.51,
+  "sourceHashes": {
+    "Assets/_LvivMysteries/Data/Geo/chapter2_osm_2026-10-31.osm": "5734cc04dd3d4739a9ccc27368d24ae6dc84cb58b44aa2de864764c5cae61d47",
+    "Reference/ChapterTwo/GeographyWorking/stryiskyi-2026-11-01.completed.osm": "6883ab7eaa7a9beb35313640128e5c5b0c17896f6ecc07ea600a56c02cefb782",
+    "Reference/ChapterTwo/GeographyWorking/overview-southwest-2026-11-01.osm": "80d3a7a033daad759f09781db4c4bd58f44cc10b328bf93036f359e7566dc3ee",
+    "Reference/ChapterTwo/GeographyWorking/overview-southeast-2026-11-01.osm": "570f7638082e6a1b23eefdbc8ff9ba217c53c4cfb429e1c72fb90d13da7eb6e9"
+  },
+  "noProductionAssetsWritten": true
+}

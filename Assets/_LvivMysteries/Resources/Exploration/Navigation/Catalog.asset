@@ -1,0 +1,370 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cb28e88cc9f64220a4f7bab8e9cc6b8, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: Assembly-CSharp::LvivMysteries.PreparedNavigationCatalog
+  schema: 1
+  sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+  unityVersion: 6000.6.7f1
+  packageVersion: 2.0.16
+  entries:
+  - scene: 0
+    data: {fileID: 23800000, guid: 33a6fa29f7b5d45bc861da5f54728743, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 8bbb720a94984a0ac595eb561fefebe2b0ed9bda14991aea162757129dc0a529
+    bounds:
+      m_Center: {x: 25, y: 10, z: -20}
+      m_Extent: {x: 475, y: 20, z: 320}
+    sources: 5218
+    triangles: 14656
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 1
+    data: {fileID: 23800000, guid: c426d4a86d0f545b3b203eb3d8951a1a, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 7f4051abc250b5d2c0b8f868a5c19fcbaad5286902dde48b2d37758308e38dce
+    bounds:
+      m_Center: {x: 0, y: 2.5, z: 0}
+      m_Extent: {x: 11, y: 4.5, z: 8}
+    sources: 14
+    triangles: 99
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 2
+    data: {fileID: 23800000, guid: 0c121186599f74db180bd1bd4f820706, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: be7eb1288ac4735ed1134bef326f6e592aa56db3e87eebb6177ef0c749222ab7
+    bounds:
+      m_Center: {x: 0, y: 4, z: 17}
+      m_Extent: {x: 12.5, y: 6, z: 24}
+    sources: 14
+    triangles: 122
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 3
+    data: {fileID: 23800000, guid: 34db16cbbd6c34f9e865a36fc3866274, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: ee20577981fde08d26c216bb208dfc19b8c7c613334baf86615e7e49d406f2e1
+    bounds:
+      m_Center: {x: 0, y: 2.6, z: 0}
+      m_Extent: {x: 11.5, y: 4.6, z: 8.5}
+    sources: 13
+    triangles: 93
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 4
+    data: {fileID: 23800000, guid: bdbe92ef54d264cc086d8994684a0c1f, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 517f0042f98b8f48f15888a9dbf66589fb5d6a2b5a8736fc280c511a025ffbdd
+    bounds:
+      m_Center: {x: 0, y: 2.6, z: 0}
+      m_Extent: {x: 11, y: 4.6, z: 8}
+    sources: 13
+    triangles: 80
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 5
+    data: {fileID: 23800000, guid: 8cef87f5227da4794943898ee28be0f5, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 79e17a1f5de9ec86474ca8f6c6047eabd013e1def8244f5a84b08a3797166ecf
+    bounds:
+      m_Center: {x: 0, y: 2.6, z: 0}
+      m_Extent: {x: 10, y: 4.6, z: 7.5}
+    sources: 15
+    triangles: 34
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 6
+    data: {fileID: 23800000, guid: 78d49ca28854e4bc5886c77160755520, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 74034fdd5fed40265ac2239af722225cb32568bac2f86af9591ddc79f7198af6
+    bounds:
+      m_Center: {x: 0, y: 2.6, z: 0}
+      m_Extent: {x: 8, y: 4.6, z: 6}
+    sources: 14
+    triangles: 61
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 7
+    data: {fileID: 23800000, guid: 0cd78cc890175486aafc18f2bdd9f58f, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: ffca1bf66f55cfe97ca75975212f464426f222e336d8a0d34e56933826d91fdc
+    bounds:
+      m_Center: {x: 0, y: 2.6, z: 0}
+      m_Extent: {x: 8, y: 4.6, z: 6}
+    sources: 11
+    triangles: 63
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 8
+    data: {fileID: 23800000, guid: 71fc45d95979a4a54af5b614a87cb5f0, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 9d8f3e467992fb686f535cf44f3e54994758c92c67c11e5a45627b47b4940b29
+    bounds:
+      m_Center: {x: 0, y: 2.6, z: 0}
+      m_Extent: {x: 8, y: 4.6, z: 6}
+    sources: 16
+    triangles: 64
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 9
+    data: {fileID: 23800000, guid: d502effe3e2e3418dbcc699f3ea7e0f1, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 80b789b48bb5af84f24635f26f40a8a2881bf7a5d576cacb10fbd78386e2bdd1
+    bounds:
+      m_Center: {x: 0, y: 0.6, z: 0}
+      m_Extent: {x: 8, y: 2.6, z: 6}
+    sources: 8
+    triangles: 46
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 10
+    data: {fileID: 23800000, guid: be9053ea358f343f0aefe3b47d2117f7, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 7581bea41846ac0c8a89bff8c4d2c0d51fc7ac5e7279d70f38bc90252fa66154
+    bounds:
+      m_Center: {x: 0, y: 2.8, z: 0}
+      m_Extent: {x: 10, y: 4.8, z: 7}
+    sources: 27
+    triangles: 103
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 11
+    data: {fileID: 23800000, guid: fea1525bb0da0487db6b7d6235dbdb72, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 22bfa9579e87cb7022bcca33799ed57b2adbdc3db4a0310b700a10da45bf6787
+    bounds:
+      m_Center: {x: 0, y: 6.15, z: 0}
+      m_Extent: {x: 12, y: 8.15, z: 10}
+    sources: 45
+    triangles: 210
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 12
+    data: {fileID: 23800000, guid: 25926a6bdee5142afadaf47b9258a484, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 7cfd13f58c2317aa9f5831e913a4ec8974acb3ea515bfdd01f3be731ce062352
+    bounds:
+      m_Center: {x: 0, y: 2.8, z: 0}
+      m_Extent: {x: 10, y: 4.8, z: 7}
+    sources: 9
+    triangles: 37
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 13
+    data: {fileID: 23800000, guid: f441ee64a6923493484bc8227b7fca2e, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: e8b0ddd0db44d2be2a6b151493df601513f4b53fe2ee7e46494908f4343cd42f
+    bounds:
+      m_Center: {x: 0, y: 2.8, z: 0}
+      m_Extent: {x: 8, y: 4.8, z: 7}
+    sources: 17
+    triangles: 65
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 14
+    data: {fileID: 23800000, guid: c32dd9d1b67bf455b9b650fdf12562ac, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 51b95d31c3224e77ce3bf4da063dcc69445c8d629b2df1821de3b6899cceb106
+    bounds:
+      m_Center: {x: -410, y: 10, z: 355}
+      m_Extent: {x: 240, y: 20, z: 215}
+    sources: 1804
+    triangles: 5241
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 15
+    data: {fileID: 23800000, guid: a2afe3d6dcbab4946af1dad7ef9e9246, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: bb47f43c500f2feda5ce7455fca1d5fd10ef6870fe5c7ec12d65183d5d1054ff
+    bounds:
+      m_Center: {x: 0, y: 3.2, z: 0}
+      m_Extent: {x: 11, y: 5.2, z: 8}
+    sources: 33
+    triangles: 139
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 16
+    data: {fileID: 23800000, guid: a531390ff8e7c432fb7621f58206b8e5, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 3dde2db95cbdbb3bc2fcc85735eed4d606ac075fdc6be6b1e5e919b1d2446810
+    bounds:
+      m_Center: {x: -600, y: 10, z: -200}
+      m_Extent: {x: 350, y: 20, z: 400}
+    sources: 4593
+    triangles: 14034
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 17
+    data: {fileID: 23800000, guid: b27535258b27540bcadd5a1c5922aa63, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 6c421eae5fb1021f33eb98c4d6e01703eb4a920bbe5b0feaa6e516d4977cdfdd
+    bounds:
+      m_Center: {x: 0, y: 4.4, z: 0}
+      m_Extent: {x: 11, y: 6.4, z: 9}
+    sources: 23
+    triangles: 78
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 18
+    data: {fileID: 23800000, guid: eb8df66af0f0b4d61b7c73d2f58e4c0b, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 91fe1229f4018290ed5cdec6698486e79c51f3c2d19d0810f194e88e520620aa
+    bounds:
+      m_Center: {x: 0, y: 3.9, z: 0}
+      m_Extent: {x: 12, y: 5.9, z: 9}
+    sources: 12
+    triangles: 92
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 19
+    data: {fileID: 23800000, guid: 2b9deca13def04a1aabe6c860cf72c7b, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 4abd6d0f5bb3147c5eb40b7085e64e5f2e4f842a6021b30652b522e714658ff7
+    bounds:
+      m_Center: {x: 0, y: 3.6, z: 0}
+      m_Extent: {x: 12, y: 5.6, z: 9}
+    sources: 17
+    triangles: 101
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 20
+    data: {fileID: 23800000, guid: 56c16f90a8a33493888db6c1a2e1e31e, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: ad9d9e4cd168ac91737c79c4f4cf345726d9e0e678c69c5c2ff4f7a0ab2d8704
+    bounds:
+      m_Center: {x: 610, y: 35, z: 675}
+      m_Extent: {x: 450, y: 50, z: 425}
+    sources: 1620
+    triangles: 6569
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 21
+    data: {fileID: 23800000, guid: b49bb51fcefa14898b9acc9be4b0dab3, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 3b0ae5a4f86067603595453e0f8f8759141c00e2b7da9421ede1455b747b6e27
+    bounds:
+      m_Center: {x: 2275, y: 10, z: -35}
+      m_Extent: {x: 165, y: 20, z: 185}
+    sources: 420
+    triangles: 1114
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 22
+    data: {fileID: 23800000, guid: 2e705f93340564eee917b4d7ea338495, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: acd856b89dde3041063d5311da935d708d2be8cc69bb729ccf94a857f135f175
+    bounds:
+      m_Center: {x: 25, y: 10, z: -20}
+      m_Extent: {x: 475, y: 20, z: 320}
+    sources: 45
+    triangles: 382
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 23
+    data: {fileID: 23800000, guid: 428076218dc57424f9eeeec2c29740b8, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 6d69493a3cef5f744cdcc0fb3f62e56000b2a90f1b3deec9af2619edfcb05130
+    bounds:
+      m_Center: {x: -150, y: 10, z: -1745}
+      m_Extent: {x: 310, y: 20, z: 265}
+    sources: 1073
+    triangles: 4030
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 24
+    data: {fileID: 23800000, guid: 91681f1feacca42d3a396e7b406fb7e4, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 2fa1c38774f960bf8664e3a32cd3e29b00fc06afcdf6625feba033d0e173ac9b
+    bounds:
+      m_Center: {x: 1400, y: 10, z: -920}
+      m_Extent: {x: 180, y: 20, z: 160}
+    sources: 529
+    triangles: 1481
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 25
+    data: {fileID: 23800000, guid: 8bbe5470e31ec424aaddb25f2d726caf, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 00e3c2aa6621a4b7ca14c43eb8e90c78d86880f3403218129e9f6cb5b494ebe1
+    bounds:
+      m_Center: {x: 0, y: 3.6, z: 0}
+      m_Extent: {x: 12, y: 5.6, z: 10}
+    sources: 21
+    triangles: 120
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45
+  - scene: 26
+    data: {fileID: 23800000, guid: 564a6deb47cd545cda8c0ce0d76fd6bb, type: 2}
+    sourceHash: 2630e04557b80219ae70101fb03d1ea31e23692eb2d1ab4f8ee8ca79706a32c2
+    geometryHash: 162bb1ee5e5ff09786cf70ab604dee7bc59e8f6acc27b18db91a9e216826940f
+    bounds:
+      m_Center: {x: -1318, y: 10, z: -157}
+      m_Extent: {x: 90, y: 20, z: 70}
+    sources: 442
+    triangles: 662
+    radius: 0.45
+    height: 1.8
+    step: 0.3
+    slope: 45

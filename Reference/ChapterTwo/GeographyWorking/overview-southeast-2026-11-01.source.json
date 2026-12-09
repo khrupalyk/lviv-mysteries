@@ -1,0 +1,11 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=24.033,49.827,24.062,49.843",
+  "date": "2026-11-01",
+  "sha256": "570f7638082e6a1b23eefdbc8ff9ba217c53c4cfb429e1c72fb90d13da7eb6e9",
+  "nodes": 33895,
+  "ways": 6387,
+  "roads": 2243,
+  "incompleteRoads": [],
+  "license": "© OpenStreetMap contributors; ODbL 1.0",
+  "usage": "Only complete road vectors will be used in the overview. Parent relations returned by bbox query are not assumed complete. Not production 3D geography."
+}

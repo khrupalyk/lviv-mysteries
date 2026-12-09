@@ -1,0 +1,9 @@
+{
+  "stage": "Exact graphics checkpoint14 built and executed on emulator-5554; evidence sealed.",
+  "runtimeAsset": "Assets/_LvivMysteries/Resources/ChapterTwoArt/environment14-atlas-v1.png",
+  "prompt": "material-atlas-prompt-v1.txt",
+  "tool": "Built-in imagegen",
+  "sha256": "a74d4eab70a4b10d80a819bcaf532852c34393ccad288c89d849e4b831d34ad0",
+  "physicalDeviceTested": false,
+  "fullGoalComplete": false
+}
